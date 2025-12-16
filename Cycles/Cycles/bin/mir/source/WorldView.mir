@@ -1,0 +1,187 @@
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [WatchUi,1,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [Graphics,2,13,21]; ]
+using Toybox.Graphics;
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc"; @line = 4; @symbol_classdef = [WorldView,4,6,15]; @symbol_extends<0> = [WatchUi,4,24,31]; @symbol_extends<1> = [View,4,32,36]; ]
+class WorldView extends WatchUi.View {
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc"; @line = 4; ]
+    <init> {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc"; @line = 4; ]
+    static
+    <init> {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc"; @line = 6; @position = 8; @symbol_vardef = [phaseCount,6,8,18]; ]
+    var phaseCount;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc"; @line = 7; @position = 8; @symbol_vardef = [phaseDurations,7,8,22]; ]
+    var phaseDurations;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc"; @line = 8; @position = 8; @symbol_vardef = [numCycles,8,8,17]; ]
+    var numCycles;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc"; @line = 9; @position = 8; @symbol_vardef = [totalMinutes,9,8,20]; ]
+    var totalMinutes;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc"; @line = 10; @position = 8; @symbol_vardef = [totalSessionSec,10,8,23]; ]
+    var totalSessionSec;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc"; @line = 12; @symbol_functiondef = [initialize,12,13,23]; ]
+    function initialize() as Void {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_WorldView_mc_12_26_20_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc" 13 8 ]
+        symbol [ View %tmp.2 13 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ initialize %tmp.3 13 13 23 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc" 15 8 ]
+        %tmp.4 = 3;
+        symbol [ phaseCount ? 15 8 18 ];
+        putv self :phaseCount %tmp.4;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc" 16 8 ]
+        %tmp.5 = newa 4;
+        %tmp.6 = 4;
+        %tmp.7 = dup %tmp.5;
+        %tmp.8 = aputv %tmp.7 0 %tmp.6;
+        %tmp.9 = 4;
+        %tmp.10 = dup %tmp.8;
+        %tmp.11 = aputv %tmp.10 1 %tmp.9;
+        %tmp.12 = 4;
+        %tmp.13 = dup %tmp.11;
+        %tmp.14 = aputv %tmp.13 2 %tmp.12;
+        %tmp.15 = 4;
+        %tmp.16 = dup %tmp.14;
+        %tmp.17 = aputv %tmp.16 3 %tmp.15;
+        symbol [ phaseDurations ? 16 8 22 ];
+        putv self :phaseDurations %tmp.17;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc" 17 8 ]
+        %tmp.18 = 10;
+        symbol [ numCycles ? 17 8 17 ];
+        putv self :numCycles %tmp.18;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc" 18 8 ]
+        %tmp.19 = 5;
+        symbol [ totalMinutes ? 18 8 20 ];
+        putv self :totalMinutes %tmp.19;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc" 19 8 ]
+        symbol [ numCycles %tmp.21 19 27 36 ];
+        %tmp.21 = getv ? :numCycles;
+        symbol [ phaseDurations %tmp.23 19 40 54 ];
+        %tmp.23 = getv ? :phaseDurations;
+        %tmp.24 = 0;
+        %tmp.25 = agetv %tmp.23 %tmp.24;
+        symbol [ phaseDurations %tmp.27 19 60 74 ];
+        %tmp.27 = getv ? :phaseDurations;
+        %tmp.28 = 1;
+        %tmp.29 = agetv %tmp.27 %tmp.28;
+        %tmp.30 = add %tmp.25 %tmp.29;
+        symbol [ phaseDurations %tmp.32 19 80 94 ];
+        %tmp.32 = getv ? :phaseDurations;
+        %tmp.33 = 2;
+        %tmp.34 = agetv %tmp.32 %tmp.33;
+        %tmp.35 = add %tmp.30 %tmp.34;
+        %tmp.36 = mul %tmp.21 %tmp.35;
+        symbol [ totalSessionSec ? 19 8 23 ];
+        putv self :totalSessionSec %tmp.36;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_WorldView_mc_12_26_20_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc"; @line = 22; @symbol_functiondef = [onShow,22,13,19]; ]
+    function onShow() {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc"; @line = 25; @symbol_functiondef = [onHide,25,13,19]; ]
+    function onHide() {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc"; @line = 28; @symbol_functiondef = [onUpdate,28,13,21]; @symbol_param<0> = [dc,28,22,24]; @symbol_param<0>_type<0> = [Graphics,28,28,36]; @symbol_param<0>_type<1> = [Dc,28,37,39]; ]
+    function onUpdate(dc as Graphics.Dc) {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_WorldView_mc_28_41_53_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc" 30 4 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 30 4 6 ];
+        symbol [ clear %tmp.2 30 7 12 ];
+        %tmp.2 = getv function %tmp.1 :clear;
+        invoke %tmp.1 %tmp.2();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc" 31 4 ]
+        %tmp.3 = lgetv %dc;
+        symbol [ dc %tmp.3 31 4 6 ];
+        symbol [ setColor %tmp.4 31 7 15 ];
+        %tmp.4 = getv function %tmp.3 :setColor;
+        symbol [ Graphics %tmp.5 31 16 24 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.6 31 25 36 ];
+        %tmp.6 = getv %tmp.5 :COLOR_WHITE;
+        symbol [ Graphics %tmp.7 31 38 46 ];
+        %tmp.7 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.8 31 47 58 ];
+        %tmp.8 = getv %tmp.7 :COLOR_BLACK;
+        invoke %tmp.3 %tmp.4(%tmp.6, %tmp.8);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc" 33 4 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_WorldView_mc_28_41_53_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_WorldView_mc_28_41_53_4_stop" ]
+        %cx.1 = local;
+        symbol [ cx %cx.1 33 8 10 ];
+        %tmp.9 = lgetv %dc;
+        symbol [ dc %tmp.9 33 13 15 ];
+        symbol [ getWidth %tmp.10 33 16 24 ];
+        %tmp.10 = getv function %tmp.9 :getWidth;
+        %tmp.11 = invoke %tmp.9 %tmp.10();
+        %tmp.12 = 2;
+        %tmp.13 = div %tmp.11 %tmp.12;
+        lputv %cx.1 %tmp.13;
+        symbol [ cx %cx.1 33 8 10 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc" 34 4 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_WorldView_mc_28_41_53_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_WorldView_mc_28_41_53_4_stop" ]
+        %cy.2 = local;
+        symbol [ cy %cy.2 34 8 10 ];
+        %tmp.14 = lgetv %dc;
+        symbol [ dc %tmp.14 34 13 15 ];
+        symbol [ getHeight %tmp.15 34 16 25 ];
+        %tmp.15 = getv function %tmp.14 :getHeight;
+        %tmp.16 = invoke %tmp.14 %tmp.15();
+        %tmp.17 = 2;
+        %tmp.18 = div %tmp.16 %tmp.17;
+        lputv %cy.2 %tmp.18;
+        symbol [ cy %cy.2 34 8 10 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc" 37 4 ]
+        %tmp.19 = lgetv %dc;
+        symbol [ dc %tmp.19 37 4 6 ];
+        symbol [ drawText %tmp.20 37 7 15 ];
+        %tmp.20 = getv function %tmp.19 :drawText;
+        %tmp.21 = lgetv %cx.1;
+        symbol [ cx %tmp.21 38 8 10 ];
+        %tmp.22 = lgetv %cy.2;
+        symbol [ cy %tmp.22 39 8 10 ];
+        %tmp.23 = 40;
+        %tmp.24 = sub %tmp.22 %tmp.23;
+        symbol [ Graphics %tmp.25 40 8 16 ];
+        %tmp.25 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.26 40 17 27 ];
+        %tmp.26 = getv %tmp.25 :FONT_SMALL;
+        %tmp.27 = "Phases";
+        symbol [ Graphics %tmp.28 42 8 16 ];
+        %tmp.28 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.29 42 17 36 ];
+        %tmp.29 = getv %tmp.28 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.19 %tmp.20(%tmp.21, %tmp.24, %tmp.26, %tmp.27, %tmp.29);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc" 46 4 ]
+        %tmp.30 = lgetv %dc;
+        symbol [ dc %tmp.30 46 4 6 ];
+        symbol [ drawText %tmp.31 46 7 15 ];
+        %tmp.31 = getv function %tmp.30 :drawText;
+        %tmp.32 = lgetv %cx.1;
+        symbol [ cx %tmp.32 47 8 10 ];
+        %tmp.33 = lgetv %cy.2;
+        symbol [ cy %tmp.33 48 8 10 ];
+        symbol [ Graphics %tmp.34 49 8 16 ];
+        %tmp.34 = getm $.Toybox.Graphics;
+        symbol [ FONT_LARGE %tmp.35 49 17 27 ];
+        %tmp.35 = getv %tmp.34 :FONT_LARGE;
+        symbol [ phaseCount %tmp.37 50 8 18 ];
+        %tmp.37 = getv ? :phaseCount;
+        symbol [ toString %tmp.38 50 19 27 ];
+        %tmp.38 = getv function %tmp.37 :toString;
+        %tmp.39 = invoke %tmp.37 %tmp.38();
+        symbol [ Graphics %tmp.40 51 8 16 ];
+        %tmp.40 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.41 51 17 36 ];
+        %tmp.41 = getv %tmp.40 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.30 %tmp.31(%tmp.32, %tmp.33, %tmp.35, %tmp.39, %tmp.41);
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_WorldView_mc_28_41_53_4_stop:
+    }
+}
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\WorldView.mc"; @line = 1; ]
+<init> {
+}

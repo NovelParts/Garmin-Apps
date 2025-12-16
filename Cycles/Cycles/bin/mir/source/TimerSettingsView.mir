@@ -1,0 +1,637 @@
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [WatchUi,1,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [Graphics,2,13,21]; @symbol_usingAlias = [G,2,25,26]; ]
+using Toybox.Graphics as :G;
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 4; @symbol_classdef = [TimerSettingsView,4,6,23]; @symbol_extends<0> = [WatchUi,4,32,39]; @symbol_extends<1> = [View,4,40,44]; ]
+class TimerSettingsView extends WatchUi.View {
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 4; ]
+    <init> {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 4; ]
+    static
+    <init> {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 6; @position = 8; @symbol_vardef = [worldView,6,8,17]; ]
+    var worldView;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 7; @position = 8; @symbol_vardef = [screenW,7,8,15]; ]
+    var screenW;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 8; @position = 8; @symbol_vardef = [screenH,8,8,15]; ]
+    var screenH;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 10; @position = 8; @symbol_vardef = [minutes,10,8,15]; ]
+    var minutes;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 11; @position = 8; @symbol_vardef = [cycleSeconds,11,8,20]; ]
+    var cycleSeconds;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 12; @position = 8; @symbol_vardef = [numCycles,12,8,17]; ]
+    var numCycles;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 13; @position = 8; @symbol_vardef = [effectiveSeconds,13,8,24]; ]
+    var effectiveSeconds;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 15; @symbol_functiondef = [initialize,15,13,23]; @symbol_param<0> = [wv,15,24,26]; ]
+    function initialize(wv) as Void {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_15_28_27_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 16 8 ]
+        symbol [ View %tmp.2 16 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ initialize %tmp.3 16 13 23 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 17 8 ]
+        %tmp.4 = lgetv %wv;
+        symbol [ wv %tmp.4 17 20 22 ];
+        symbol [ worldView ? 17 8 17 ];
+        putv self :worldView %tmp.4;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 20 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_20_8_24_8_if_stmt:
+        symbol [ worldView %tmp.6 20 12 21 ];
+        %tmp.6 = getv ? :worldView;
+        symbol [ totalMinutes %tmp.7 20 22 34 ];
+        %tmp.7 = getv %tmp.6 :totalMinutes;
+        %tmp.8 = null;
+        %tmp.9 = eq %tmp.7 %tmp.8;
+        bf %tmp.9 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_20_8_24_8_if_else_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_20_8_24_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_20_44_22_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 21 12 ]
+        %tmp.10 = 5;
+        symbol [ minutes ? 21 12 19 ];
+        putv self :minutes %tmp.10;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_20_44_22_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_20_8_24_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_20_8_24_8_if_else_false:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_22_15_24_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 23 12 ]
+        symbol [ worldView %tmp.12 23 22 31 ];
+        %tmp.12 = getv ? :worldView;
+        symbol [ totalMinutes %tmp.13 23 32 44 ];
+        %tmp.13 = getv %tmp.12 :totalMinutes;
+        symbol [ minutes ? 23 12 19 ];
+        putv self :minutes %tmp.13;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_22_15_24_8_stop:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_20_8_24_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 26 8 ]
+        %tmp.14 = self;
+        symbol [ computeCycles %tmp.15 26 8 21 ];
+        %tmp.15 = getv function %tmp.14 :computeCycles;
+        invoke %tmp.14 %tmp.15();
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_15_28_27_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 29; @symbol_functiondef = [onLayout,29,13,21]; @symbol_param<0> = [dc,29,22,24]; ]
+    function onLayout(dc) {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_29_26_32_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 30 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 30 18 20 ];
+        symbol [ getWidth %tmp.2 30 21 29 ];
+        %tmp.2 = getv function %tmp.1 :getWidth;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        symbol [ screenW ? 30 8 15 ];
+        putv self :screenW %tmp.3;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 31 8 ]
+        %tmp.4 = lgetv %dc;
+        symbol [ dc %tmp.4 31 18 20 ];
+        symbol [ getHeight %tmp.5 31 21 30 ];
+        %tmp.5 = getv function %tmp.4 :getHeight;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        symbol [ screenH ? 31 8 15 ];
+        putv self :screenH %tmp.6;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_29_26_32_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 35; @symbol_functiondef = [computeCycles,35,13,26]; ]
+    function computeCycles() {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_35_29_63_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 36 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_35_29_63_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_35_29_63_4_stop" ]
+        %pc.1 = local;
+        symbol [ pc %pc.1 36 12 14 ];
+        symbol [ worldView %tmp.2 36 19 28 ];
+        %tmp.2 = getv ? :worldView;
+        symbol [ phaseCount %tmp.3 36 29 39 ];
+        %tmp.3 = getv %tmp.2 :phaseCount;
+        lputv %pc.1 %tmp.3;
+        symbol [ pc %pc.1 36 12 14 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 37 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_35_29_63_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_35_29_63_4_stop" ]
+        %durs.2 = local;
+        symbol [ durs %durs.2 37 12 16 ];
+        symbol [ worldView %tmp.5 37 19 28 ];
+        %tmp.5 = getv ? :worldView;
+        symbol [ phaseDurations %tmp.6 37 29 43 ];
+        %tmp.6 = getv %tmp.5 :phaseDurations;
+        lputv %durs.2 %tmp.6;
+        symbol [ durs %durs.2 37 12 16 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 40 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_35_29_63_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_35_29_63_4_stop" ]
+        %sum.3 = local;
+        symbol [ sum %sum.3 40 12 15 ];
+        %tmp.7 = 0;
+        lputv %sum.3 %tmp.7;
+        symbol [ sum %sum.3 40 12 15 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 41 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_41_8_45_8_if_stmt:
+        %tmp.8 = lgetv %durs.2;
+        symbol [ durs %tmp.8 41 12 16 ];
+        %tmp.9 = null;
+        %tmp.10 = ne %tmp.8 %tmp.9;
+        bf %tmp.10 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_41_8_45_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_41_8_45_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_41_26_45_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 42 12 ]
+        for @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_12_44_12_for_test @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_12_44_12_for_incr @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_12_44_12_for_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_12_44_12_for_init:
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_12_44_12_for_begin" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_12_44_12_for_end" ]
+        %i.4 = local;
+        symbol [ i %i.4 42 21 22 ];
+        %tmp.11 = 0;
+        lputv %i.4 %tmp.11;
+        symbol [ i %i.4 42 21 22 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_12_44_12_for_test:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_28_42_52_begin:
+        %tmp.12 = lgetv %i.4;
+        symbol [ i %tmp.12 42 28 29 ];
+        %tmp.13 = lgetv %pc.1;
+        symbol [ pc %tmp.13 42 32 34 ];
+        %tmp.14 = lt %tmp.12 %tmp.13;
+        %tmp.15 = dup %tmp.14;
+        bf %tmp.15 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_38_42_52_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_38_42_52_true:
+        %tmp.16 = lgetv %i.4;
+        symbol [ i %tmp.16 42 38 39 ];
+        %tmp.17 = lgetv %durs.2;
+        symbol [ durs %tmp.17 42 42 46 ];
+        %tmp.18 = as %tmp.17 { (!Null) };
+        symbol [ size %tmp.19 42 47 51 ];
+        %tmp.19 = getv function %tmp.18 :size;
+        %tmp.20 = invoke %tmp.18 %tmp.19();
+        %tmp.21 = lt %tmp.16 %tmp.20;
+        %tmp.22 = and %tmp.14 %tmp.21;
+        push %tmp.22;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_38_42_52_end:
+        %tmp.23 = phi [%tmp.15 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_28_42_52_begin] [%tmp.22 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_38_42_52_true] [%tmp.23 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_38_42_52_end];
+        bf %tmp.23 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_12_44_12_for_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_12_44_12_for_begin:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_63_44_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 43 16 ]
+        %tmp.24 = lgetv %sum.3;
+        symbol [ sum %tmp.24 43 16 19 ];
+        %tmp.25 = lgetv %durs.2;
+        symbol [ durs %tmp.25 43 23 27 ];
+        %tmp.26 = as %tmp.25 { (!Null) };
+        %tmp.27 = lgetv %i.4;
+        symbol [ i %tmp.27 43 28 29 ];
+        %tmp.28 = agetv %tmp.26 %tmp.27;
+        %tmp.29 = add %tmp.24 %tmp.28;
+        lputv %sum.3 %tmp.29;
+        symbol [ sum %sum.3 43 16 19 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_63_44_12_stop:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_12_44_12_for_incr:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 42 ]
+        %tmp.30 = lgetv %i.4;
+        symbol [ i %tmp.30 42 55 56 ];
+        %tmp.31 = 1;
+        %tmp.32 = add %tmp.30 %tmp.31;
+        lputv %i.4 %tmp.32;
+        symbol [ i %i.4 42 55 56 ];
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_12_44_12_for_test;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_42_12_44_12_for_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_41_26_45_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_41_8_45_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_41_8_45_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 47 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_47_8_49_8_if_stmt:
+        %tmp.33 = lgetv %sum.3;
+        symbol [ sum %tmp.33 47 12 15 ];
+        %tmp.34 = 0;
+        %tmp.35 = lte %tmp.33 %tmp.34;
+        bf %tmp.35 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_47_8_49_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_47_8_49_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_47_22_49_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 48 12 ]
+        %tmp.36 = 4;
+        lputv %sum.3 %tmp.36;
+        symbol [ sum %sum.3 48 12 15 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_47_22_49_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_47_8_49_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_47_8_49_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 51 8 ]
+        %tmp.37 = lgetv %sum.3;
+        symbol [ sum %tmp.37 51 23 26 ];
+        symbol [ cycleSeconds ? 51 8 20 ];
+        putv self :cycleSeconds %tmp.37;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 53 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_35_29_63_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_35_29_63_4_stop" ]
+        %totalSeconds.5 = local;
+        symbol [ totalSeconds %totalSeconds.5 53 12 24 ];
+        symbol [ minutes %tmp.39 53 27 34 ];
+        %tmp.39 = getv ? :minutes;
+        %tmp.40 = 60;
+        %tmp.41 = mul %tmp.39 %tmp.40;
+        lputv %totalSeconds.5 %tmp.41;
+        symbol [ totalSeconds %totalSeconds.5 53 12 24 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 56 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_35_29_63_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_35_29_63_4_stop" ]
+        %n.6 = local;
+        symbol [ n %n.6 56 12 13 ];
+        %tmp.42 = lgetv %totalSeconds.5;
+        symbol [ totalSeconds %tmp.42 56 17 29 ];
+        symbol [ cycleSeconds %tmp.44 56 32 44 ];
+        %tmp.44 = getv ? :cycleSeconds;
+        %tmp.45 = 2;
+        %tmp.46 = div %tmp.44 %tmp.45;
+        %tmp.47 = add %tmp.42 %tmp.46;
+        symbol [ cycleSeconds %tmp.49 56 52 64 ];
+        %tmp.49 = getv ? :cycleSeconds;
+        %tmp.50 = div %tmp.47 %tmp.49;
+        lputv %n.6 %tmp.50;
+        symbol [ n %n.6 56 12 13 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 57 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_57_8_59_8_if_stmt:
+        %tmp.51 = lgetv %n.6;
+        symbol [ n %tmp.51 57 12 13 ];
+        %tmp.52 = 1;
+        %tmp.53 = lt %tmp.51 %tmp.52;
+        bf %tmp.53 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_57_8_59_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_57_8_59_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_57_19_59_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 58 12 ]
+        %tmp.54 = 1;
+        lputv %n.6 %tmp.54;
+        symbol [ n %n.6 58 12 13 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_57_19_59_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_57_8_59_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_57_8_59_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 61 8 ]
+        %tmp.55 = lgetv %n.6;
+        symbol [ n %tmp.55 61 27 28 ];
+        symbol [ numCycles ? 61 8 17 ];
+        putv self :numCycles %tmp.55;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 62 8 ]
+        symbol [ numCycles %tmp.57 62 27 36 ];
+        %tmp.57 = getv ? :numCycles;
+        symbol [ cycleSeconds %tmp.59 62 39 51 ];
+        %tmp.59 = getv ? :cycleSeconds;
+        %tmp.60 = mul %tmp.57 %tmp.59;
+        symbol [ effectiveSeconds ? 62 8 24 ];
+        putv self :effectiveSeconds %tmp.60;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_35_29_63_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 65; @symbol_functiondef = [onUpdate,65,13,21]; @symbol_param<0> = [dc,65,22,24]; ]
+    function onUpdate(dc) {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_65_26_135_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 66 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 66 8 10 ];
+        symbol [ clear %tmp.2 66 11 16 ];
+        %tmp.2 = getv function %tmp.1 :clear;
+        invoke %tmp.1 %tmp.2();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 67 8 ]
+        %tmp.3 = lgetv %dc;
+        symbol [ dc %tmp.3 67 8 10 ];
+        symbol [ setColor %tmp.4 67 11 19 ];
+        %tmp.4 = getv function %tmp.3 :setColor;
+        symbol [ G %tmp.5 67 20 21 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.6 67 22 33 ];
+        %tmp.6 = getv %tmp.5 :COLOR_WHITE;
+        symbol [ G %tmp.7 67 35 36 ];
+        %tmp.7 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.8 67 37 48 ];
+        %tmp.8 = getv %tmp.7 :COLOR_BLACK;
+        invoke %tmp.3 %tmp.4(%tmp.6, %tmp.8);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 70 8 ]
+        %tmp.9 = lgetv %dc;
+        symbol [ dc %tmp.9 70 8 10 ];
+        symbol [ drawText %tmp.10 70 11 19 ];
+        %tmp.10 = getv function %tmp.9 :drawText;
+        symbol [ screenW %tmp.12 71 12 19 ];
+        %tmp.12 = getv ? :screenW;
+        %tmp.13 = 2;
+        %tmp.14 = div %tmp.12 %tmp.13;
+        %tmp.15 = 30;
+        symbol [ G %tmp.16 73 12 13 ];
+        %tmp.16 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.17 73 14 24 ];
+        %tmp.17 = getv %tmp.16 :FONT_XTINY;
+        %tmp.18 = "Session length";
+        symbol [ G %tmp.19 75 12 13 ];
+        %tmp.19 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.20 75 14 33 ];
+        %tmp.20 = getv %tmp.19 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.9 %tmp.10(%tmp.14, %tmp.15, %tmp.17, %tmp.18, %tmp.20);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 78 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_65_26_135_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_65_26_135_4_stop" ]
+        %centerY.1 = local;
+        symbol [ centerY %centerY.1 78 12 19 ];
+        symbol [ screenH %tmp.22 78 22 29 ];
+        %tmp.22 = getv ? :screenH;
+        %tmp.23 = 2;
+        %tmp.24 = div %tmp.22 %tmp.23;
+        lputv %centerY.1 %tmp.24;
+        symbol [ centerY %centerY.1 78 12 19 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 81 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_65_26_135_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_65_26_135_4_stop" ]
+        %minutesText.2 = local;
+        symbol [ minutesText %minutesText.2 81 12 23 ];
+        symbol [ minutes %tmp.26 81 26 33 ];
+        %tmp.26 = getv ? :minutes;
+        symbol [ toString %tmp.27 81 34 42 ];
+        %tmp.27 = getv function %tmp.26 :toString;
+        %tmp.28 = invoke %tmp.26 %tmp.27();
+        %tmp.29 = " min";
+        %tmp.30 = add %tmp.28 %tmp.29;
+        lputv %minutesText.2 %tmp.30;
+        symbol [ minutesText %minutesText.2 81 12 23 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 82 8 ]
+        %tmp.31 = lgetv %dc;
+        symbol [ dc %tmp.31 82 8 10 ];
+        symbol [ drawText %tmp.32 82 11 19 ];
+        %tmp.32 = getv function %tmp.31 :drawText;
+        symbol [ screenW %tmp.34 83 12 19 ];
+        %tmp.34 = getv ? :screenW;
+        %tmp.35 = 2;
+        %tmp.36 = div %tmp.34 %tmp.35;
+        %tmp.37 = lgetv %centerY.1;
+        symbol [ centerY %tmp.37 84 12 19 ];
+        %tmp.38 = 45;
+        %tmp.39 = sub %tmp.37 %tmp.38;
+        symbol [ G %tmp.40 85 12 13 ];
+        %tmp.40 = getm $.Toybox.Graphics;
+        symbol [ FONT_LARGE %tmp.41 85 14 24 ];
+        %tmp.41 = getv %tmp.40 :FONT_LARGE;
+        %tmp.42 = lgetv %minutesText.2;
+        symbol [ minutesText %tmp.42 86 12 23 ];
+        symbol [ G %tmp.43 87 12 13 ];
+        %tmp.43 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.44 87 14 33 ];
+        %tmp.44 = getv %tmp.43 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.31 %tmp.32(%tmp.36, %tmp.39, %tmp.41, %tmp.42, %tmp.44);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 91 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_65_26_135_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_65_26_135_4_stop" ]
+        %cyclesText.3 = local;
+        symbol [ cyclesText %cyclesText.3 91 12 22 ];
+        %tmp.45 = "Cycles: ";
+        symbol [ numCycles %tmp.47 91 38 47 ];
+        %tmp.47 = getv ? :numCycles;
+        symbol [ toString %tmp.48 91 48 56 ];
+        %tmp.48 = getv function %tmp.47 :toString;
+        %tmp.49 = invoke %tmp.47 %tmp.48();
+        %tmp.50 = add %tmp.45 %tmp.49;
+        lputv %cyclesText.3 %tmp.50;
+        symbol [ cyclesText %cyclesText.3 91 12 22 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 92 8 ]
+        %tmp.51 = lgetv %dc;
+        symbol [ dc %tmp.51 92 8 10 ];
+        symbol [ drawText %tmp.52 92 11 19 ];
+        %tmp.52 = getv function %tmp.51 :drawText;
+        symbol [ screenW %tmp.54 93 12 19 ];
+        %tmp.54 = getv ? :screenW;
+        %tmp.55 = 2;
+        %tmp.56 = div %tmp.54 %tmp.55;
+        %tmp.57 = lgetv %centerY.1;
+        symbol [ centerY %tmp.57 94 12 19 ];
+        %tmp.58 = 10;
+        %tmp.59 = add %tmp.57 %tmp.58;
+        symbol [ G %tmp.60 95 12 13 ];
+        %tmp.60 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.61 95 14 24 ];
+        %tmp.61 = getv %tmp.60 :FONT_XTINY;
+        %tmp.62 = lgetv %cyclesText.3;
+        symbol [ cyclesText %tmp.62 96 12 22 ];
+        symbol [ G %tmp.63 97 12 13 ];
+        %tmp.63 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.64 97 14 33 ];
+        %tmp.64 = getv %tmp.63 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.51 %tmp.52(%tmp.56, %tmp.59, %tmp.61, %tmp.62, %tmp.64);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 101 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_65_26_135_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_65_26_135_4_stop" ]
+        %effMin.4 = local;
+        symbol [ effMin %effMin.4 101 12 18 ];
+        symbol [ effectiveSeconds %tmp.66 101 21 37 ];
+        %tmp.66 = getv ? :effectiveSeconds;
+        %tmp.67 = 60;
+        %tmp.68 = div %tmp.66 %tmp.67;
+        lputv %effMin.4 %tmp.68;
+        symbol [ effMin %effMin.4 101 12 18 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 102 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_65_26_135_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_65_26_135_4_stop" ]
+        %effSec.5 = local;
+        symbol [ effSec %effSec.5 102 12 18 ];
+        symbol [ effectiveSeconds %tmp.70 102 21 37 ];
+        %tmp.70 = getv ? :effectiveSeconds;
+        %tmp.71 = 60;
+        %tmp.72 = mod %tmp.70 %tmp.71;
+        lputv %effSec.5 %tmp.72;
+        symbol [ effSec %effSec.5 102 12 18 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 104 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_65_26_135_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_65_26_135_4_stop" ]
+        %effText.6 = local;
+        symbol [ effText %effText.6 104 12 19 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 105 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_105_8_109_8_if_stmt:
+        %tmp.73 = lgetv %effSec.5;
+        symbol [ effSec %tmp.73 105 12 18 ];
+        %tmp.74 = 10;
+        %tmp.75 = lt %tmp.73 %tmp.74;
+        bf %tmp.75 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_105_8_109_8_if_else_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_105_8_109_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_105_25_107_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 106 12 ]
+        %tmp.76 = "Effective: ";
+        %tmp.77 = lgetv %effMin.4;
+        symbol [ effMin %tmp.77 106 38 44 ];
+        symbol [ toString %tmp.78 106 45 53 ];
+        %tmp.78 = getv function %tmp.77 :toString;
+        %tmp.79 = invoke %tmp.77 %tmp.78();
+        %tmp.80 = add %tmp.76 %tmp.79;
+        %tmp.81 = ":0";
+        %tmp.82 = add %tmp.80 %tmp.81;
+        %tmp.83 = lgetv %effSec.5;
+        symbol [ effSec %tmp.83 106 65 71 ];
+        symbol [ toString %tmp.84 106 72 80 ];
+        %tmp.84 = getv function %tmp.83 :toString;
+        %tmp.85 = invoke %tmp.83 %tmp.84();
+        %tmp.86 = add %tmp.82 %tmp.85;
+        lputv %effText.6 %tmp.86;
+        symbol [ effText %effText.6 106 12 19 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_105_25_107_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_105_8_109_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_105_8_109_8_if_else_false:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_107_15_109_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 108 12 ]
+        %tmp.87 = "Effective: ";
+        %tmp.88 = lgetv %effMin.4;
+        symbol [ effMin %tmp.88 108 38 44 ];
+        symbol [ toString %tmp.89 108 45 53 ];
+        %tmp.89 = getv function %tmp.88 :toString;
+        %tmp.90 = invoke %tmp.88 %tmp.89();
+        %tmp.91 = add %tmp.87 %tmp.90;
+        %tmp.92 = ":";
+        %tmp.93 = add %tmp.91 %tmp.92;
+        %tmp.94 = lgetv %effSec.5;
+        symbol [ effSec %tmp.94 108 64 70 ];
+        symbol [ toString %tmp.95 108 71 79 ];
+        %tmp.95 = getv function %tmp.94 :toString;
+        %tmp.96 = invoke %tmp.94 %tmp.95();
+        %tmp.97 = add %tmp.93 %tmp.96;
+        lputv %effText.6 %tmp.97;
+        symbol [ effText %effText.6 108 12 19 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_107_15_109_8_stop:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_105_8_109_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 111 8 ]
+        %tmp.98 = lgetv %dc;
+        symbol [ dc %tmp.98 111 8 10 ];
+        symbol [ drawText %tmp.99 111 11 19 ];
+        %tmp.99 = getv function %tmp.98 :drawText;
+        symbol [ screenW %tmp.101 112 12 19 ];
+        %tmp.101 = getv ? :screenW;
+        %tmp.102 = 2;
+        %tmp.103 = div %tmp.101 %tmp.102;
+        %tmp.104 = lgetv %centerY.1;
+        symbol [ centerY %tmp.104 113 12 19 ];
+        %tmp.105 = 26;
+        %tmp.106 = add %tmp.104 %tmp.105;
+        symbol [ G %tmp.107 114 12 13 ];
+        %tmp.107 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.108 114 14 24 ];
+        %tmp.108 = getv %tmp.107 :FONT_XTINY;
+        %tmp.109 = lgetv %effText.6;
+        symbol [ effText %tmp.109 115 12 19 ];
+        symbol [ G %tmp.110 116 12 13 ];
+        %tmp.110 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.111 116 14 33 ];
+        %tmp.111 = getv %tmp.110 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.98 %tmp.99(%tmp.103, %tmp.106, %tmp.108, %tmp.109, %tmp.111);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 120 8 ]
+        %tmp.112 = lgetv %dc;
+        symbol [ dc %tmp.112 120 8 10 ];
+        symbol [ drawText %tmp.113 120 11 19 ];
+        %tmp.113 = getv function %tmp.112 :drawText;
+        symbol [ screenW %tmp.115 121 12 19 ];
+        %tmp.115 = getv ? :screenW;
+        %tmp.116 = 2;
+        %tmp.117 = div %tmp.115 %tmp.116;
+        symbol [ screenH %tmp.119 122 12 19 ];
+        %tmp.119 = getv ? :screenH;
+        %tmp.120 = 80;
+        %tmp.121 = sub %tmp.119 %tmp.120;
+        symbol [ G %tmp.122 123 12 13 ];
+        %tmp.122 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.123 123 14 24 ];
+        %tmp.123 = getv %tmp.122 :FONT_XTINY;
+        %tmp.124 = "Up/Down: minutes";
+        symbol [ G %tmp.125 125 12 13 ];
+        %tmp.125 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.126 125 14 33 ];
+        %tmp.126 = getv %tmp.125 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.112 %tmp.113(%tmp.117, %tmp.121, %tmp.123, %tmp.124, %tmp.126);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 128 8 ]
+        %tmp.127 = lgetv %dc;
+        symbol [ dc %tmp.127 128 8 10 ];
+        symbol [ drawText %tmp.128 128 11 19 ];
+        %tmp.128 = getv function %tmp.127 :drawText;
+        symbol [ screenW %tmp.130 129 12 19 ];
+        %tmp.130 = getv ? :screenW;
+        %tmp.131 = 2;
+        %tmp.132 = div %tmp.130 %tmp.131;
+        symbol [ screenH %tmp.134 130 12 19 ];
+        %tmp.134 = getv ? :screenH;
+        %tmp.135 = 58;
+        %tmp.136 = sub %tmp.134 %tmp.135;
+        symbol [ G %tmp.137 131 12 13 ];
+        %tmp.137 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.138 131 14 24 ];
+        %tmp.138 = getv %tmp.137 :FONT_XTINY;
+        %tmp.139 = "Start = Begin • Back = Cancel";
+        symbol [ G %tmp.140 133 12 13 ];
+        %tmp.140 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.141 133 14 33 ];
+        %tmp.141 = getv %tmp.140 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.127 %tmp.128(%tmp.132, %tmp.136, %tmp.138, %tmp.139, %tmp.141);
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_65_26_135_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 138; @symbol_functiondef = [adjustMinutes,138,13,26]; @symbol_param<0> = [delta,138,27,32]; ]
+    function adjustMinutes(delta) {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_138_34_149_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 139 8 ]
+        symbol [ minutes %tmp.1 139 8 15 ];
+        %tmp.1 = getv self :minutes;
+        %tmp.2 = lgetv %delta;
+        symbol [ delta %tmp.2 139 19 24 ];
+        %tmp.3 = add %tmp.1 %tmp.2;
+        symbol [ minutes ? 139 8 15 ];
+        putv self :minutes dup %tmp.3;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 141 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_141_8_145_8_if_stmt:
+        symbol [ minutes %tmp.5 141 12 19 ];
+        %tmp.5 = getv ? :minutes;
+        %tmp.6 = 1;
+        %tmp.7 = lt %tmp.5 %tmp.6;
+        bf %tmp.7 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_141_8_145_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_141_8_145_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_141_25_143_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 142 12 ]
+        %tmp.8 = 1;
+        symbol [ minutes ? 142 12 19 ];
+        putv self :minutes %tmp.8;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_141_25_143_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_141_8_145_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_141_8_145_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 143 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_143_15_145_8_if_stmt:
+        symbol [ minutes %tmp.10 143 19 26 ];
+        %tmp.10 = getv ? :minutes;
+        %tmp.11 = 120;
+        %tmp.12 = gt %tmp.10 %tmp.11;
+        bf %tmp.12 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_143_15_145_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_143_15_145_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_143_34_145_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 144 12 ]
+        %tmp.13 = 120;
+        symbol [ minutes ? 144 12 19 ];
+        putv self :minutes %tmp.13;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_143_34_145_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_143_15_145_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_143_15_145_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_141_8_145_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 147 8 ]
+        %tmp.14 = self;
+        symbol [ computeCycles %tmp.15 147 8 21 ];
+        %tmp.15 = getv function %tmp.14 :computeCycles;
+        invoke %tmp.14 %tmp.15();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 148 8 ]
+        symbol [ WatchUi %tmp.16 148 8 15 ];
+        %tmp.16 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.17 148 16 29 ];
+        %tmp.17 = getv function %tmp.16 :requestUpdate;
+        invoke %tmp.16 %tmp.17();
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_138_34_149_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 151; @symbol_functiondef = [getMinutes,151,13,23]; ]
+    function getMinutes() {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_151_26_153_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 152 8 ]
+        symbol [ minutes %tmp.2 152 15 22 ];
+        %tmp.2 = getv ? :minutes;
+        ret %tmp.2;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_151_26_153_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 155; @symbol_functiondef = [getNumCycles,155,13,25]; ]
+    function getNumCycles() {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_155_28_157_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 156 8 ]
+        symbol [ numCycles %tmp.2 156 15 24 ];
+        %tmp.2 = getv ? :numCycles;
+        ret %tmp.2;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_155_28_157_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 159; @symbol_functiondef = [getEffectiveSeconds,159,13,32]; ]
+    function getEffectiveSeconds() {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_159_35_161_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc" 160 8 ]
+        symbol [ effectiveSeconds %tmp.2 160 15 31 ];
+        %tmp.2 = getv ? :effectiveSeconds;
+        ret %tmp.2;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_TimerSettingsView_mc_159_35_161_4_stop:
+    }
+}
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\TimerSettingsView.mc"; @line = 1; ]
+<init> {
+}

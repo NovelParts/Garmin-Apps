@@ -1,0 +1,153 @@
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [WatchUi,1,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [Graphics,2,13,21]; ]
+using Toybox.Graphics;
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc"; @line = 4; @symbol_classdef = [SessionDurationView,4,6,25]; @symbol_extends<0> = [WatchUi,4,34,41]; @symbol_extends<1> = [View,4,42,46]; ]
+class SessionDurationView extends WatchUi.View {
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc"; @line = 4; ]
+    <init> {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc"; @line = 4; ]
+    static
+    <init> {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc"; @line = 6; @position = 8; @symbol_vardef = [minutes,6,8,15]; ]
+    var minutes;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc"; @line = 8; @symbol_functiondef = [initialize,8,13,23]; @symbol_param<0> = [startMinutes,8,24,36]; ]
+    function initialize(startMinutes) as Void {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_SessionDurationView_mc_8_38_11_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc" 9 8 ]
+        symbol [ View %tmp.2 9 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ initialize %tmp.3 9 13 23 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc" 10 8 ]
+        %tmp.4 = lgetv %startMinutes;
+        symbol [ startMinutes %tmp.4 10 18 30 ];
+        symbol [ minutes ? 10 8 15 ];
+        putv self :minutes %tmp.4;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_SessionDurationView_mc_8_38_11_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc"; @line = 13; @symbol_functiondef = [onUpdate,13,13,21]; @symbol_param<0> = [dc,13,22,24]; @symbol_param<0>_type<0> = [Graphics,13,28,36]; @symbol_param<0>_type<1> = [Dc,13,37,39]; ]
+    function onUpdate(dc as Graphics.Dc) {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_SessionDurationView_mc_13_41_46_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc" 14 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 14 8 10 ];
+        symbol [ clear %tmp.2 14 11 16 ];
+        %tmp.2 = getv function %tmp.1 :clear;
+        invoke %tmp.1 %tmp.2();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc" 15 8 ]
+        %tmp.3 = lgetv %dc;
+        symbol [ dc %tmp.3 15 8 10 ];
+        symbol [ setColor %tmp.4 15 11 19 ];
+        %tmp.4 = getv function %tmp.3 :setColor;
+        symbol [ Graphics %tmp.5 15 20 28 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.6 15 29 40 ];
+        %tmp.6 = getv %tmp.5 :COLOR_WHITE;
+        symbol [ Graphics %tmp.7 15 42 50 ];
+        %tmp.7 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.8 15 51 62 ];
+        %tmp.8 = getv %tmp.7 :COLOR_BLACK;
+        invoke %tmp.3 %tmp.4(%tmp.6, %tmp.8);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc" 17 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_SessionDurationView_mc_13_41_46_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_SessionDurationView_mc_13_41_46_4_stop" ]
+        %cx.1 = local;
+        symbol [ cx %cx.1 17 12 14 ];
+        %tmp.9 = lgetv %dc;
+        symbol [ dc %tmp.9 17 17 19 ];
+        symbol [ getWidth %tmp.10 17 20 28 ];
+        %tmp.10 = getv function %tmp.9 :getWidth;
+        %tmp.11 = invoke %tmp.9 %tmp.10();
+        %tmp.12 = 2;
+        %tmp.13 = div %tmp.11 %tmp.12;
+        lputv %cx.1 %tmp.13;
+        symbol [ cx %cx.1 17 12 14 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc" 18 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_SessionDurationView_mc_13_41_46_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_SessionDurationView_mc_13_41_46_4_stop" ]
+        %cy.2 = local;
+        symbol [ cy %cy.2 18 12 14 ];
+        %tmp.14 = lgetv %dc;
+        symbol [ dc %tmp.14 18 17 19 ];
+        symbol [ getHeight %tmp.15 18 20 29 ];
+        %tmp.15 = getv function %tmp.14 :getHeight;
+        %tmp.16 = invoke %tmp.14 %tmp.15();
+        %tmp.17 = 2;
+        %tmp.18 = div %tmp.16 %tmp.17;
+        lputv %cy.2 %tmp.18;
+        symbol [ cy %cy.2 18 12 14 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc" 21 8 ]
+        %tmp.19 = lgetv %dc;
+        symbol [ dc %tmp.19 21 8 10 ];
+        symbol [ drawText %tmp.20 21 11 19 ];
+        %tmp.20 = getv function %tmp.19 :drawText;
+        %tmp.21 = lgetv %cx.1;
+        symbol [ cx %tmp.21 22 12 14 ];
+        %tmp.22 = lgetv %cy.2;
+        symbol [ cy %tmp.22 23 12 14 ];
+        %tmp.23 = 40;
+        %tmp.24 = sub %tmp.22 %tmp.23;
+        symbol [ Graphics %tmp.25 24 12 20 ];
+        %tmp.25 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.26 24 21 31 ];
+        %tmp.26 = getv %tmp.25 :FONT_SMALL;
+        %tmp.27 = "Set Session Length";
+        symbol [ Graphics %tmp.28 26 12 20 ];
+        %tmp.28 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.29 26 21 40 ];
+        %tmp.29 = getv %tmp.28 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.19 %tmp.20(%tmp.21, %tmp.24, %tmp.26, %tmp.27, %tmp.29);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc" 30 8 ]
+        %tmp.30 = lgetv %dc;
+        symbol [ dc %tmp.30 30 8 10 ];
+        symbol [ drawText %tmp.31 30 11 19 ];
+        %tmp.31 = getv function %tmp.30 :drawText;
+        %tmp.32 = lgetv %cx.1;
+        symbol [ cx %tmp.32 31 12 14 ];
+        %tmp.33 = lgetv %cy.2;
+        symbol [ cy %tmp.33 32 12 14 ];
+        %tmp.34 = 10;
+        %tmp.35 = sub %tmp.33 %tmp.34;
+        symbol [ Graphics %tmp.36 33 12 20 ];
+        %tmp.36 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.37 33 21 31 ];
+        %tmp.37 = getv %tmp.36 :FONT_XTINY;
+        %tmp.38 = "Minutes (UP/DOWN, START to confirm)";
+        symbol [ Graphics %tmp.39 35 12 20 ];
+        %tmp.39 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.40 35 21 40 ];
+        %tmp.40 = getv %tmp.39 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.30 %tmp.31(%tmp.32, %tmp.35, %tmp.37, %tmp.38, %tmp.40);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc" 39 8 ]
+        %tmp.41 = lgetv %dc;
+        symbol [ dc %tmp.41 39 8 10 ];
+        symbol [ drawText %tmp.42 39 11 19 ];
+        %tmp.42 = getv function %tmp.41 :drawText;
+        %tmp.43 = lgetv %cx.1;
+        symbol [ cx %tmp.43 40 12 14 ];
+        %tmp.44 = lgetv %cy.2;
+        symbol [ cy %tmp.44 41 12 14 ];
+        %tmp.45 = 15;
+        %tmp.46 = add %tmp.44 %tmp.45;
+        symbol [ Graphics %tmp.47 42 12 20 ];
+        %tmp.47 = getm $.Toybox.Graphics;
+        symbol [ FONT_LARGE %tmp.48 42 21 31 ];
+        %tmp.48 = getv %tmp.47 :FONT_LARGE;
+        symbol [ minutes %tmp.50 43 12 19 ];
+        %tmp.50 = getv ? :minutes;
+        symbol [ toString %tmp.51 43 20 28 ];
+        %tmp.51 = getv function %tmp.50 :toString;
+        %tmp.52 = invoke %tmp.50 %tmp.51();
+        symbol [ Graphics %tmp.53 44 12 20 ];
+        %tmp.53 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.54 44 21 40 ];
+        %tmp.54 = getv %tmp.53 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.41 %tmp.42(%tmp.43, %tmp.46, %tmp.48, %tmp.52, %tmp.54);
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_SessionDurationView_mc_13_41_46_4_stop:
+    }
+}
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\SessionDurationView.mc"; @line = 1; ]
+<init> {
+}

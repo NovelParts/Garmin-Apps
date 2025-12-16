@@ -1,0 +1,88 @@
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [WatchUi,1,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc"; @line = 3; @symbol_classdef = [MenuDelegate,3,6,18]; @symbol_extends<0> = [WatchUi,3,27,34]; @symbol_extends<1> = [InputDelegate,3,35,48]; ]
+class MenuDelegate extends WatchUi.InputDelegate {
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc"; @line = 3; ]
+    <init> {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc"; @line = 3; ]
+    static
+    <init> {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc"; @line = 5; @position = 8; @symbol_vardef = [view,5,8,12]; ]
+    var view;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc"; @line = 7; @symbol_functiondef = [initialize,7,13,23]; @symbol_param<0> = [v,7,24,25]; ]
+    function initialize(v) as Void {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_MenuDelegate_mc_7_27_10_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc" 8 8 ]
+        symbol [ InputDelegate %tmp.2 8 8 21 ];
+        %tmp.2 = getv ? :InputDelegate;
+        symbol [ initialize %tmp.3 8 22 32 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc" 9 8 ]
+        %tmp.4 = lgetv %v;
+        symbol [ v %tmp.4 9 15 16 ];
+        symbol [ view ? 9 8 12 ];
+        putv self :view %tmp.4;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_MenuDelegate_mc_7_27_10_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc"; @line = 13; @symbol_functiondef = [onKey,13,13,18]; @symbol_param<0> = [evt,13,19,22]; ]
+    function onKey(evt) {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_MenuDelegate_mc_13_24_24_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc" 14 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_MenuDelegate_mc_13_24_24_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_MenuDelegate_mc_13_24_24_4_stop" ]
+        %key.1 = local;
+        symbol [ key %key.1 14 12 15 ];
+        %tmp.1 = lgetv %evt;
+        symbol [ evt %tmp.1 14 18 21 ];
+        symbol [ getKey %tmp.2 14 22 28 ];
+        %tmp.2 = getv function %tmp.1 :getKey;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %key.1 %tmp.3;
+        symbol [ key %key.1 14 12 15 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc" 17 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_MenuDelegate_mc_17_8_20_8_if_stmt:
+        %tmp.4 = lgetv %key.1;
+        symbol [ key %tmp.4 17 12 15 ];
+        symbol [ WatchUi %tmp.5 17 19 26 ];
+        %tmp.5 = getm $.Toybox.WatchUi;
+        symbol [ KEY_ESC %tmp.6 17 27 34 ];
+        %tmp.6 = getv %tmp.5 :KEY_ESC;
+        %tmp.7 = eq %tmp.4 %tmp.6;
+        bf %tmp.7 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_MenuDelegate_mc_17_8_20_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_MenuDelegate_mc_17_8_20_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_MenuDelegate_mc_17_36_20_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc" 18 12 ]
+        symbol [ WatchUi %tmp.8 18 12 19 ];
+        %tmp.8 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.9 18 20 27 ];
+        %tmp.9 = getv function %tmp.8 :popView;
+        symbol [ WatchUi %tmp.10 18 28 35 ];
+        %tmp.10 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_DOWN %tmp.11 18 36 46 ];
+        %tmp.11 = getv %tmp.10 :SLIDE_DOWN;
+        invoke %tmp.8 %tmp.9(%tmp.11);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc" 19 12 ]
+        %tmp.12 = true;
+        ret %tmp.12;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_MenuDelegate_mc_17_36_20_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_MenuDelegate_mc_17_8_20_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_MenuDelegate_mc_17_8_20_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc" 23 8 ]
+        %tmp.13 = false;
+        ret %tmp.13;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_MenuDelegate_mc_13_24_24_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc"; @line = 27; @symbol_functiondef = [onSelect,27,13,21]; @symbol_param<0> = [item,27,22,26]; ]
+    function onSelect(item) {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_MenuDelegate_mc_27_28_30_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc" 29 8 ]
+        %tmp.1 = true;
+        ret %tmp.1;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_MenuDelegate_mc_27_28_30_4_stop:
+    }
+}
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\MenuDelegate.mc"; @line = 1; ]
+<init> {
+}

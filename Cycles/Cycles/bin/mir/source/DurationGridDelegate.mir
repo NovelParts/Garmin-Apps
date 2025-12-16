@@ -1,0 +1,274 @@
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [WatchUi,1,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc"; @line = 3; @symbol_classdef = [DurationGridDelegate,3,6,26]; @symbol_extends<0> = [WatchUi,3,35,42]; @symbol_extends<1> = [InputDelegate,3,43,56]; ]
+class DurationGridDelegate extends WatchUi.InputDelegate {
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc"; @line = 3; ]
+    <init> {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc"; @line = 3; ]
+    static
+    <init> {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc"; @line = 5; @position = 8; @symbol_vardef = [view,5,8,12]; ]
+    var view;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc"; @line = 6; @position = 8; @symbol_vardef = [worldView,6,8,17]; ]
+    var worldView;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc"; @line = 8; @symbol_functiondef = [initialize,8,13,23]; @symbol_param<0> = [v,8,24,25]; @symbol_param<1> = [wv,8,27,29]; ]
+    function initialize(v, wv) as Void {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_8_31_12_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 9 8 ]
+        symbol [ InputDelegate %tmp.2 9 8 21 ];
+        %tmp.2 = getv ? :InputDelegate;
+        symbol [ initialize %tmp.3 9 22 32 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 10 8 ]
+        %tmp.4 = lgetv %v;
+        symbol [ v %tmp.4 10 20 21 ];
+        symbol [ view ? 10 8 12 ];
+        putv self :view %tmp.4;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 11 8 ]
+        %tmp.5 = lgetv %wv;
+        symbol [ wv %tmp.5 11 20 22 ];
+        symbol [ worldView ? 11 8 17 ];
+        putv self :worldView %tmp.5;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_8_31_12_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc"; @line = 14; @symbol_functiondef = [onKey,14,13,18]; @symbol_param<0> = [evt,14,19,22]; ]
+    function onKey(evt) {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_14_24_45_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 15 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_14_24_45_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_14_24_45_4_stop" ]
+        %key.1 = local;
+        symbol [ key %key.1 15 12 15 ];
+        %tmp.1 = lgetv %evt;
+        symbol [ evt %tmp.1 15 18 21 ];
+        symbol [ getKey %tmp.2 15 22 28 ];
+        %tmp.2 = getv function %tmp.1 :getKey;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %key.1 %tmp.3;
+        symbol [ key %key.1 15 12 15 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 17 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_17_8_42_8_if_stmt:
+        %tmp.4 = lgetv %key.1;
+        symbol [ key %tmp.4 17 12 15 ];
+        symbol [ WatchUi %tmp.5 17 19 26 ];
+        %tmp.5 = getm $.Toybox.WatchUi;
+        symbol [ KEY_LEFT %tmp.6 17 27 35 ];
+        %tmp.6 = getv %tmp.5 :KEY_LEFT;
+        %tmp.7 = eq %tmp.4 %tmp.6;
+        bf %tmp.7 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_17_8_42_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_17_8_42_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_17_37_20_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 18 12 ]
+        symbol [ view %tmp.9 18 12 16 ];
+        %tmp.9 = getv ? :view;
+        symbol [ moveSelection %tmp.10 18 17 30 ];
+        %tmp.10 = getv function %tmp.9 :moveSelection;
+        %tmp.11 = -1;
+        invoke %tmp.9 %tmp.10(%tmp.11);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 19 12 ]
+        %tmp.12 = true;
+        ret %tmp.12;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_17_37_20_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_17_8_42_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_17_8_42_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 20 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_20_15_42_8_if_stmt:
+        %tmp.13 = lgetv %key.1;
+        symbol [ key %tmp.13 20 19 22 ];
+        symbol [ WatchUi %tmp.14 20 26 33 ];
+        %tmp.14 = getm $.Toybox.WatchUi;
+        symbol [ KEY_RIGHT %tmp.15 20 34 43 ];
+        %tmp.15 = getv %tmp.14 :KEY_RIGHT;
+        %tmp.16 = eq %tmp.13 %tmp.15;
+        bf %tmp.16 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_20_15_42_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_20_15_42_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_20_45_23_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 21 12 ]
+        symbol [ view %tmp.18 21 12 16 ];
+        %tmp.18 = getv ? :view;
+        symbol [ moveSelection %tmp.19 21 17 30 ];
+        %tmp.19 = getv function %tmp.18 :moveSelection;
+        %tmp.20 = 1;
+        invoke %tmp.18 %tmp.19(%tmp.20);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 22 12 ]
+        %tmp.21 = true;
+        ret %tmp.21;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_20_45_23_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_20_15_42_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_20_15_42_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 23 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_23_15_42_8_if_stmt:
+        %tmp.22 = lgetv %key.1;
+        symbol [ key %tmp.22 23 19 22 ];
+        symbol [ WatchUi %tmp.23 23 26 33 ];
+        %tmp.23 = getm $.Toybox.WatchUi;
+        symbol [ KEY_UP %tmp.24 23 34 40 ];
+        %tmp.24 = getv %tmp.23 :KEY_UP;
+        %tmp.25 = eq %tmp.22 %tmp.24;
+        bf %tmp.25 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_23_15_42_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_23_15_42_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_23_42_26_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 24 12 ]
+        symbol [ view %tmp.27 24 12 16 ];
+        %tmp.27 = getv ? :view;
+        symbol [ adjustCurrent %tmp.28 24 17 30 ];
+        %tmp.28 = getv function %tmp.27 :adjustCurrent;
+        %tmp.29 = +1;
+        invoke %tmp.27 %tmp.28(%tmp.29);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 25 12 ]
+        %tmp.30 = true;
+        ret %tmp.30;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_23_42_26_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_23_15_42_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_23_15_42_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 26 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_26_15_42_8_if_stmt:
+        %tmp.31 = lgetv %key.1;
+        symbol [ key %tmp.31 26 19 22 ];
+        symbol [ WatchUi %tmp.32 26 26 33 ];
+        %tmp.32 = getm $.Toybox.WatchUi;
+        symbol [ KEY_DOWN %tmp.33 26 34 42 ];
+        %tmp.33 = getv %tmp.32 :KEY_DOWN;
+        %tmp.34 = eq %tmp.31 %tmp.33;
+        bf %tmp.34 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_26_15_42_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_26_15_42_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_26_44_29_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 27 12 ]
+        symbol [ view %tmp.36 27 12 16 ];
+        %tmp.36 = getv ? :view;
+        symbol [ adjustCurrent %tmp.37 27 17 30 ];
+        %tmp.37 = getv function %tmp.36 :adjustCurrent;
+        %tmp.38 = -1;
+        invoke %tmp.36 %tmp.37(%tmp.38);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 28 12 ]
+        %tmp.39 = true;
+        ret %tmp.39;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_26_44_29_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_26_15_42_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_26_15_42_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 29 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_29_15_42_8_if_stmt:
+        %tmp.40 = lgetv %key.1;
+        symbol [ key %tmp.40 29 19 22 ];
+        symbol [ WatchUi %tmp.41 29 26 33 ];
+        %tmp.41 = getm $.Toybox.WatchUi;
+        symbol [ KEY_ENTER %tmp.42 29 34 43 ];
+        %tmp.42 = getv %tmp.41 :KEY_ENTER;
+        %tmp.43 = eq %tmp.40 %tmp.42;
+        bf %tmp.43 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_29_15_42_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_29_15_42_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_29_45_39_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 31 12 ]
+        symbol [ worldView %tmp.44 31 12 21 ];
+        %tmp.44 = getv self :worldView;
+        symbol [ view %tmp.46 31 39 43 ];
+        %tmp.46 = getv ? :view;
+        symbol [ getDurations %tmp.47 31 44 56 ];
+        %tmp.47 = getv function %tmp.46 :getDurations;
+        %tmp.48 = invoke %tmp.46 %tmp.47();
+        symbol [ phaseDurations ? 31 22 36 ];
+        putv %tmp.44 :phaseDurations %tmp.48;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 34 12 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_29_45_39_8_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_29_45_39_8_stop" ]
+        %nextView.2 = local;
+        symbol [ nextView %nextView.2 34 16 24 ];
+        symbol [ TimerSettingsView %tmp.52 34 35 52 ];
+        %tmp.52 = getv ? :TimerSettingsView;
+        symbol [ worldView %tmp.54 34 53 62 ];
+        %tmp.54 = getv ? :worldView;
+        %tmp.49 = newc %tmp.52 (%tmp.54);
+        lputv %nextView.2 %tmp.49;
+        symbol [ nextView %nextView.2 34 16 24 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 35 12 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_29_45_39_8_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_29_45_39_8_stop" ]
+        %nextDelegate.3 = local;
+        symbol [ nextDelegate %nextDelegate.3 35 16 28 ];
+        symbol [ TimerSettingsDelegate %tmp.58 35 35 56 ];
+        %tmp.58 = getv ? :TimerSettingsDelegate;
+        %tmp.59 = lgetv %nextView.2;
+        symbol [ nextView %tmp.59 35 57 65 ];
+        symbol [ worldView %tmp.61 35 67 76 ];
+        %tmp.61 = getv ? :worldView;
+        %tmp.55 = newc %tmp.58 (%tmp.59, %tmp.61);
+        lputv %nextDelegate.3 %tmp.55;
+        symbol [ nextDelegate %nextDelegate.3 35 16 28 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 37 12 ]
+        symbol [ WatchUi %tmp.62 37 12 19 ];
+        %tmp.62 = getm $.Toybox.WatchUi;
+        symbol [ pushView %tmp.63 37 20 28 ];
+        %tmp.63 = getv function %tmp.62 :pushView;
+        %tmp.64 = lgetv %nextView.2;
+        symbol [ nextView %tmp.64 37 29 37 ];
+        %tmp.65 = lgetv %nextDelegate.3;
+        symbol [ nextDelegate %tmp.65 37 39 51 ];
+        symbol [ WatchUi %tmp.66 37 53 60 ];
+        %tmp.66 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_LEFT %tmp.67 37 61 71 ];
+        %tmp.67 = getv %tmp.66 :SLIDE_LEFT;
+        invoke %tmp.62 %tmp.63(%tmp.64, %tmp.65, %tmp.67);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 38 12 ]
+        %tmp.68 = true;
+        ret %tmp.68;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_29_45_39_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_29_15_42_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_29_15_42_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 39 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_39_15_42_8_if_stmt:
+        %tmp.69 = lgetv %key.1;
+        symbol [ key %tmp.69 39 19 22 ];
+        symbol [ WatchUi %tmp.70 39 26 33 ];
+        %tmp.70 = getm $.Toybox.WatchUi;
+        symbol [ KEY_ESC %tmp.71 39 34 41 ];
+        %tmp.71 = getv %tmp.70 :KEY_ESC;
+        %tmp.72 = eq %tmp.69 %tmp.71;
+        bf %tmp.72 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_39_15_42_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_39_15_42_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_39_43_42_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 40 12 ]
+        symbol [ WatchUi %tmp.73 40 12 19 ];
+        %tmp.73 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.74 40 20 27 ];
+        %tmp.74 = getv function %tmp.73 :popView;
+        symbol [ WatchUi %tmp.75 40 28 35 ];
+        %tmp.75 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_DOWN %tmp.76 40 36 46 ];
+        %tmp.76 = getv %tmp.75 :SLIDE_DOWN;
+        invoke %tmp.73 %tmp.74(%tmp.76);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 41 12 ]
+        %tmp.77 = true;
+        ret %tmp.77;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_39_43_42_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_39_15_42_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_39_15_42_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_29_15_42_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_26_15_42_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_23_15_42_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_20_15_42_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_17_8_42_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 44 8 ]
+        %tmp.78 = false;
+        ret %tmp.78;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_14_24_45_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc"; @line = 47; @symbol_functiondef = [onTap,47,13,18]; @symbol_param<0> = [clickEvent,47,19,29]; ]
+    function onTap(clickEvent) {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_47_31_50_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 48 8 ]
+        symbol [ view %tmp.2 48 8 12 ];
+        %tmp.2 = getv ? :view;
+        symbol [ handleTap %tmp.3 48 13 22 ];
+        %tmp.3 = getv function %tmp.2 :handleTap;
+        %tmp.4 = lgetv %clickEvent;
+        symbol [ clickEvent %tmp.4 48 23 33 ];
+        invoke %tmp.2 %tmp.3(%tmp.4);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc" 49 8 ]
+        %tmp.5 = true;
+        ret %tmp.5;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_DurationGridDelegate_mc_47_31_50_4_stop:
+    }
+}
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\DurationGridDelegate.mc"; @line = 1; ]
+<init> {
+}

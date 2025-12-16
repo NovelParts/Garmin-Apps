@@ -1,0 +1,246 @@
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [WatchUi,1,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc"; @line = 3; @symbol_classdef = [PhaseDurationDelegate,3,6,27]; @symbol_extends<0> = [WatchUi,3,36,43]; @symbol_extends<1> = [InputDelegate,3,44,57]; ]
+class PhaseDurationDelegate extends WatchUi.InputDelegate {
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc"; @line = 3; ]
+    <init> {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc"; @line = 3; ]
+    static
+    <init> {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc"; @line = 5; @position = 8; @symbol_vardef = [view,5,8,12]; ]
+    var view;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc"; @line = 6; @position = 8; @symbol_vardef = [worldView,6,8,17]; ]
+    var worldView;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc"; @line = 8; @symbol_functiondef = [initialize,8,13,23]; @symbol_param<0> = [v,8,24,25]; @symbol_param<0>_type<0> = [PhaseDurationView,8,29,46]; @symbol_param<1> = [wv,8,48,50]; @symbol_param<1>_type<0> = [WorldView,8,54,63]; ]
+    function initialize(v as PhaseDurationView, wv as WorldView) as Void {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_8_65_12_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 9 8 ]
+        symbol [ InputDelegate %tmp.2 9 8 21 ];
+        %tmp.2 = getv ? :InputDelegate;
+        symbol [ initialize %tmp.3 9 22 32 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 10 8 ]
+        %tmp.4 = lgetv %v;
+        symbol [ v %tmp.4 10 20 21 ];
+        symbol [ view ? 10 8 12 ];
+        putv self :view %tmp.4;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 11 8 ]
+        %tmp.5 = lgetv %wv;
+        symbol [ wv %tmp.5 11 20 22 ];
+        symbol [ worldView ? 11 8 17 ];
+        putv self :worldView %tmp.5;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_8_65_12_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc"; @line = 15; @symbol_functiondef = [onKey,15,13,18]; @symbol_param<0> = [evt,15,19,22]; @symbol_param<0>_type<0> = [WatchUi,15,26,33]; @symbol_param<0>_type<1> = [KeyEvent,15,34,42]; ]
+    function onKey(evt as WatchUi.KeyEvent) {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_15_44_42_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 16 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_15_44_42_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_15_44_42_4_stop" ]
+        %key.1 = local;
+        symbol [ key %key.1 16 12 15 ];
+        %tmp.1 = lgetv %evt;
+        symbol [ evt %tmp.1 16 18 21 ];
+        symbol [ getKey %tmp.2 16 22 28 ];
+        %tmp.2 = getv function %tmp.1 :getKey;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %key.1 %tmp.3;
+        symbol [ key %key.1 16 12 15 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 18 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_18_8_39_8_if_stmt:
+        %tmp.4 = lgetv %key.1;
+        symbol [ key %tmp.4 18 12 15 ];
+        symbol [ WatchUi %tmp.5 18 19 26 ];
+        %tmp.5 = getm $.Toybox.WatchUi;
+        symbol [ KEY_LEFT %tmp.6 18 27 35 ];
+        %tmp.6 = getv %tmp.5 :KEY_LEFT;
+        %tmp.7 = eq %tmp.4 %tmp.6;
+        bf %tmp.7 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_18_8_39_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_18_8_39_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_18_37_21_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 19 12 ]
+        symbol [ view %tmp.9 19 12 16 ];
+        %tmp.9 = getv ? :view;
+        symbol [ moveSelection %tmp.10 19 17 30 ];
+        %tmp.10 = getv function %tmp.9 :moveSelection;
+        %tmp.11 = -1;
+        invoke %tmp.9 %tmp.10(%tmp.11);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 20 12 ]
+        %tmp.12 = true;
+        ret %tmp.12;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_18_37_21_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_18_8_39_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_18_8_39_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 21 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_21_15_39_8_if_stmt:
+        %tmp.13 = lgetv %key.1;
+        symbol [ key %tmp.13 21 19 22 ];
+        symbol [ WatchUi %tmp.14 21 26 33 ];
+        %tmp.14 = getm $.Toybox.WatchUi;
+        symbol [ KEY_RIGHT %tmp.15 21 34 43 ];
+        %tmp.15 = getv %tmp.14 :KEY_RIGHT;
+        %tmp.16 = eq %tmp.13 %tmp.15;
+        bf %tmp.16 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_21_15_39_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_21_15_39_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_21_45_24_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 22 12 ]
+        symbol [ view %tmp.18 22 12 16 ];
+        %tmp.18 = getv ? :view;
+        symbol [ moveSelection %tmp.19 22 17 30 ];
+        %tmp.19 = getv function %tmp.18 :moveSelection;
+        %tmp.20 = 1;
+        invoke %tmp.18 %tmp.19(%tmp.20);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 23 12 ]
+        %tmp.21 = true;
+        ret %tmp.21;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_21_45_24_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_21_15_39_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_21_15_39_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 24 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_24_15_39_8_if_stmt:
+        %tmp.22 = lgetv %key.1;
+        symbol [ key %tmp.22 24 19 22 ];
+        symbol [ WatchUi %tmp.23 24 26 33 ];
+        %tmp.23 = getm $.Toybox.WatchUi;
+        symbol [ KEY_UP %tmp.24 24 34 40 ];
+        %tmp.24 = getv %tmp.23 :KEY_UP;
+        %tmp.25 = eq %tmp.22 %tmp.24;
+        bf %tmp.25 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_24_15_39_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_24_15_39_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_24_42_27_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 25 12 ]
+        symbol [ view %tmp.27 25 12 16 ];
+        %tmp.27 = getv ? :view;
+        symbol [ adjustCurrent %tmp.28 25 17 30 ];
+        %tmp.28 = getv function %tmp.27 :adjustCurrent;
+        %tmp.29 = +1;
+        invoke %tmp.27 %tmp.28(%tmp.29);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 26 12 ]
+        %tmp.30 = true;
+        ret %tmp.30;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_24_42_27_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_24_15_39_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_24_15_39_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 27 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_27_15_39_8_if_stmt:
+        %tmp.31 = lgetv %key.1;
+        symbol [ key %tmp.31 27 19 22 ];
+        symbol [ WatchUi %tmp.32 27 26 33 ];
+        %tmp.32 = getm $.Toybox.WatchUi;
+        symbol [ KEY_DOWN %tmp.33 27 34 42 ];
+        %tmp.33 = getv %tmp.32 :KEY_DOWN;
+        %tmp.34 = eq %tmp.31 %tmp.33;
+        bf %tmp.34 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_27_15_39_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_27_15_39_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_27_44_30_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 28 12 ]
+        symbol [ view %tmp.36 28 12 16 ];
+        %tmp.36 = getv ? :view;
+        symbol [ adjustCurrent %tmp.37 28 17 30 ];
+        %tmp.37 = getv function %tmp.36 :adjustCurrent;
+        %tmp.38 = -1;
+        invoke %tmp.36 %tmp.37(%tmp.38);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 29 12 ]
+        %tmp.39 = true;
+        ret %tmp.39;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_27_44_30_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_27_15_39_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_27_15_39_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 30 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_30_15_39_8_if_stmt:
+        %tmp.40 = lgetv %key.1;
+        symbol [ key %tmp.40 30 19 22 ];
+        symbol [ WatchUi %tmp.41 30 26 33 ];
+        %tmp.41 = getm $.Toybox.WatchUi;
+        symbol [ KEY_ENTER %tmp.42 30 34 43 ];
+        %tmp.42 = getv %tmp.41 :KEY_ENTER;
+        %tmp.43 = eq %tmp.40 %tmp.42;
+        bf %tmp.43 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_30_15_39_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_30_15_39_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_30_45_35_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 32 12 ]
+        symbol [ worldView %tmp.44 32 12 21 ];
+        %tmp.44 = getv self :worldView;
+        symbol [ view %tmp.46 32 39 43 ];
+        %tmp.46 = getv ? :view;
+        symbol [ getDurations %tmp.47 32 44 56 ];
+        %tmp.47 = getv function %tmp.46 :getDurations;
+        %tmp.48 = invoke %tmp.46 %tmp.47();
+        symbol [ phaseDurations ? 32 22 36 ];
+        putv %tmp.44 :phaseDurations %tmp.48;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 33 12 ]
+        symbol [ WatchUi %tmp.49 33 12 19 ];
+        %tmp.49 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.50 33 20 27 ];
+        %tmp.50 = getv function %tmp.49 :popView;
+        symbol [ WatchUi %tmp.51 33 28 35 ];
+        %tmp.51 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_DOWN %tmp.52 33 36 46 ];
+        %tmp.52 = getv %tmp.51 :SLIDE_DOWN;
+        invoke %tmp.49 %tmp.50(%tmp.52);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 34 12 ]
+        %tmp.53 = true;
+        ret %tmp.53;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_30_45_35_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_30_15_39_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_30_15_39_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 35 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_35_15_39_8_if_stmt:
+        %tmp.54 = lgetv %key.1;
+        symbol [ key %tmp.54 35 19 22 ];
+        symbol [ WatchUi %tmp.55 35 26 33 ];
+        %tmp.55 = getm $.Toybox.WatchUi;
+        symbol [ KEY_ESC %tmp.56 35 34 41 ];
+        %tmp.56 = getv %tmp.55 :KEY_ESC;
+        %tmp.57 = eq %tmp.54 %tmp.56;
+        bf %tmp.57 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_35_15_39_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_35_15_39_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_35_43_39_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 37 12 ]
+        symbol [ WatchUi %tmp.58 37 12 19 ];
+        %tmp.58 = getm $.Toybox.WatchUi;
+        symbol [ popView %tmp.59 37 20 27 ];
+        %tmp.59 = getv function %tmp.58 :popView;
+        symbol [ WatchUi %tmp.60 37 28 35 ];
+        %tmp.60 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_DOWN %tmp.61 37 36 46 ];
+        %tmp.61 = getv %tmp.60 :SLIDE_DOWN;
+        invoke %tmp.58 %tmp.59(%tmp.61);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 38 12 ]
+        %tmp.62 = true;
+        ret %tmp.62;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_35_43_39_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_35_15_39_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_35_15_39_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_30_15_39_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_27_15_39_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_24_15_39_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_21_15_39_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_18_8_39_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 41 8 ]
+        %tmp.63 = false;
+        ret %tmp.63;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_15_44_42_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc"; @line = 45; @symbol_functiondef = [onTap,45,13,18]; @symbol_param<0> = [clickEvent,45,19,29]; @symbol_param<0>_type<0> = [WatchUi,45,33,40]; @symbol_param<0>_type<1> = [ClickEvent,45,41,51]; ]
+    function onTap(clickEvent as WatchUi.ClickEvent) {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_45_53_48_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 46 8 ]
+        symbol [ view %tmp.2 46 8 12 ];
+        %tmp.2 = getv ? :view;
+        symbol [ handleTap %tmp.3 46 13 22 ];
+        %tmp.3 = getv function %tmp.2 :handleTap;
+        %tmp.4 = lgetv %clickEvent;
+        symbol [ clickEvent %tmp.4 46 23 33 ];
+        invoke %tmp.2 %tmp.3(%tmp.4);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc" 47 8 ]
+        %tmp.5 = true;
+        ret %tmp.5;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_PhaseDurationDelegate_mc_45_53_48_4_stop:
+    }
+}
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\PhaseDurationDelegate.mc"; @line = 1; ]
+<init> {
+}

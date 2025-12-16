@@ -1,0 +1,1054 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+<manifest filename="G:\Fenix App\HelloWorld\Cycles\Cycles\manifest.xml"/>
+<pcToLineNum>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="1" lineNum="3" parent="globals/SessionDurationDelegate" pc="268435460" symbol="&lt;init&gt;"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\CyclesApp.mc" id="2" lineNum="4" parent="globals/CyclesApp" pc="268435472" symbol="&lt;init&gt;"/>
+<entry filename="g:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\bin\\gen\\006-B4375-00\\source\\Rez.mcgen" id="3" lineNum="7" parent="globals/Rez" pc="268435484" symbol="&lt;init&gt;"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\WorldView.mc" id="4" lineNum="4" parent="globals/WorldView" pc="268435504" symbol="&lt;init&gt;"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="5" lineNum="3" parent="globals/BreathingRunDelegate" pc="268435516" symbol="&lt;init&gt;"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationView.mc" id="6" lineNum="4" parent="globals/SessionDurationView" pc="268435528" symbol="&lt;init&gt;"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\MenuDelegate.mc" id="7" lineNum="3" parent="globals/MenuDelegate" pc="268435540" symbol="&lt;init&gt;"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="8" lineNum="3" parent="globals/TimerSettingsDelegate" pc="268435552" symbol="&lt;init&gt;"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="9" lineNum="4" parent="globals/TimerSettingsView" pc="268435564" symbol="&lt;init&gt;"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="10" lineNum="5" parent="globals/DurationGridView" pc="268435576" symbol="&lt;init&gt;"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="11" lineNum="8" parent="globals/BreathingRunView" pc="268435588" symbol="&lt;init&gt;"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="12" lineNum="3" parent="globals/Delegate" pc="268435600" symbol="&lt;init&gt;"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="13" lineNum="3" parent="globals/DurationGridDelegate" pc="268435612" symbol="&lt;init&gt;"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="14" lineNum="7" parent="globals/SessionDurationDelegate" pc="268435624" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="14" lineNum="8" parent="globals/SessionDurationDelegate" pc="268435626" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="14" lineNum="9" parent="globals/SessionDurationDelegate" pc="268435638" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="15" lineNum="12" parent="globals/SessionDurationDelegate" pc="268435648" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="15" lineNum="14" parent="globals/SessionDurationDelegate" pc="268435651" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="15" lineNum="17" parent="globals/SessionDurationDelegate" pc="268435660" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="15" lineNum="18" parent="globals/SessionDurationDelegate" pc="268435668" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="15" lineNum="19" parent="globals/SessionDurationDelegate" pc="268435687" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="15" lineNum="20" parent="globals/SessionDurationDelegate" pc="268435703" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="15" lineNum="22" parent="globals/SessionDurationDelegate" pc="268435719" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="15" lineNum="26" parent="globals/SessionDurationDelegate" pc="268435733" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="15" lineNum="27" parent="globals/SessionDurationDelegate" pc="268435741" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="15" lineNum="28" parent="globals/SessionDurationDelegate" pc="268435760" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="15" lineNum="29" parent="globals/SessionDurationDelegate" pc="268435776" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="15" lineNum="31" parent="globals/SessionDurationDelegate" pc="268435792" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="15" lineNum="35" parent="globals/SessionDurationDelegate" pc="268435806" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="15" lineNum="36" parent="globals/SessionDurationDelegate" pc="268435814" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationDelegate.mc" id="15" lineNum="39" parent="globals/SessionDurationDelegate" pc="268435832" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\CyclesApp.mc" id="16" lineNum="10" parent="globals/CyclesApp" pc="268435834" symbol="onStart"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\CyclesApp.mc" id="17" lineNum="16" parent="globals/CyclesApp" pc="268435837" symbol="getInitialView"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\CyclesApp.mc" id="17" lineNum="17" parent="globals/CyclesApp" pc="268435840" symbol="getInitialView"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\CyclesApp.mc" id="17" lineNum="18" parent="globals/CyclesApp" pc="268435860" symbol="getInitialView"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\CyclesApp.mc" id="17" lineNum="19" parent="globals/CyclesApp" pc="268435882" symbol="getInitialView"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\CyclesApp.mc" id="18" lineNum="6" parent="globals/CyclesApp" pc="268435897" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\CyclesApp.mc" id="18" lineNum="7" parent="globals/CyclesApp" pc="268435899" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\CyclesApp.mc" id="19" lineNum="13" parent="globals/CyclesApp" pc="268435912" symbol="onStop"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\WorldView.mc" id="21" lineNum="12" parent="globals/WorldView" pc="268435915" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\WorldView.mc" id="21" lineNum="13" parent="globals/WorldView" pc="268435917" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\WorldView.mc" id="21" lineNum="15" parent="globals/WorldView" pc="268435929" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\WorldView.mc" id="21" lineNum="16" parent="globals/WorldView" pc="268435938" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\WorldView.mc" id="21" lineNum="17" parent="globals/WorldView" pc="268435950" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\WorldView.mc" id="21" lineNum="18" parent="globals/WorldView" pc="268435959" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\WorldView.mc" id="21" lineNum="19" parent="globals/WorldView" pc="268435968" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\WorldView.mc" id="23" lineNum="28" parent="globals/WorldView" pc="268436007" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\WorldView.mc" id="23" lineNum="30" parent="globals/WorldView" pc="268436010" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\WorldView.mc" id="23" lineNum="31" parent="globals/WorldView" pc="268436018" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\WorldView.mc" id="23" lineNum="33" parent="globals/WorldView" pc="268436034" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\WorldView.mc" id="23" lineNum="34" parent="globals/WorldView" pc="268436046" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\WorldView.mc" id="23" lineNum="37" parent="globals/WorldView" pc="268436058" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\WorldView.mc" id="23" lineNum="46" parent="globals/WorldView" pc="268436084" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="24" lineNum="8" parent="globals/BreathingRunDelegate" pc="268436114" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="24" lineNum="9" parent="globals/BreathingRunDelegate" pc="268436116" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="24" lineNum="10" parent="globals/BreathingRunDelegate" pc="268436128" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="24" lineNum="11" parent="globals/BreathingRunDelegate" pc="268436137" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="25" lineNum="48" parent="globals/BreathingRunDelegate" pc="268436147" symbol="onTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="25" lineNum="49" parent="globals/BreathingRunDelegate" pc="268436149" symbol="onTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="14" parent="globals/BreathingRunDelegate" pc="268436151" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="15" parent="globals/BreathingRunDelegate" pc="268436154" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="18" parent="globals/BreathingRunDelegate" pc="268436163" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="20" parent="globals/BreathingRunDelegate" pc="268436171" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="23" parent="globals/BreathingRunDelegate" pc="268436185" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="24" parent="globals/BreathingRunDelegate" pc="268436200" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="25" parent="globals/BreathingRunDelegate" pc="268436215" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="26" parent="globals/BreathingRunDelegate" pc="268436230" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="29" parent="globals/BreathingRunDelegate" pc="268436248" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="32" parent="globals/BreathingRunDelegate" pc="268436263" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="36" parent="globals/BreathingRunDelegate" pc="268436268" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="37" parent="globals/BreathingRunDelegate" pc="268436276" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="38" parent="globals/BreathingRunDelegate" pc="268436290" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="40" parent="globals/BreathingRunDelegate" pc="268436305" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="42" parent="globals/BreathingRunDelegate" pc="268436317" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunDelegate.mc" id="26" lineNum="45" parent="globals/BreathingRunDelegate" pc="268436322" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationView.mc" id="27" lineNum="8" parent="globals/SessionDurationView" pc="268436324" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationView.mc" id="27" lineNum="9" parent="globals/SessionDurationView" pc="268436326" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationView.mc" id="27" lineNum="10" parent="globals/SessionDurationView" pc="268436338" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationView.mc" id="28" lineNum="13" parent="globals/SessionDurationView" pc="268436348" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationView.mc" id="28" lineNum="14" parent="globals/SessionDurationView" pc="268436351" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationView.mc" id="28" lineNum="15" parent="globals/SessionDurationView" pc="268436359" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationView.mc" id="28" lineNum="17" parent="globals/SessionDurationView" pc="268436375" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationView.mc" id="28" lineNum="18" parent="globals/SessionDurationView" pc="268436387" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationView.mc" id="28" lineNum="21" parent="globals/SessionDurationView" pc="268436399" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationView.mc" id="28" lineNum="30" parent="globals/SessionDurationView" pc="268436425" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\SessionDurationView.mc" id="28" lineNum="39" parent="globals/SessionDurationView" pc="268436450" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\MenuDelegate.mc" id="29" lineNum="7" parent="globals/MenuDelegate" pc="268436483" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\MenuDelegate.mc" id="29" lineNum="8" parent="globals/MenuDelegate" pc="268436485" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\MenuDelegate.mc" id="29" lineNum="9" parent="globals/MenuDelegate" pc="268436497" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\MenuDelegate.mc" id="30" lineNum="13" parent="globals/MenuDelegate" pc="268436507" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\MenuDelegate.mc" id="30" lineNum="14" parent="globals/MenuDelegate" pc="268436510" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\MenuDelegate.mc" id="30" lineNum="17" parent="globals/MenuDelegate" pc="268436519" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\MenuDelegate.mc" id="30" lineNum="18" parent="globals/MenuDelegate" pc="268436527" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\MenuDelegate.mc" id="30" lineNum="19" parent="globals/MenuDelegate" pc="268436542" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\MenuDelegate.mc" id="30" lineNum="23" parent="globals/MenuDelegate" pc="268436547" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\MenuDelegate.mc" id="31" lineNum="27" parent="globals/MenuDelegate" pc="268436549" symbol="onSelect"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\MenuDelegate.mc" id="31" lineNum="29" parent="globals/MenuDelegate" pc="268436551" symbol="onSelect"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="32" lineNum="8" parent="globals/TimerSettingsDelegate" pc="268436553" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="32" lineNum="9" parent="globals/TimerSettingsDelegate" pc="268436555" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="32" lineNum="10" parent="globals/TimerSettingsDelegate" pc="268436567" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="32" lineNum="11" parent="globals/TimerSettingsDelegate" pc="268436576" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="14" parent="globals/TimerSettingsDelegate" pc="268436586" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="15" parent="globals/TimerSettingsDelegate" pc="268436589" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="17" parent="globals/TimerSettingsDelegate" pc="268436598" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="18" parent="globals/TimerSettingsDelegate" pc="268436606" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="19" parent="globals/TimerSettingsDelegate" pc="268436622" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="20" parent="globals/TimerSettingsDelegate" pc="268436627" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="21" parent="globals/TimerSettingsDelegate" pc="268436635" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="22" parent="globals/TimerSettingsDelegate" pc="268436651" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="23" parent="globals/TimerSettingsDelegate" pc="268436656" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="25" parent="globals/TimerSettingsDelegate" pc="268436664" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="26" parent="globals/TimerSettingsDelegate" pc="268436686" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="27" parent="globals/TimerSettingsDelegate" pc="268436708" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="30" parent="globals/TimerSettingsDelegate" pc="268436730" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="31" parent="globals/TimerSettingsDelegate" pc="268436755" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="32" parent="globals/TimerSettingsDelegate" pc="268436782" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="33" parent="globals/TimerSettingsDelegate" pc="268436801" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="34" parent="globals/TimerSettingsDelegate" pc="268436806" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="35" parent="globals/TimerSettingsDelegate" pc="268436814" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="36" parent="globals/TimerSettingsDelegate" pc="268436829" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsDelegate.mc" id="33" lineNum="39" parent="globals/TimerSettingsDelegate" pc="268436834" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="35" parent="globals/TimerSettingsView" pc="268436836" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="36" parent="globals/TimerSettingsView" pc="268436839" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="37" parent="globals/TimerSettingsView" pc="268436851" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="40" parent="globals/TimerSettingsView" pc="268436863" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="41" parent="globals/TimerSettingsView" pc="268436866" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="42" parent="globals/TimerSettingsView" pc="268436872" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="43" parent="globals/TimerSettingsView" pc="268436900" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="47" parent="globals/TimerSettingsView" pc="268436923" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="48" parent="globals/TimerSettingsView" pc="268436930" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="51" parent="globals/TimerSettingsView" pc="268436937" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="53" parent="globals/TimerSettingsView" pc="268436946" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="56" parent="globals/TimerSettingsView" pc="268436956" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="57" parent="globals/TimerSettingsView" pc="268436975" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="58" parent="globals/TimerSettingsView" pc="268436983" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="61" parent="globals/TimerSettingsView" pc="268436990" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="34" lineNum="62" parent="globals/TimerSettingsView" pc="268436999" symbol="computeCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="35" lineNum="29" parent="globals/TimerSettingsView" pc="268437018" symbol="onLayout"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="35" lineNum="30" parent="globals/TimerSettingsView" pc="268437020" symbol="onLayout"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="35" lineNum="31" parent="globals/TimerSettingsView" pc="268437034" symbol="onLayout"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="36" lineNum="151" parent="globals/TimerSettingsView" pc="268437049" symbol="getMinutes"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="36" lineNum="152" parent="globals/TimerSettingsView" pc="268437051" symbol="getMinutes"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="37" lineNum="155" parent="globals/TimerSettingsView" pc="268437057" symbol="getNumCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="37" lineNum="156" parent="globals/TimerSettingsView" pc="268437059" symbol="getNumCycles"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="38" lineNum="159" parent="globals/TimerSettingsView" pc="268437065" symbol="getEffectiveSeconds"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="38" lineNum="160" parent="globals/TimerSettingsView" pc="268437067" symbol="getEffectiveSeconds"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="39" lineNum="138" parent="globals/TimerSettingsView" pc="268437073" symbol="adjustMinutes"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="39" lineNum="139" parent="globals/TimerSettingsView" pc="268437075" symbol="adjustMinutes"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="39" lineNum="141" parent="globals/TimerSettingsView" pc="268437090" symbol="adjustMinutes"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="39" lineNum="142" parent="globals/TimerSettingsView" pc="268437101" symbol="adjustMinutes"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="39" lineNum="143" parent="globals/TimerSettingsView" pc="268437113" symbol="adjustMinutes"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="39" lineNum="144" parent="globals/TimerSettingsView" pc="268437124" symbol="adjustMinutes"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="39" lineNum="147" parent="globals/TimerSettingsView" pc="268437136" symbol="adjustMinutes"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="39" lineNum="148" parent="globals/TimerSettingsView" pc="268437143" symbol="adjustMinutes"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="40" lineNum="15" parent="globals/TimerSettingsView" pc="268437155" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="40" lineNum="16" parent="globals/TimerSettingsView" pc="268437157" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="40" lineNum="17" parent="globals/TimerSettingsView" pc="268437169" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="40" lineNum="20" parent="globals/TimerSettingsView" pc="268437178" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="40" lineNum="21" parent="globals/TimerSettingsView" pc="268437192" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="40" lineNum="23" parent="globals/TimerSettingsView" pc="268437204" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="40" lineNum="26" parent="globals/TimerSettingsView" pc="268437221" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="65" parent="globals/TimerSettingsView" pc="268437229" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="66" parent="globals/TimerSettingsView" pc="268437232" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="67" parent="globals/TimerSettingsView" pc="268437240" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="70" parent="globals/TimerSettingsView" pc="268437256" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="78" parent="globals/TimerSettingsView" pc="268437284" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="81" parent="globals/TimerSettingsView" pc="268437294" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="82" parent="globals/TimerSettingsView" pc="268437313" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="91" parent="globals/TimerSettingsView" pc="268437342" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="92" parent="globals/TimerSettingsView" pc="268437361" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="101" parent="globals/TimerSettingsView" pc="268437389" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="102" parent="globals/TimerSettingsView" pc="268437399" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="105" parent="globals/TimerSettingsView" pc="268437409" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="106" parent="globals/TimerSettingsView" pc="268437417" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="108" parent="globals/TimerSettingsView" pc="268437449" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="111" parent="globals/TimerSettingsView" pc="268437478" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="120" parent="globals/TimerSettingsView" pc="268437506" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\TimerSettingsView.mc" id="41" lineNum="128" parent="globals/TimerSettingsView" pc="268437540" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="42" lineNum="122" parent="globals/DurationGridView" pc="268437575" symbol="moveSelection"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="42" lineNum="123" parent="globals/DurationGridView" pc="268437577" symbol="moveSelection"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="42" lineNum="125" parent="globals/DurationGridView" pc="268437592" symbol="moveSelection"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="42" lineNum="126" parent="globals/DurationGridView" pc="268437602" symbol="moveSelection"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="42" lineNum="127" parent="globals/DurationGridView" pc="268437613" symbol="moveSelection"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="42" lineNum="128" parent="globals/DurationGridView" pc="268437627" symbol="moveSelection"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="42" lineNum="131" parent="globals/DurationGridView" pc="268437645" symbol="moveSelection"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="43" lineNum="34" parent="globals/DurationGridView" pc="268437657" symbol="onLayout"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="43" lineNum="35" parent="globals/DurationGridView" pc="268437659" symbol="onLayout"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="43" lineNum="36" parent="globals/DurationGridView" pc="268437673" symbol="onLayout"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="149" parent="globals/DurationGridView" pc="268437688" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="150" parent="globals/DurationGridView" pc="268437691" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="151" parent="globals/DurationGridView" pc="268437700" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="152" parent="globals/DurationGridView" pc="268437706" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="155" parent="globals/DurationGridView" pc="268437713" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="156" parent="globals/DurationGridView" pc="268437729" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="158" parent="globals/DurationGridView" pc="268437745" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="159" parent="globals/DurationGridView" pc="268437752" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="160" parent="globals/DurationGridView" pc="268437758" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="161" parent="globals/DurationGridView" pc="268437769" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="164" parent="globals/DurationGridView" pc="268437782" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="166" parent="globals/DurationGridView" pc="268437791" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="169" parent="globals/DurationGridView" pc="268437801" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="170" parent="globals/DurationGridView" pc="268437812" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="171" parent="globals/DurationGridView" pc="268437826" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="172" parent="globals/DurationGridView" pc="268437837" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="44" lineNum="174" parent="globals/DurationGridView" pc="268437851" symbol="handleTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="45" lineNum="17" parent="globals/DurationGridView" pc="268437863" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="45" lineNum="18" parent="globals/DurationGridView" pc="268437866" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="45" lineNum="20" parent="globals/DurationGridView" pc="268437878" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="45" lineNum="21" parent="globals/DurationGridView" pc="268437887" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="45" lineNum="22" parent="globals/DurationGridView" pc="268437895" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="45" lineNum="25" parent="globals/DurationGridView" pc="268437904" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="45" lineNum="26" parent="globals/DurationGridView" pc="268437918" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="45" lineNum="27" parent="globals/DurationGridView" pc="268437922" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="45" lineNum="28" parent="globals/DurationGridView" pc="268437942" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="45" lineNum="30" parent="globals/DurationGridView" pc="268437952" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="46" lineNum="179" parent="globals/DurationGridView" pc="268437979" symbol="getDurations"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="46" lineNum="180" parent="globals/DurationGridView" pc="268437981" symbol="getDurations"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="39" parent="globals/DurationGridView" pc="268437987" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="40" parent="globals/DurationGridView" pc="268437990" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="41" parent="globals/DurationGridView" pc="268437998" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="44" parent="globals/DurationGridView" pc="268438014" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="52" parent="globals/DurationGridView" pc="268438042" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="55" parent="globals/DurationGridView" pc="268438055" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="57" parent="globals/DurationGridView" pc="268438068" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="58" parent="globals/DurationGridView" pc="268438082" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="61" parent="globals/DurationGridView" pc="268438095" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="62" parent="globals/DurationGridView" pc="268438106" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="63" parent="globals/DurationGridView" pc="268438113" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="64" parent="globals/DurationGridView" pc="268438117" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="73" parent="globals/DurationGridView" pc="268438150" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="82" parent="globals/DurationGridView" pc="268438176" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="83" parent="globals/DurationGridView" pc="268438186" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="84" parent="globals/DurationGridView" pc="268438195" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="93" parent="globals/DurationGridView" pc="268438218" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="103" parent="globals/DurationGridView" pc="268438254" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="47" lineNum="111" parent="globals/DurationGridView" pc="268438288" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="48" lineNum="135" parent="globals/DurationGridView" pc="268438323" symbol="adjustCurrent"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="48" lineNum="136" parent="globals/DurationGridView" pc="268438326" symbol="adjustCurrent"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="48" lineNum="138" parent="globals/DurationGridView" pc="268438342" symbol="adjustCurrent"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="48" lineNum="139" parent="globals/DurationGridView" pc="268438350" symbol="adjustCurrent"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="48" lineNum="140" parent="globals/DurationGridView" pc="268438357" symbol="adjustCurrent"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="48" lineNum="141" parent="globals/DurationGridView" pc="268438365" symbol="adjustCurrent"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="48" lineNum="144" parent="globals/DurationGridView" pc="268438372" symbol="adjustCurrent"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridView.mc" id="48" lineNum="145" parent="globals/DurationGridView" pc="268438385" symbol="adjustCurrent"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="120" parent="globals/BreathingRunView" pc="268438397" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="121" parent="globals/BreathingRunView" pc="268438400" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="122" parent="globals/BreathingRunView" pc="268438416" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="126" parent="globals/BreathingRunView" pc="268438420" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="127" parent="globals/BreathingRunView" pc="268438436" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="130" parent="globals/BreathingRunView" pc="268438452" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="131" parent="globals/BreathingRunView" pc="268438466" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="135" parent="globals/BreathingRunView" pc="268438481" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="136" parent="globals/BreathingRunView" pc="268438494" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="137" parent="globals/BreathingRunView" pc="268438501" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="139" parent="globals/BreathingRunView" pc="268438507" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="142" parent="globals/BreathingRunView" pc="268438524" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="143" parent="globals/BreathingRunView" pc="268438537" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="144" parent="globals/BreathingRunView" pc="268438544" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="146" parent="globals/BreathingRunView" pc="268438550" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="149" parent="globals/BreathingRunView" pc="268438567" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="150" parent="globals/BreathingRunView" pc="268438574" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="151" parent="globals/BreathingRunView" pc="268438582" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="152" parent="globals/BreathingRunView" pc="268438589" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="153" parent="globals/BreathingRunView" pc="268438600" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="157" parent="globals/BreathingRunView" pc="268438604" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="160" parent="globals/BreathingRunView" pc="268438618" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="163" parent="globals/BreathingRunView" pc="268438634" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="164" parent="globals/BreathingRunView" pc="268438639" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="166" parent="globals/BreathingRunView" pc="268438649" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="170" parent="globals/BreathingRunView" pc="268438656" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="172" parent="globals/BreathingRunView" pc="268438671" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="174" parent="globals/BreathingRunView" pc="268438685" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="175" parent="globals/BreathingRunView" pc="268438693" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="177" parent="globals/BreathingRunView" pc="268438708" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="178" parent="globals/BreathingRunView" pc="268438722" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="183" parent="globals/BreathingRunView" pc="268438740" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="184" parent="globals/BreathingRunView" pc="268438753" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="185" parent="globals/BreathingRunView" pc="268438766" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="189" parent="globals/BreathingRunView" pc="268438777" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="190" parent="globals/BreathingRunView" pc="268438791" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="49" lineNum="193" parent="globals/BreathingRunView" pc="268438801" symbol="onTick"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="50" lineNum="379" parent="globals/BreathingRunView" pc="268438813" symbol="buzzLong"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="50" lineNum="380" parent="globals/BreathingRunView" pc="268438815" symbol="buzzLong"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="51" lineNum="111" parent="globals/BreathingRunView" pc="268438863" symbol="onHide"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="51" lineNum="112" parent="globals/BreathingRunView" pc="268438865" symbol="onHide"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="51" lineNum="113" parent="globals/BreathingRunView" pc="268438874" symbol="onHide"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="51" lineNum="114" parent="globals/BreathingRunView" pc="268438886" symbol="onHide"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="51" lineNum="116" parent="globals/BreathingRunView" pc="268438897" symbol="onHide"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="52" lineNum="428" parent="globals/BreathingRunView" pc="268438906" symbol="resume"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="52" lineNum="429" parent="globals/BreathingRunView" pc="268438908" symbol="resume"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="52" lineNum="430" parent="globals/BreathingRunView" pc="268438925" symbol="resume"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="52" lineNum="431" parent="globals/BreathingRunView" pc="268438956" symbol="resume"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="52" lineNum="432" parent="globals/BreathingRunView" pc="268438964" symbol="resume"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="53" lineNum="436" parent="globals/BreathingRunView" pc="268438979" symbol="isPaused"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="53" lineNum="437" parent="globals/BreathingRunView" pc="268438981" symbol="isPaused"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="54" lineNum="99" parent="globals/BreathingRunView" pc="268438987" symbol="onShow"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="54" lineNum="100" parent="globals/BreathingRunView" pc="268438989" symbol="onShow"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="54" lineNum="101" parent="globals/BreathingRunView" pc="268439018" symbol="onShow"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="54" lineNum="103" parent="globals/BreathingRunView" pc="268439049" symbol="onShow"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="54" lineNum="106" parent="globals/BreathingRunView" pc="268439057" symbol="onShow"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="54" lineNum="107" parent="globals/BreathingRunView" pc="268439064" symbol="onShow"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="55" lineNum="93" parent="globals/BreathingRunView" pc="268439072" symbol="onLayout"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="55" lineNum="94" parent="globals/BreathingRunView" pc="268439074" symbol="onLayout"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="55" lineNum="95" parent="globals/BreathingRunView" pc="268439088" symbol="onLayout"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="56" lineNum="386" parent="globals/BreathingRunView" pc="268439103" symbol="buzzMedium"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="56" lineNum="387" parent="globals/BreathingRunView" pc="268439105" symbol="buzzMedium"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="57" lineNum="392" parent="globals/BreathingRunView" pc="268439153" symbol="updateStress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="57" lineNum="394" parent="globals/BreathingRunView" pc="268439156" symbol="updateStress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="57" lineNum="397" parent="globals/BreathingRunView" pc="268439168" symbol="updateStress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="57" lineNum="399" parent="globals/BreathingRunView" pc="268439171" symbol="updateStress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="57" lineNum="400" parent="globals/BreathingRunView" pc="268439177" symbol="updateStress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="57" lineNum="401" parent="globals/BreathingRunView" pc="268439188" symbol="updateStress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="57" lineNum="402" parent="globals/BreathingRunView" pc="268439200" symbol="updateStress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="57" lineNum="403" parent="globals/BreathingRunView" pc="268439211" symbol="updateStress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="57" lineNum="407" parent="globals/BreathingRunView" pc="268439226" symbol="updateStress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="57" lineNum="408" parent="globals/BreathingRunView" pc="268439232" symbol="updateStress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="57" lineNum="410" parent="globals/BreathingRunView" pc="268439241" symbol="updateStress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="57" lineNum="411" parent="globals/BreathingRunView" pc="268439250" symbol="updateStress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="57" lineNum="414" parent="globals/BreathingRunView" pc="268439265" symbol="updateStress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="57" lineNum="416" parent="globals/BreathingRunView" pc="268439292" symbol="updateStress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="58" lineNum="420" parent="globals/BreathingRunView" pc="268439309" symbol="pause"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="58" lineNum="421" parent="globals/BreathingRunView" pc="268439311" symbol="pause"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="58" lineNum="422" parent="globals/BreathingRunView" pc="268439329" symbol="pause"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="58" lineNum="423" parent="globals/BreathingRunView" pc="268439341" symbol="pause"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="58" lineNum="424" parent="globals/BreathingRunView" pc="268439349" symbol="pause"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="59" lineNum="372" parent="globals/BreathingRunView" pc="268439364" symbol="buzzShort"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="59" lineNum="373" parent="globals/BreathingRunView" pc="268439366" symbol="buzzShort"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="440" parent="globals/BreathingRunView" pc="268439413" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="442" parent="globals/BreathingRunView" pc="268439415" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="443" parent="globals/BreathingRunView" pc="268439422" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="444" parent="globals/BreathingRunView" pc="268439428" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="445" parent="globals/BreathingRunView" pc="268439439" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="448" parent="globals/BreathingRunView" pc="268439449" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="450" parent="globals/BreathingRunView" pc="268439457" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="452" parent="globals/BreathingRunView" pc="268439464" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="455" parent="globals/BreathingRunView" pc="268439470" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="458" parent="globals/BreathingRunView" pc="268439482" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="460" parent="globals/BreathingRunView" pc="268439490" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="462" parent="globals/BreathingRunView" pc="268439497" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="463" parent="globals/BreathingRunView" pc="268439503" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="465" parent="globals/BreathingRunView" pc="268439511" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="468" parent="globals/BreathingRunView" pc="268439520" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="471" parent="globals/BreathingRunView" pc="268439532" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="473" parent="globals/BreathingRunView" pc="268439540" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="475" parent="globals/BreathingRunView" pc="268439547" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="476" parent="globals/BreathingRunView" pc="268439553" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="478" parent="globals/BreathingRunView" pc="268439561" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="479" parent="globals/BreathingRunView" pc="268439570" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="481" parent="globals/BreathingRunView" pc="268439578" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="484" parent="globals/BreathingRunView" pc="268439590" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="60" lineNum="489" parent="globals/BreathingRunView" pc="268439595" symbol="getBarProgress"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="199" parent="globals/BreathingRunView" pc="268439598" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="200" parent="globals/BreathingRunView" pc="268439601" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="201" parent="globals/BreathingRunView" pc="268439608" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="203" parent="globals/BreathingRunView" pc="268439615" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="205" parent="globals/BreathingRunView" pc="268439623" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="206" parent="globals/BreathingRunView" pc="268439630" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="208" parent="globals/BreathingRunView" pc="268439639" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="210" parent="globals/BreathingRunView" pc="268439648" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="212" parent="globals/BreathingRunView" pc="268439656" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="213" parent="globals/BreathingRunView" pc="268439663" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="214" parent="globals/BreathingRunView" pc="268439672" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="215" parent="globals/BreathingRunView" pc="268439680" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="217" parent="globals/BreathingRunView" pc="268439689" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="219" parent="globals/BreathingRunView" pc="268439698" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="221" parent="globals/BreathingRunView" pc="268439706" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="222" parent="globals/BreathingRunView" pc="268439713" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="223" parent="globals/BreathingRunView" pc="268439722" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="224" parent="globals/BreathingRunView" pc="268439730" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="225" parent="globals/BreathingRunView" pc="268439739" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="226" parent="globals/BreathingRunView" pc="268439747" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="228" parent="globals/BreathingRunView" pc="268439756" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="61" lineNum="233" parent="globals/BreathingRunView" pc="268439765" symbol="getPhaseName"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="49" parent="globals/BreathingRunView" pc="268439783" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="50" parent="globals/BreathingRunView" pc="268439786" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="51" parent="globals/BreathingRunView" pc="268439798" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="54" parent="globals/BreathingRunView" pc="268439807" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="55" parent="globals/BreathingRunView" pc="268439824" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="56" parent="globals/BreathingRunView" pc="268439841" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="58" parent="globals/BreathingRunView" pc="268439858" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="59" parent="globals/BreathingRunView" pc="268439867" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="63" parent="globals/BreathingRunView" pc="268439882" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="64" parent="globals/BreathingRunView" pc="268439885" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="65" parent="globals/BreathingRunView" pc="268439919" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="68" parent="globals/BreathingRunView" pc="268439942" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="69" parent="globals/BreathingRunView" pc="268439949" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="72" parent="globals/BreathingRunView" pc="268439956" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="75" parent="globals/BreathingRunView" pc="268439965" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="76" parent="globals/BreathingRunView" pc="268439983" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="79" parent="globals/BreathingRunView" pc="268439995" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="80" parent="globals/BreathingRunView" pc="268440011" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="82" parent="globals/BreathingRunView" pc="268440019" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="83" parent="globals/BreathingRunView" pc="268440028" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="86" parent="globals/BreathingRunView" pc="268440036" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="87" parent="globals/BreathingRunView" pc="268440045" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="88" parent="globals/BreathingRunView" pc="268440058" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="62" lineNum="90" parent="globals/BreathingRunView" pc="268440066" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="236" parent="globals/BreathingRunView" pc="268440075" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="237" parent="globals/BreathingRunView" pc="268440078" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="238" parent="globals/BreathingRunView" pc="268440086" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="241" parent="globals/BreathingRunView" pc="268440102" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="243" parent="globals/BreathingRunView" pc="268440109" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="245" parent="globals/BreathingRunView" pc="268440116" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="246" parent="globals/BreathingRunView" pc="268440123" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="247" parent="globals/BreathingRunView" pc="268440130" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="248" parent="globals/BreathingRunView" pc="268440136" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="249" parent="globals/BreathingRunView" pc="268440144" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="252" parent="globals/BreathingRunView" pc="268440151" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="255" parent="globals/BreathingRunView" pc="268440164" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="257" parent="globals/BreathingRunView" pc="268440186" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="258" parent="globals/BreathingRunView" pc="268440196" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="260" parent="globals/BreathingRunView" pc="268440206" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="262" parent="globals/BreathingRunView" pc="268440241" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="263" parent="globals/BreathingRunView" pc="268440246" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="265" parent="globals/BreathingRunView" pc="268440257" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="266" parent="globals/BreathingRunView" pc="268440272" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="268" parent="globals/BreathingRunView" pc="268440284" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="270" parent="globals/BreathingRunView" pc="268440306" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="271" parent="globals/BreathingRunView" pc="268440318" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="277" parent="globals/BreathingRunView" pc="268440337" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="286" parent="globals/BreathingRunView" pc="268440365" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="287" parent="globals/BreathingRunView" pc="268440375" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="290" parent="globals/BreathingRunView" pc="268440385" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="291" parent="globals/BreathingRunView" pc="268440393" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="293" parent="globals/BreathingRunView" pc="268440419" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="296" parent="globals/BreathingRunView" pc="268440442" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="298" parent="globals/BreathingRunView" pc="268440452" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="307" parent="globals/BreathingRunView" pc="268440481" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="308" parent="globals/BreathingRunView" pc="268440518" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="317" parent="globals/BreathingRunView" pc="268440546" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="318" parent="globals/BreathingRunView" pc="268440554" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="327" parent="globals/BreathingRunView" pc="268440583" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="336" parent="globals/BreathingRunView" pc="268440617" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="337" parent="globals/BreathingRunView" pc="268440626" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="338" parent="globals/BreathingRunView" pc="268440651" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="341" parent="globals/BreathingRunView" pc="268440673" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="342" parent="globals/BreathingRunView" pc="268440683" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="344" parent="globals/BreathingRunView" pc="268440702" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="347" parent="globals/BreathingRunView" pc="268440717" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="356" parent="globals/BreathingRunView" pc="268440745" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="359" parent="globals/BreathingRunView" pc="268440763" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\BreathingRunView.mc" id="63" lineNum="360" parent="globals/BreathingRunView" pc="268440771" symbol="onUpdate"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="64" lineNum="7" parent="globals/Delegate" pc="268440807" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="64" lineNum="8" parent="globals/Delegate" pc="268440809" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="64" lineNum="9" parent="globals/Delegate" pc="268440821" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="12" parent="globals/Delegate" pc="268440831" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="13" parent="globals/Delegate" pc="268440834" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="16" parent="globals/Delegate" pc="268440843" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="18" parent="globals/Delegate" pc="268440851" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="19" parent="globals/Delegate" pc="268440866" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="23" parent="globals/Delegate" pc="268440871" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="24" parent="globals/Delegate" pc="268440879" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="25" parent="globals/Delegate" pc="268440895" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="26" parent="globals/Delegate" pc="268440914" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="28" parent="globals/Delegate" pc="268440928" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="32" parent="globals/Delegate" pc="268440933" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="33" parent="globals/Delegate" pc="268440941" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="34" parent="globals/Delegate" pc="268440957" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="35" parent="globals/Delegate" pc="268440976" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="37" parent="globals/Delegate" pc="268440990" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="41" parent="globals/Delegate" pc="268440995" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="42" parent="globals/Delegate" pc="268441003" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="43" parent="globals/Delegate" pc="268441015" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="45" parent="globals/Delegate" pc="268441027" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="46" parent="globals/Delegate" pc="268441051" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="48" parent="globals/Delegate" pc="268441078" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="49" parent="globals/Delegate" pc="268441097" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\Delegate.mc" id="65" lineNum="53" parent="globals/Delegate" pc="268441102" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="66" lineNum="8" parent="globals/DurationGridDelegate" pc="268441104" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="66" lineNum="9" parent="globals/DurationGridDelegate" pc="268441106" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="66" lineNum="10" parent="globals/DurationGridDelegate" pc="268441118" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="66" lineNum="11" parent="globals/DurationGridDelegate" pc="268441127" symbol="initialize"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="67" lineNum="47" parent="globals/DurationGridDelegate" pc="268441137" symbol="onTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="67" lineNum="48" parent="globals/DurationGridDelegate" pc="268441139" symbol="onTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="67" lineNum="49" parent="globals/DurationGridDelegate" pc="268441155" symbol="onTap"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="14" parent="globals/DurationGridDelegate" pc="268441157" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="15" parent="globals/DurationGridDelegate" pc="268441160" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="17" parent="globals/DurationGridDelegate" pc="268441169" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="18" parent="globals/DurationGridDelegate" pc="268441177" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="19" parent="globals/DurationGridDelegate" pc="268441193" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="20" parent="globals/DurationGridDelegate" pc="268441198" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="21" parent="globals/DurationGridDelegate" pc="268441206" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="22" parent="globals/DurationGridDelegate" pc="268441222" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="23" parent="globals/DurationGridDelegate" pc="268441227" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="24" parent="globals/DurationGridDelegate" pc="268441235" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="25" parent="globals/DurationGridDelegate" pc="268441251" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="26" parent="globals/DurationGridDelegate" pc="268441256" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="27" parent="globals/DurationGridDelegate" pc="268441264" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="28" parent="globals/DurationGridDelegate" pc="268441280" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="29" parent="globals/DurationGridDelegate" pc="268441285" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="31" parent="globals/DurationGridDelegate" pc="268441293" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="34" parent="globals/DurationGridDelegate" pc="268441315" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="35" parent="globals/DurationGridDelegate" pc="268441340" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="37" parent="globals/DurationGridDelegate" pc="268441367" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="38" parent="globals/DurationGridDelegate" pc="268441386" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="39" parent="globals/DurationGridDelegate" pc="268441391" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="40" parent="globals/DurationGridDelegate" pc="268441399" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="41" parent="globals/DurationGridDelegate" pc="268441414" symbol="onKey"/>
+<entry filename="G:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\source\\DurationGridDelegate.mc" id="68" lineNum="44" parent="globals/DurationGridDelegate" pc="268441419" symbol="onKey"/>
+<entry filename="g:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\bin\\gen\\006-B4375-00\\source\\Rez.mcgen" id="69" lineNum="14" parent="globals/Rez/Layouts" pc="268441421" symbol="MainLayout"/>
+<entry filename="g:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\bin\\gen\\006-B4375-00\\source\\Rez.mcgen" id="69" lineNum="15" parent="globals/Rez/Layouts" pc="268441432" symbol="MainLayout"/>
+<entry filename="g:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\bin\\gen\\006-B4375-00\\source\\Rez.mcgen" id="69" lineNum="17" parent="globals/Rez/Layouts" pc="268441441" symbol="MainLayout"/>
+<entry filename="g:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\bin\\gen\\006-B4375-00\\source\\Rez.mcgen" id="69" lineNum="19" parent="globals/Rez/Layouts" pc="268441544" symbol="MainLayout"/>
+<entry filename="g:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\bin\\gen\\006-B4375-00\\source\\Rez.mcgen" id="69" lineNum="20" parent="globals/Rez/Layouts" pc="268441628" symbol="MainLayout"/>
+<entry filename="g:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\bin\\gen\\006-B4375-00\\source\\Rez.mcgen" id="69" lineNum="22" parent="globals/Rez/Layouts" pc="268441659" symbol="MainLayout"/>
+<entry filename="g:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\bin\\gen\\006-B4375-00\\source\\Rez.mcgen" id="70" lineNum="27" parent="globals/Rez/Menus/MainMenu" pc="268441674" symbol="&lt;init&gt;"/>
+<entry filename="g:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\bin\\gen\\006-B4375-00\\source\\Rez.mcgen" id="71" lineNum="28" parent="globals/Rez/Menus/MainMenu" pc="268441686" symbol="initialize"/>
+<entry filename="g:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\bin\\gen\\006-B4375-00\\source\\Rez.mcgen" id="71" lineNum="29" parent="globals/Rez/Menus/MainMenu" pc="268441688" symbol="initialize"/>
+<entry filename="g:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\bin\\gen\\006-B4375-00\\source\\Rez.mcgen" id="71" lineNum="30" parent="globals/Rez/Menus/MainMenu" pc="268441700" symbol="initialize"/>
+<entry filename="g:\\Fenix App\\HelloWorld\\Cycles\\Cycles\\bin\\gen\\006-B4375-00\\source\\Rez.mcgen" id="71" lineNum="31" parent="globals/Rez/Menus/MainMenu" pc="268441745" symbol="initialize"/>
+</pcToLineNum>
+<symbolTable>
+<entry field="true" id="8392278" symbol="stressScore"/>
+<entry id="8388639" module="true" symbol="Graphics"/>
+<entry id="8389346" symbol="text"/>
+<entry field="true" id="51" symbol="deltaStress"/>
+<entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+<entry id="13" object="true" symbol="MenuDelegate"/>
+<entry id="5" module="true" symbol="globals/Rez/Menus"/>
+<entry field="true" id="63" symbol="sessionDone"/>
+<entry field="true" id="58" symbol="paused"/>
+<entry id="72" method="true" symbol="MainLayout"/>
+<entry field="true" id="66" symbol="timer"/>
+<entry id="46" method="true" symbol="buzzMedium"/>
+<entry field="true" id="55" symbol="lastUpdateTime"/>
+<entry id="54" method="true" symbol="isPaused"/>
+<entry field="true" id="68" symbol="totalSessionMs"/>
+<entry id="37" method="true" symbol="adjustCurrent"/>
+<entry field="true" id="60" symbol="phaseElapsedMs"/>
+<entry id="8391787" method="true" symbol="resume"/>
+<entry id="16" object="true" symbol="TimerSettingsDelegate"/>
+<entry field="true" id="25" symbol="totalMinutes"/>
+<entry field="true" id="8388611" module="true" symbol="Toybox"/>
+<entry field="true" id="38" symbol="durations"/>
+<entry id="52" method="true" symbol="getBarProgress"/>
+<entry field="true" id="74" symbol="AppName"/>
+<entry id="8388633" module="true" symbol="ActivityMonitor"/>
+<entry field="true" id="50" symbol="currentStress"/>
+<entry field="true" id="44" symbol="baselineStress"/>
+<entry id="6" module="true" symbol="globals/Rez/Strings"/>
+<entry id="40" method="true" symbol="handleTap"/>
+<entry id="8389345" symbol="rezId"/>
+<entry id="45" method="true" symbol="buzzLong"/>
+<entry id="8388648" module="true" symbol="WatchUi"/>
+<entry id="47" method="true" symbol="buzzShort"/>
+<entry id="2" module="true" symbol="globals/Rez"/>
+<entry id="18" object="true" symbol="WorldView"/>
+<entry field="true" id="77" symbol="prompt"/>
+<entry field="true" id="71" symbol="id_monkey"/>
+<entry id="17" object="true" symbol="TimerSettingsView"/>
+<entry field="true" id="22" symbol="numCycles"/>
+<entry id="8389124" method="true" symbol="onUpdate"/>
+<entry id="8" object="true" symbol="BreathingRunView"/>
+<entry field="true" id="8389065" symbol="locY"/>
+<entry field="true" id="8389064" symbol="locX"/>
+<entry id="8388771" module="true" object="true" symbol="Drawables"/>
+<entry id="8389348" symbol="font"/>
+<entry id="80" symbol="item_2"/>
+<entry id="79" symbol="item_1"/>
+<entry id="21" module="true" symbol="Menus"/>
+<entry id="4" module="true" symbol="globals/Rez/Layouts"/>
+<entry field="true" id="65" symbol="tickCount"/>
+<entry id="8389122" method="true" symbol="onLayout"/>
+<entry field="true" id="8389063" symbol="identifier"/>
+<entry id="32" method="true" symbol="getEffectiveSeconds"/>
+<entry id="8389349" symbol="justification"/>
+<entry field="true" id="48" symbol="currentCycle"/>
+<entry id="8389098" method="true" symbol="onTap"/>
+<entry field="true" id="31" symbol="effectiveSeconds"/>
+<entry id="53" method="true" symbol="getPhaseName"/>
+<entry field="true" id="23" symbol="phaseCount"/>
+<entry id="69" method="true" symbol="updateStress"/>
+<entry id="11" object="true" symbol="DurationGridDelegate"/>
+<entry id="15" object="true" symbol="SessionDurationView"/>
+<entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+<entry field="true" id="67" symbol="totalSeconds"/>
+<entry id="73" object="true" symbol="MainMenu"/>
+<entry id="41" method="true" symbol="moveSelection"/>
+<entry id="12" object="true" symbol="DurationGridView"/>
+<entry id="33" method="true" symbol="getMinutes"/>
+<entry id="8389619" method="true" symbol="onSelect"/>
+<entry field="true" id="30" symbol="cycleSeconds"/>
+<entry id="8388769" module="true" object="true" symbol="Rez"/>
+<entry field="true" id="49" symbol="currentPhaseIndex"/>
+<entry field="true" id="43" symbol="selectedIndex"/>
+<entry field="true" id="59" symbol="phaseDurationMs"/>
+<entry id="8388640" module="true" symbol="Lang"/>
+<entry field="true" id="70" symbol="LauncherIcon"/>
+<entry id="8388610" symbol="statics"/>
+<entry id="8389123" method="true" symbol="onShow"/>
+<entry field="true" id="36" symbol="screenW"/>
+<entry field="true" id="24" symbol="phaseDurations"/>
+<entry field="true" id="35" symbol="screenH"/>
+<entry id="29" method="true" symbol="computeCycles"/>
+<entry id="8389350" module="true" symbol="globals"/>
+<entry id="39" method="true" symbol="getDurations"/>
+<entry id="8388770" module="true" object="true" symbol="Strings"/>
+<entry id="56" method="true" symbol="onTick"/>
+<entry id="8388702" method="true" symbol="initialize"/>
+<entry id="8389279" method="true" symbol="onStart"/>
+<entry field="true" id="19" symbol="view"/>
+<entry field="true" id="64" symbol="sessionElapsedMs"/>
+<entry id="8388641" module="true" symbol="Math"/>
+<entry field="true" id="42" symbol="numPhases"/>
+<entry id="8389280" method="true" symbol="getInitialView"/>
+<entry id="8389281" method="true" symbol="onStop"/>
+<entry id="14" object="true" symbol="SessionDurationDelegate"/>
+<entry field="true" id="62" symbol="remainingSeconds"/>
+<entry id="10" object="true" symbol="Delegate"/>
+<entry field="true" id="8389347" symbol="color"/>
+<entry id="7" object="true" symbol="BreathingRunDelegate"/>
+<entry field="true" id="27" symbol="worldView"/>
+<entry id="8389097" method="true" symbol="onKey"/>
+<entry field="true" id="26" symbol="totalSessionSec"/>
+<entry id="34" method="true" symbol="getNumCycles"/>
+<entry id="8388646" module="true" object="true" symbol="Timer"/>
+<entry id="20" module="true" symbol="Layouts"/>
+<entry id="8388636" module="true" symbol="Attention"/>
+<entry field="true" id="8389343" symbol="minutes"/>
+<entry id="57" method="true" symbol="pause"/>
+<entry id="28" method="true" symbol="adjustMinutes"/>
+<entry id="8389125" method="true" symbol="onHide"/>
+<entry id="8388635" module="true" symbol="Application"/>
+<entry id="9" object="true" symbol="CyclesApp"/>
+<entry field="true" id="61" symbol="phaseRemainingSec"/>
+<entry field="true" id="76" symbol="menu_label_2"/>
+<entry field="true" id="75" symbol="menu_label_1"/>
+<entry id="78" symbol="stress"/>
+</symbolTable>
+<localVars>
+<entry arg="true" endPc="268435647" name="v" stackId="1" startPc="268435624"/>
+<entry arg="true" endPc="268435833" name="evt" stackId="1" startPc="268435648"/>
+<entry endPc="268435833" name="key" stackId="2" startPc="268435651"/>
+<entry endPc="268435896" name="v" stackId="1" startPc="268435840"/>
+<entry endPc="268435896" name="d" stackId="2" startPc="268435840"/>
+<entry arg="true" endPc="268436113" name="dc" stackId="1" startPc="268436007"/>
+<entry endPc="268436112" name="cx" stackId="2" startPc="268436010"/>
+<entry endPc="268436112" name="cy" stackId="3" startPc="268436010"/>
+<entry arg="true" endPc="268436146" name="v" stackId="1" startPc="268436114"/>
+<entry arg="true" endPc="268436146" name="wv" stackId="2" startPc="268436114"/>
+<entry arg="true" endPc="268436150" name="clickEvent" stackId="1" startPc="268436147"/>
+<entry arg="true" endPc="268436323" name="evt" stackId="1" startPc="268436151"/>
+<entry endPc="268436323" name="key" stackId="2" startPc="268436154"/>
+<entry arg="true" endPc="268436347" name="startMinutes" stackId="1" startPc="268436324"/>
+<entry arg="true" endPc="268436482" name="dc" stackId="1" startPc="268436348"/>
+<entry endPc="268436481" name="cx" stackId="2" startPc="268436351"/>
+<entry endPc="268436481" name="cy" stackId="3" startPc="268436351"/>
+<entry arg="true" endPc="268436506" name="v" stackId="1" startPc="268436483"/>
+<entry arg="true" endPc="268436548" name="evt" stackId="1" startPc="268436507"/>
+<entry endPc="268436548" name="key" stackId="2" startPc="268436510"/>
+<entry arg="true" endPc="268436552" name="item" stackId="1" startPc="268436549"/>
+<entry arg="true" endPc="268436585" name="v" stackId="1" startPc="268436553"/>
+<entry arg="true" endPc="268436585" name="wv" stackId="2" startPc="268436553"/>
+<entry arg="true" endPc="268436835" name="evt" stackId="1" startPc="268436586"/>
+<entry endPc="268436835" name="key" stackId="2" startPc="268436589"/>
+<entry endPc="268436802" name="nextView" stackId="3" startPc="268436664"/>
+<entry endPc="268436802" name="nextDelegate" stackId="4" startPc="268436664"/>
+<entry endPc="268437016" name="pc" stackId="1" startPc="268436839"/>
+<entry endPc="268437016" name="durs" stackId="2" startPc="268436839"/>
+<entry endPc="268437016" name="sum" stackId="3" startPc="268436839"/>
+<entry endPc="268436919" name="i" stackId="4" startPc="268436900"/>
+<entry endPc="268437016" name="totalSeconds" stackId="5" startPc="268436839"/>
+<entry endPc="268437016" name="n" stackId="6" startPc="268436839"/>
+<entry arg="true" endPc="268437048" name="dc" stackId="1" startPc="268437018"/>
+<entry arg="true" endPc="268437154" name="delta" stackId="1" startPc="268437073"/>
+<entry arg="true" endPc="268437228" name="wv" stackId="1" startPc="268437155"/>
+<entry arg="true" endPc="268437574" name="dc" stackId="1" startPc="268437229"/>
+<entry endPc="268437573" name="centerY" stackId="2" startPc="268437232"/>
+<entry endPc="268437573" name="minutesText" stackId="3" startPc="268437232"/>
+<entry endPc="268437573" name="cyclesText" stackId="4" startPc="268437232"/>
+<entry endPc="268437573" name="effMin" stackId="5" startPc="268437232"/>
+<entry endPc="268437573" name="effSec" stackId="6" startPc="268437232"/>
+<entry endPc="268437573" name="effText" stackId="7" startPc="268437232"/>
+<entry arg="true" endPc="268437656" name="delta" stackId="1" startPc="268437575"/>
+<entry arg="true" endPc="268437687" name="dc" stackId="1" startPc="268437657"/>
+<entry arg="true" endPc="268437862" name="clickEvent" stackId="1" startPc="268437688"/>
+<entry endPc="268437861" name="coords" stackId="2" startPc="268437691"/>
+<entry endPc="268437861" name="x" stackId="3" startPc="268437691"/>
+<entry endPc="268437861" name="y" stackId="4" startPc="268437691"/>
+<entry endPc="268437861" name="idxFloat" stackId="5" startPc="268437691"/>
+<entry endPc="268437861" name="idx" stackId="6" startPc="268437691"/>
+<entry endPc="268437861" name="centerY" stackId="7" startPc="268437691"/>
+<entry arg="true" endPc="268437978" name="totalPhases" stackId="1" startPc="268437863"/>
+<entry arg="true" endPc="268437978" name="existingDurations" stackId="2" startPc="268437863"/>
+<entry endPc="268437977" name="i" stackId="3" startPc="268437918"/>
+<entry endPc="268437967" name="value" stackId="4" startPc="268437918"/>
+<entry arg="true" endPc="268438322" name="dc" stackId="1" startPc="268437987"/>
+<entry endPc="268438321" name="colWidth" stackId="2" startPc="268437990"/>
+<entry endPc="268438321" name="centerY" stackId="3" startPc="268437990"/>
+<entry endPc="268438253" name="i" stackId="4" startPc="268438082"/>
+<entry endPc="268438243" name="colCenterX" stackId="5" startPc="268438082"/>
+<entry endPc="268438146" name="boxWidth" stackId="6" startPc="268438106"/>
+<entry endPc="268438146" name="boxHeight" stackId="7" startPc="268438106"/>
+<entry endPc="268438243" name="value" stackId="8" startPc="268438082"/>
+<entry endPc="268438243" name="txt" stackId="9" startPc="268438082"/>
+<entry arg="true" endPc="268438396" name="delta" stackId="1" startPc="268438323"/>
+<entry endPc="268438395" name="v" stackId="2" startPc="268438326"/>
+<entry endPc="268438811" name="remainingMs" stackId="1" startPc="268438400"/>
+<entry endPc="268438811" name="phaseRemainMs" stackId="2" startPc="268438400"/>
+<entry endPc="268438773" name="atEndOfCycle" stackId="3" startPc="268438618"/>
+<entry endPc="268438773" name="thisPhaseSec" stackId="4" startPc="268438618"/>
+<entry arg="true" endPc="268439102" name="dc" stackId="1" startPc="268439072"/>
+<entry endPc="268439285" name="info" stackId="1" startPc="268439156"/>
+<entry endPc="268439285" name="s" stackId="2" startPc="268439156"/>
+<entry endPc="268439302" name="e" stackId="3" startPc="268439292"/>
+<entry arg="true" endPc="268439597" name="phaseIndex" stackId="1" startPc="268439413"/>
+<entry arg="true" endPc="268439597" name="pc" stackId="2" startPc="268439413"/>
+<entry arg="true" endPc="268439597" name="linearProgress" stackId="3" startPc="268439413"/>
+<entry endPc="268439782" name="idx" stackId="1" startPc="268439601"/>
+<entry endPc="268439782" name="pc" stackId="2" startPc="268439601"/>
+<entry arg="true" endPc="268440074" name="wv" stackId="1" startPc="268439783"/>
+<entry endPc="268440073" name="sum" stackId="2" startPc="268439786"/>
+<entry endPc="268439941" name="i" stackId="3" startPc="268439919"/>
+<entry endPc="268440073" name="firstPhaseSec" stackId="4" startPc="268439786"/>
+<entry arg="true" endPc="268440806" name="dc" stackId="1" startPc="268440075"/>
+<entry endPc="268440805" name="phaseTotalMs" stackId="2" startPc="268440078"/>
+<entry endPc="268440333" name="phaseElapsed" stackId="3" startPc="268440116"/>
+<entry endPc="268440333" name="linearProgress" stackId="4" startPc="268440116"/>
+<entry endPc="268440333" name="barProgress" stackId="5" startPc="268440116"/>
+<entry endPc="268440333" name="centerX" stackId="6" startPc="268440116"/>
+<entry endPc="268440333" name="centerY" stackId="7" startPc="268440116"/>
+<entry endPc="268440333" name="radius" stackId="8" startPc="268440116"/>
+<entry endPc="268440333" name="startAngle" stackId="9" startPc="268440116"/>
+<entry endPc="268440333" name="endAngle" stackId="10" startPc="268440116"/>
+<entry endPc="268440805" name="mins" stackId="11" startPc="268440078"/>
+<entry endPc="268440805" name="secs" stackId="12" startPc="268440078"/>
+<entry endPc="268440805" name="timeText" stackId="13" startPc="268440078"/>
+<entry endPc="268440805" name="centerY" stackId="14" startPc="268440078"/>
+<entry endPc="268440805" name="cycleText" stackId="15" startPc="268440078"/>
+<entry endPc="268440805" name="phaseText" stackId="16" startPc="268440078"/>
+<entry endPc="268440759" name="sign" stackId="17" startPc="268440626"/>
+<entry endPc="268440759" name="text" stackId="18" startPc="268440626"/>
+<entry arg="true" endPc="268440830" name="v" stackId="1" startPc="268440807"/>
+<entry arg="true" endPc="268441103" name="evt" stackId="1" startPc="268440831"/>
+<entry endPc="268441103" name="key" stackId="2" startPc="268440834"/>
+<entry endPc="268441098" name="totalPhases" stackId="3" startPc="268441003"/>
+<entry endPc="268441098" name="existingDurations" stackId="4" startPc="268441003"/>
+<entry endPc="268441098" name="nextView" stackId="5" startPc="268441003"/>
+<entry endPc="268441098" name="nextDelegate" stackId="6" startPc="268441003"/>
+<entry arg="true" endPc="268441136" name="v" stackId="1" startPc="268441104"/>
+<entry arg="true" endPc="268441136" name="wv" stackId="2" startPc="268441104"/>
+<entry arg="true" endPc="268441156" name="clickEvent" stackId="1" startPc="268441137"/>
+<entry arg="true" endPc="268441420" name="evt" stackId="1" startPc="268441157"/>
+<entry endPc="268441420" name="key" stackId="2" startPc="268441160"/>
+<entry endPc="268441387" name="nextView" stackId="3" startPc="268441293"/>
+<entry endPc="268441387" name="nextDelegate" stackId="4" startPc="268441293"/>
+<entry arg="true" endPc="268441673" name="dc" stackId="1" startPc="268441421"/>
+<entry endPc="268441673" name="rez_cmp_local_var_dc_getWidth" stackId="2" startPc="268441432"/>
+<entry endPc="268441673" name="rez_cmp_local_text_1193959466" stackId="3" startPc="268441432"/>
+<entry endPc="268441673" name="rez_cmp_local_bitmap_id_monkey" stackId="4" startPc="268441432"/>
+</localVars>
+<deviceInfo deviceVersion="5c7ae9cf907f88c116a91dc4ffd75be9b5b7d2e9" partNumber="006-B4375-00"/>
+<annotations>
+<annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+<annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="menu_label_2"/>
+<annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="menu_label_1"/>
+<annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="prompt"/>
+<annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+<annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="id_monkey"/>
+</annotations>
+<dataEntryOffsetMappings>
+<dataEntry label="globals" offset="67" parentId="" symbolId="globals" type="module"/>
+<dataEntry label="globals/SessionDurationDelegate" offset="215" parentId="globals" symbolId="SessionDurationDelegate" type="class"/>
+<dataEntry label="globals/CyclesApp" offset="277" parentId="globals" symbolId="CyclesApp" type="class"/>
+<dataEntry label="globals/Rez" offset="348" parentId="globals" symbolId="Rez" type="module"/>
+<dataEntry label="globals/WorldView" offset="410" parentId="globals" symbolId="WorldView" type="class"/>
+<dataEntry label="globals/BreathingRunDelegate" offset="526" parentId="globals" symbolId="BreathingRunDelegate" type="class"/>
+<dataEntry label="globals/SessionDurationView" offset="606" parentId="globals" symbolId="SessionDurationView" type="class"/>
+<dataEntry label="globals/MenuDelegate" offset="668" parentId="globals" symbolId="MenuDelegate" type="class"/>
+<dataEntry label="globals/TimerSettingsDelegate" offset="739" parentId="globals" symbolId="TimerSettingsDelegate" type="class"/>
+<dataEntry label="globals/TimerSettingsView" offset="810" parentId="globals" symbolId="TimerSettingsView" type="class"/>
+<dataEntry label="globals/DurationGridView" offset="980" parentId="globals" symbolId="DurationGridView" type="class"/>
+<dataEntry label="globals/BreathingRunView" offset="1123" parentId="globals" symbolId="BreathingRunView" type="class"/>
+<dataEntry label="globals/Delegate" offset="1509" parentId="globals" symbolId="Delegate" type="class"/>
+<dataEntry label="globals/DurationGridDelegate" offset="1571" parentId="globals" symbolId="DurationGridDelegate" type="class"/>
+<dataEntry label="globals/Rez/Drawables" offset="1651" parentId="Rez" symbolId="Drawables" type="module"/>
+<dataEntry label="globals/Rez/Layouts" offset="1695" parentId="Rez" symbolId="Layouts" type="module"/>
+<dataEntry label="globals/Rez/Menus" offset="1730" parentId="Rez" symbolId="Menus" type="module"/>
+<dataEntry label="globals/Rez/Strings" offset="1765" parentId="Rez" symbolId="Strings" type="module"/>
+<dataEntry label="globals/Rez/Menus/MainMenu" offset="1827" parentId="Menus" symbolId="MainMenu" type="class"/>
+</dataEntryOffsetMappings>
+<functions>
+<functionEntry accessMode="public" endPc="268435471" name="&lt;init&gt;" parent="SessionDurationDelegate" startPc="268435460">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435483" name="&lt;init&gt;" parent="CyclesApp" startPc="268435472">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435503" name="&lt;init&gt;" parent="Rez" startPc="268435484">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435515" name="&lt;init&gt;" parent="WorldView" startPc="268435504">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435527" name="&lt;init&gt;" parent="BreathingRunDelegate" startPc="268435516">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435539" name="&lt;init&gt;" parent="SessionDurationView" startPc="268435528">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435551" name="&lt;init&gt;" parent="MenuDelegate" startPc="268435540">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435563" name="&lt;init&gt;" parent="TimerSettingsDelegate" startPc="268435552">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435575" name="&lt;init&gt;" parent="TimerSettingsView" startPc="268435564">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435587" name="&lt;init&gt;" parent="DurationGridView" startPc="268435576">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435599" name="&lt;init&gt;" parent="BreathingRunView" startPc="268435588">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435611" name="&lt;init&gt;" parent="Delegate" startPc="268435600">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435623" name="&lt;init&gt;" parent="DurationGridDelegate" startPc="268435612">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435647" name="initialize" parent="SessionDurationDelegate" startPc="268435624">
+<param id="v"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435833" name="onKey" parent="SessionDurationDelegate" startPc="268435648">
+<param id="evt"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435836" name="onStart" parent="CyclesApp" startPc="268435834">
+<param id="state"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435896" name="getInitialView" parent="CyclesApp" startPc="268435837">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435911" name="initialize" parent="CyclesApp" startPc="268435897">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268435914" name="onStop" parent="CyclesApp" startPc="268435912">
+<param id="state"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="&lt;init&gt;" parent="Layouts">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="&lt;init&gt;" parent="Menus">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="onShow" parent="WorldView">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436006" name="initialize" parent="WorldView" startPc="268435915">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" name="onHide" parent="WorldView">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436113" name="onUpdate" parent="WorldView" startPc="268436007">
+<param id="dc"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436146" name="initialize" parent="BreathingRunDelegate" startPc="268436114">
+<param id="v"/>
+<param id="wv"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436150" name="onTap" parent="BreathingRunDelegate" startPc="268436147">
+<param id="clickEvent"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436323" name="onKey" parent="BreathingRunDelegate" startPc="268436151">
+<param id="evt"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436347" name="initialize" parent="SessionDurationView" startPc="268436324">
+<param id="startMinutes"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436482" name="onUpdate" parent="SessionDurationView" startPc="268436348">
+<param id="dc"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436506" name="initialize" parent="MenuDelegate" startPc="268436483">
+<param id="v"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436548" name="onKey" parent="MenuDelegate" startPc="268436507">
+<param id="evt"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436552" name="onSelect" parent="MenuDelegate" startPc="268436549">
+<param id="item"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436585" name="initialize" parent="TimerSettingsDelegate" startPc="268436553">
+<param id="v"/>
+<param id="wv"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268436835" name="onKey" parent="TimerSettingsDelegate" startPc="268436586">
+<param id="evt"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437017" name="computeCycles" parent="TimerSettingsView" startPc="268436836">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437048" name="onLayout" parent="TimerSettingsView" startPc="268437018">
+<param id="dc"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437056" name="getMinutes" parent="TimerSettingsView" startPc="268437049">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437064" name="getNumCycles" parent="TimerSettingsView" startPc="268437057">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437072" name="getEffectiveSeconds" parent="TimerSettingsView" startPc="268437065">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437154" name="adjustMinutes" parent="TimerSettingsView" startPc="268437073">
+<param id="delta"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437228" name="initialize" parent="TimerSettingsView" startPc="268437155">
+<param id="wv"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437574" name="onUpdate" parent="TimerSettingsView" startPc="268437229">
+<param id="dc"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437656" name="moveSelection" parent="DurationGridView" startPc="268437575">
+<param id="delta"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437687" name="onLayout" parent="DurationGridView" startPc="268437657">
+<param id="dc"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437862" name="handleTap" parent="DurationGridView" startPc="268437688">
+<param id="clickEvent"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437978" name="initialize" parent="DurationGridView" startPc="268437863">
+<param id="totalPhases"/>
+<param id="existingDurations"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268437986" name="getDurations" parent="DurationGridView" startPc="268437979">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268438322" name="onUpdate" parent="DurationGridView" startPc="268437987">
+<param id="dc"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268438396" name="adjustCurrent" parent="DurationGridView" startPc="268438323">
+<param id="delta"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268438812" name="onTick" parent="BreathingRunView" startPc="268438397">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268438862" name="buzzLong" parent="BreathingRunView" startPc="268438813">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268438905" name="onHide" parent="BreathingRunView" startPc="268438863">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268438978" name="resume" parent="BreathingRunView" startPc="268438906">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268438986" name="isPaused" parent="BreathingRunView" startPc="268438979">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268439071" name="onShow" parent="BreathingRunView" startPc="268438987">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268439102" name="onLayout" parent="BreathingRunView" startPc="268439072">
+<param id="dc"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268439152" name="buzzMedium" parent="BreathingRunView" startPc="268439103">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268439308" name="updateStress" parent="BreathingRunView" startPc="268439153">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268439363" name="pause" parent="BreathingRunView" startPc="268439309">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268439412" name="buzzShort" parent="BreathingRunView" startPc="268439364">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268439597" name="getBarProgress" parent="BreathingRunView" startPc="268439413">
+<param id="phaseIndex"/>
+<param id="pc"/>
+<param id="linearProgress"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268439782" name="getPhaseName" parent="BreathingRunView" startPc="268439598">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268440074" name="initialize" parent="BreathingRunView" startPc="268439783">
+<param id="wv"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268440806" name="onUpdate" parent="BreathingRunView" startPc="268440075">
+<param id="dc"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268440830" name="initialize" parent="Delegate" startPc="268440807">
+<param id="v"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268441103" name="onKey" parent="Delegate" startPc="268440831">
+<param id="evt"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268441136" name="initialize" parent="DurationGridDelegate" startPc="268441104">
+<param id="v"/>
+<param id="wv"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268441156" name="onTap" parent="DurationGridDelegate" startPc="268441137">
+<param id="clickEvent"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268441420" name="onKey" parent="DurationGridDelegate" startPc="268441157">
+<param id="evt"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268441673" name="MainLayout" parent="Layouts" startPc="268441421">
+<param id="dc"/>
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268441685" name="&lt;init&gt;" parent="MainMenu" startPc="268441674">
+<documentation/>
+</functionEntry>
+<functionEntry accessMode="public" endPc="268441790" name="initialize" parent="MainMenu" startPc="268441686">
+<documentation/>
+</functionEntry>
+</functions>
+</debugInfo>

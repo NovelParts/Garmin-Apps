@@ -1,0 +1,2019 @@
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [WatchUi,1,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [Graphics,2,13,21]; @symbol_usingAlias = [G,2,25,26]; ]
+using Toybox.Graphics as :G;
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [Timer,3,13,18]; ]
+using Toybox.Timer;
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [Attention,4,13,22]; ]
+using Toybox.Attention;
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [ActivityMonitor,5,13,28]; ]
+using Toybox.ActivityMonitor;
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 8; @symbol_classdef = [BreathingRunView,8,6,22]; @symbol_extends<0> = [WatchUi,8,31,38]; @symbol_extends<1> = [View,8,39,43]; ]
+class BreathingRunView extends WatchUi.View {
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 8; ]
+    <init> {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 8; ]
+    static
+    <init> {
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 10; @position = 8; @symbol_vardef = [worldView,10,8,17]; ]
+    var worldView;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 12; @position = 8; @symbol_vardef = [screenW,12,8,15]; ]
+    var screenW;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 13; @position = 8; @symbol_vardef = [screenH,13,8,15]; ]
+    var screenH;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 15; @position = 8; @symbol_vardef = [timer,15,8,13]; ]
+    var timer;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 17; @position = 8; @symbol_vardef = [remainingSeconds,17,8,24]; ]
+    var remainingSeconds;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 18; @position = 8; @symbol_vardef = [totalSeconds,18,8,20]; ]
+    var totalSeconds;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 19; @position = 8; @symbol_vardef = [cycleSeconds,19,8,20]; ]
+    var cycleSeconds;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 20; @position = 8; @symbol_vardef = [numCycles,20,8,17]; ]
+    var numCycles;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 22; @position = 8; @symbol_vardef = [phaseCount,22,8,18]; ]
+    var phaseCount;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 23; @position = 8; @symbol_vardef = [durations,23,8,17]; ]
+    var durations;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 25; @position = 8; @symbol_vardef = [currentCycle,25,8,20]; ]
+    var currentCycle;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 26; @position = 8; @symbol_vardef = [currentPhaseIndex,26,8,25]; ]
+    var currentPhaseIndex;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 27; @position = 8; @symbol_vardef = [phaseRemainingSec,27,8,25]; ]
+    var phaseRemainingSec;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 29; @position = 8; @symbol_vardef = [sessionDone,29,8,19]; ]
+    var sessionDone;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 31; @position = 8; @symbol_vardef = [baselineStress,31,8,22]; ]
+    var baselineStress = null;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 32; @position = 8; @symbol_vardef = [currentStress,32,8,21]; ]
+    var currentStress = null;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 33; @position = 8; @symbol_vardef = [deltaStress,33,8,19]; ]
+    var deltaStress = null;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 34; @position = 8; @symbol_vardef = [tickCount,34,8,17]; ]
+    var tickCount = 0;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 36; @position = 8; @symbol_vardef = [paused,36,8,14]; ]
+    var paused = false;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 38; @position = 10; @symbol_constdef = [TICK_MS,38,10,17]; ]
+    const TICK_MS = 250;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 40; @position = 8; @symbol_vardef = [sessionElapsedMs,40,8,24]; ]
+    var sessionElapsedMs;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 41; @position = 8; @symbol_vardef = [totalSessionMs,41,8,22]; ]
+    var totalSessionMs;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 43; @position = 8; @symbol_vardef = [phaseElapsedMs,43,8,22]; ]
+    var phaseElapsedMs;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 44; @position = 8; @symbol_vardef = [phaseDurationMs,44,8,23]; ]
+    var phaseDurationMs;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 45; @position = 8; @symbol_vardef = [lastUpdateTime,45,8,22]; ]
+    var lastUpdateTime;
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 49; @symbol_functiondef = [initialize,49,13,23]; @symbol_param<0> = [wv,49,24,26]; ]
+    function initialize(wv) as Void {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_49_28_91_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 50 8 ]
+        symbol [ View %tmp.2 50 8 12 ];
+        %tmp.2 = getv ? :View;
+        symbol [ initialize %tmp.3 50 13 23 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 51 8 ]
+        %tmp.4 = lgetv %wv;
+        symbol [ wv %tmp.4 51 20 22 ];
+        symbol [ worldView ? 51 8 17 ];
+        putv self :worldView %tmp.4;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 54 8 ]
+        symbol [ worldView %tmp.6 54 20 29 ];
+        %tmp.6 = getv ? :worldView;
+        symbol [ numCycles %tmp.7 54 30 39 ];
+        %tmp.7 = getv %tmp.6 :numCycles;
+        symbol [ numCycles ? 54 8 17 ];
+        putv self :numCycles %tmp.7;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 55 8 ]
+        symbol [ worldView %tmp.9 55 21 30 ];
+        %tmp.9 = getv ? :worldView;
+        symbol [ phaseCount %tmp.10 55 31 41 ];
+        %tmp.10 = getv %tmp.9 :phaseCount;
+        symbol [ phaseCount ? 55 8 18 ];
+        putv self :phaseCount %tmp.10;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 56 8 ]
+        symbol [ worldView %tmp.12 56 21 30 ];
+        %tmp.12 = getv ? :worldView;
+        symbol [ phaseDurations %tmp.13 56 31 45 ];
+        %tmp.13 = getv %tmp.12 :phaseDurations;
+        symbol [ durations ? 56 8 17 ];
+        putv self :durations %tmp.13;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 58 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_58_8_60_8_if_stmt:
+        symbol [ durations %tmp.15 58 12 21 ];
+        %tmp.15 = getv ? :durations;
+        %tmp.16 = null;
+        %tmp.17 = eq %tmp.15 %tmp.16;
+        bf %tmp.17 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_58_8_60_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_58_8_60_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_58_31_60_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 59 12 ]
+        %tmp.18 = newa 4;
+        %tmp.19 = 4;
+        %tmp.20 = dup %tmp.18;
+        %tmp.21 = aputv %tmp.20 0 %tmp.19;
+        %tmp.22 = 4;
+        %tmp.23 = dup %tmp.21;
+        %tmp.24 = aputv %tmp.23 1 %tmp.22;
+        %tmp.25 = 4;
+        %tmp.26 = dup %tmp.24;
+        %tmp.27 = aputv %tmp.26 2 %tmp.25;
+        %tmp.28 = 4;
+        %tmp.29 = dup %tmp.27;
+        %tmp.30 = aputv %tmp.29 3 %tmp.28;
+        symbol [ durations ? 59 12 21 ];
+        putv self :durations %tmp.30;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_58_31_60_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_58_8_60_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_58_8_60_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 63 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_49_28_91_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_49_28_91_4_stop" ]
+        %sum.1 = local;
+        symbol [ sum %sum.1 63 12 15 ];
+        %tmp.31 = 0;
+        lputv %sum.1 %tmp.31;
+        symbol [ sum %sum.1 63 12 15 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 64 8 ]
+        for @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_8_66_8_for_test @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_8_66_8_for_incr @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_8_66_8_for_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_8_66_8_for_init:
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_8_66_8_for_begin" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_8_66_8_for_end" ]
+        %i.2 = local;
+        symbol [ i %i.2 64 17 18 ];
+        %tmp.32 = 0;
+        lputv %i.2 %tmp.32;
+        symbol [ i %i.2 64 17 18 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_8_66_8_for_test:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_24_64_61_begin:
+        %tmp.33 = lgetv %i.2;
+        symbol [ i %tmp.33 64 24 25 ];
+        symbol [ phaseCount %tmp.35 64 28 38 ];
+        %tmp.35 = getv ? :phaseCount;
+        %tmp.36 = lt %tmp.33 %tmp.35;
+        %tmp.37 = dup %tmp.36;
+        bf %tmp.37 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_42_64_61_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_42_64_61_true:
+        %tmp.38 = lgetv %i.2;
+        symbol [ i %tmp.38 64 42 43 ];
+        symbol [ durations %tmp.40 64 46 55 ];
+        %tmp.40 = getv ? :durations;
+        symbol [ size %tmp.41 64 56 60 ];
+        %tmp.41 = getv function %tmp.40 :size;
+        %tmp.42 = invoke %tmp.40 %tmp.41();
+        %tmp.43 = lt %tmp.38 %tmp.42;
+        %tmp.44 = and %tmp.36 %tmp.43;
+        push %tmp.44;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_42_64_61_end:
+        %tmp.45 = phi [%tmp.37 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_24_64_61_begin] [%tmp.44 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_42_64_61_true] [%tmp.45 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_42_64_61_end];
+        bf %tmp.45 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_8_66_8_for_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_8_66_8_for_begin:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_72_66_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 65 12 ]
+        %tmp.46 = lgetv %sum.1;
+        symbol [ sum %tmp.46 65 12 15 ];
+        symbol [ durations %tmp.48 65 19 28 ];
+        %tmp.48 = getv ? :durations;
+        %tmp.49 = lgetv %i.2;
+        symbol [ i %tmp.49 65 29 30 ];
+        %tmp.50 = agetv %tmp.48 %tmp.49;
+        %tmp.51 = add %tmp.46 %tmp.50;
+        lputv %sum.1 %tmp.51;
+        symbol [ sum %sum.1 65 12 15 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_72_66_8_stop:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_8_66_8_for_incr:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 64 ]
+        %tmp.52 = lgetv %i.2;
+        symbol [ i %tmp.52 64 64 65 ];
+        %tmp.53 = 1;
+        %tmp.54 = add %tmp.52 %tmp.53;
+        lputv %i.2 %tmp.54;
+        symbol [ i %i.2 64 64 65 ];
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_8_66_8_for_test;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_64_8_66_8_for_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 68 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_68_8_70_8_if_stmt:
+        %tmp.55 = lgetv %sum.1;
+        symbol [ sum %tmp.55 68 12 15 ];
+        %tmp.56 = 0;
+        %tmp.57 = lte %tmp.55 %tmp.56;
+        bf %tmp.57 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_68_8_70_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_68_8_70_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_68_22_70_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 69 12 ]
+        %tmp.58 = 4;
+        lputv %sum.1 %tmp.58;
+        symbol [ sum %sum.1 69 12 15 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_68_22_70_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_68_8_70_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_68_8_70_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 72 8 ]
+        %tmp.59 = lgetv %sum.1;
+        symbol [ sum %tmp.59 72 23 26 ];
+        symbol [ cycleSeconds ? 72 8 20 ];
+        putv self :cycleSeconds %tmp.59;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 75 8 ]
+        symbol [ numCycles %tmp.61 75 27 36 ];
+        %tmp.61 = getv ? :numCycles;
+        symbol [ cycleSeconds %tmp.63 75 39 51 ];
+        %tmp.63 = getv ? :cycleSeconds;
+        %tmp.64 = mul %tmp.61 %tmp.63;
+        symbol [ totalSeconds ? 75 8 20 ];
+        putv self :totalSeconds %tmp.64;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 76 8 ]
+        symbol [ totalSeconds %tmp.66 76 27 39 ];
+        %tmp.66 = getv ? :totalSeconds;
+        symbol [ remainingSeconds ? 76 8 24 ];
+        putv self :remainingSeconds %tmp.66;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 79 8 ]
+        symbol [ totalSeconds %tmp.68 79 27 39 ];
+        %tmp.68 = getv ? :totalSeconds;
+        %tmp.69 = 1000;
+        %tmp.70 = mul %tmp.68 %tmp.69;
+        symbol [ totalSessionMs ? 79 8 22 ];
+        putv self :totalSessionMs %tmp.70;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 80 8 ]
+        %tmp.71 = 0;
+        symbol [ sessionElapsedMs ? 80 8 24 ];
+        putv self :sessionElapsedMs %tmp.71;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 82 8 ]
+        %tmp.72 = 1;
+        symbol [ currentCycle ? 82 8 20 ];
+        putv self :currentCycle %tmp.72;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 83 8 ]
+        %tmp.73 = 0;
+        symbol [ currentPhaseIndex ? 83 8 25 ];
+        putv self :currentPhaseIndex %tmp.73;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 86 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_49_28_91_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_49_28_91_4_stop" ]
+        %firstPhaseSec.3 = local;
+        symbol [ firstPhaseSec %firstPhaseSec.3 86 12 25 ];
+        symbol [ durations %tmp.75 86 28 37 ];
+        %tmp.75 = getv ? :durations;
+        %tmp.76 = 0;
+        %tmp.77 = agetv %tmp.75 %tmp.76;
+        lputv %firstPhaseSec.3 %tmp.77;
+        symbol [ firstPhaseSec %firstPhaseSec.3 86 12 25 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 87 8 ]
+        %tmp.78 = lgetv %firstPhaseSec.3;
+        symbol [ firstPhaseSec %tmp.78 87 28 41 ];
+        %tmp.79 = 1000;
+        %tmp.80 = mul %tmp.78 %tmp.79;
+        symbol [ phaseDurationMs ? 87 8 23 ];
+        putv self :phaseDurationMs %tmp.80;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 88 8 ]
+        %tmp.81 = 0;
+        symbol [ phaseElapsedMs ? 88 8 22 ];
+        putv self :phaseElapsedMs %tmp.81;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 90 8 ]
+        %tmp.82 = false;
+        symbol [ sessionDone ? 90 8 19 ];
+        putv self :sessionDone %tmp.82;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_49_28_91_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 93; @symbol_functiondef = [onLayout,93,13,21]; @symbol_param<0> = [dc,93,22,24]; ]
+    function onLayout(dc) {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_93_26_96_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 94 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 94 18 20 ];
+        symbol [ getWidth %tmp.2 94 21 29 ];
+        %tmp.2 = getv function %tmp.1 :getWidth;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        symbol [ screenW ? 94 8 15 ];
+        putv self :screenW %tmp.3;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 95 8 ]
+        %tmp.4 = lgetv %dc;
+        symbol [ dc %tmp.4 95 18 20 ];
+        symbol [ getHeight %tmp.5 95 21 30 ];
+        %tmp.5 = getv function %tmp.4 :getHeight;
+        %tmp.6 = invoke %tmp.4 %tmp.5();
+        symbol [ screenH ? 95 8 15 ];
+        putv self :screenH %tmp.6;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_93_26_96_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 99; @symbol_functiondef = [onShow,99,13,19]; ]
+    function onShow() {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_99_22_108_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 100 8 ]
+        symbol [ Timer %tmp.3 100 20 25 ];
+        %tmp.3 = getm $.Toybox.Timer;
+        symbol [ Timer %tmp.4 100 26 31 ];
+        %tmp.4 = getv function ? %tmp.3 :Timer;
+        %tmp.1 = newc %tmp.4 ();
+        symbol [ timer ? 100 8 13 ];
+        putv self :timer %tmp.1;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 101 8 ]
+        symbol [ timer %tmp.6 101 8 13 ];
+        %tmp.6 = getv ? :timer;
+        symbol [ start %tmp.7 101 14 19 ];
+        %tmp.7 = getv function %tmp.6 :start;
+        %tmp.8 = self;
+        symbol [ method %tmp.9 101 20 26 ];
+        %tmp.9 = getv function %tmp.8 :method;
+        %tmp.11 = const :onTick;
+        symbol [ onTick %tmp.11 101 28 34 const ];
+        %tmp.12 = invoke %tmp.8 %tmp.9(%tmp.11);
+        symbol [ TICK_MS %tmp.14 101 37 44 ];
+        %tmp.14 = getv ? :TICK_MS;
+        %tmp.15 = true;
+        invoke %tmp.6 %tmp.7(%tmp.12, %tmp.14, %tmp.15);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 103 8 ]
+        %tmp.16 = false;
+        symbol [ paused ? 103 8 14 ];
+        putv self :paused %tmp.16;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 106 8 ]
+        %tmp.17 = self;
+        symbol [ buzzLong %tmp.18 106 8 16 ];
+        %tmp.18 = getv function %tmp.17 :buzzLong;
+        invoke %tmp.17 %tmp.18();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 107 8 ]
+        %tmp.19 = self;
+        symbol [ updateStress %tmp.20 107 8 20 ];
+        %tmp.20 = getv function %tmp.19 :updateStress;
+        invoke %tmp.19 %tmp.20();
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_99_22_108_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 111; @symbol_functiondef = [onHide,111,13,19]; ]
+    function onHide() {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_111_22_117_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 112 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_112_8_115_8_if_stmt:
+        symbol [ timer %tmp.2 112 12 17 ];
+        %tmp.2 = getv ? :timer;
+        %tmp.3 = null;
+        %tmp.4 = ne %tmp.2 %tmp.3;
+        bf %tmp.4 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_112_8_115_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_112_8_115_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_112_27_115_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 113 12 ]
+        symbol [ timer %tmp.6 113 12 17 ];
+        %tmp.6 = getv ? :timer;
+        %tmp.7 = as %tmp.6 { (!Null) };
+        symbol [ stop %tmp.8 113 18 22 ];
+        %tmp.8 = getv function %tmp.7 :stop;
+        invoke %tmp.7 %tmp.8();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 114 12 ]
+        %tmp.9 = null;
+        symbol [ timer ? 114 12 17 ];
+        putv self :timer %tmp.9;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_112_27_115_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_112_8_115_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_112_8_115_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 116 8 ]
+        %tmp.10 = false;
+        symbol [ paused ? 116 8 14 ];
+        putv self :paused %tmp.10;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_111_22_117_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 120; @symbol_functiondef = [onTick,120,13,19]; ]
+    function onTick() as Void {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_120_30_194_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 121 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_121_8_123_8_if_stmt:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_121_12_121_27_begin:
+        symbol [ sessionDone %tmp.2 121 12 23 ];
+        %tmp.2 = getv ? :sessionDone;
+        bt %tmp.2 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_121_8_123_8_if_true;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_121_27_121_27_false:
+        symbol [ paused %tmp.4 121 27 33 ];
+        %tmp.4 = getv ? :paused;
+        push %tmp.4;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_121_27_121_27_end:
+        %tmp.5 = phi [%tmp.2 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_121_12_121_27_begin] [%tmp.4 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_121_27_121_27_false] [%tmp.5 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_121_27_121_27_end];
+        bf %tmp.5 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_121_8_123_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_121_8_123_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_121_35_123_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 122 12 ]
+        ret ?;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_121_35_123_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_121_8_123_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_121_8_123_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 126 8 ]
+        symbol [ sessionElapsedMs %tmp.6 126 8 24 ];
+        %tmp.6 = getv self :sessionElapsedMs;
+        symbol [ TICK_MS %tmp.8 126 28 35 ];
+        %tmp.8 = getv ? :TICK_MS;
+        %tmp.9 = add %tmp.6 %tmp.8;
+        symbol [ sessionElapsedMs ? 126 8 24 ];
+        putv self :sessionElapsedMs dup %tmp.9;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 127 8 ]
+        symbol [ phaseElapsedMs %tmp.10 127 8 22 ];
+        %tmp.10 = getv self :phaseElapsedMs;
+        symbol [ TICK_MS %tmp.12 127 28 35 ];
+        %tmp.12 = getv ? :TICK_MS;
+        %tmp.13 = add %tmp.10 %tmp.12;
+        symbol [ phaseElapsedMs ? 127 8 22 ];
+        putv self :phaseElapsedMs dup %tmp.13;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 130 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_130_8_132_8_if_stmt:
+        symbol [ sessionElapsedMs %tmp.15 130 12 28 ];
+        %tmp.15 = getv ? :sessionElapsedMs;
+        symbol [ totalSessionMs %tmp.17 130 32 46 ];
+        %tmp.17 = getv ? :totalSessionMs;
+        %tmp.18 = gte %tmp.15 %tmp.17;
+        bf %tmp.18 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_130_8_132_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_130_8_132_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_130_48_132_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 131 12 ]
+        symbol [ totalSessionMs %tmp.20 131 31 45 ];
+        %tmp.20 = getv ? :totalSessionMs;
+        symbol [ sessionElapsedMs ? 131 12 28 ];
+        putv self :sessionElapsedMs %tmp.20;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_130_48_132_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_130_8_132_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_130_8_132_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 135 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_120_30_194_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_120_30_194_4_stop" ]
+        %remainingMs.1 = local;
+        symbol [ remainingMs %remainingMs.1 135 12 23 ];
+        symbol [ totalSessionMs %tmp.22 135 26 40 ];
+        %tmp.22 = getv ? :totalSessionMs;
+        symbol [ sessionElapsedMs %tmp.24 135 43 59 ];
+        %tmp.24 = getv ? :sessionElapsedMs;
+        %tmp.25 = sub %tmp.22 %tmp.24;
+        lputv %remainingMs.1 %tmp.25;
+        symbol [ remainingMs %remainingMs.1 135 12 23 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 136 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_136_8_138_8_if_stmt:
+        %tmp.26 = lgetv %remainingMs.1;
+        symbol [ remainingMs %tmp.26 136 12 23 ];
+        %tmp.27 = 0;
+        %tmp.28 = lt %tmp.26 %tmp.27;
+        bf %tmp.28 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_136_8_138_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_136_8_138_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_136_29_138_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 137 12 ]
+        %tmp.29 = 0;
+        lputv %remainingMs.1 %tmp.29;
+        symbol [ remainingMs %remainingMs.1 137 12 23 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_136_29_138_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_136_8_138_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_136_8_138_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 139 8 ]
+        %tmp.30 = lgetv %remainingMs.1;
+        symbol [ remainingMs %tmp.30 139 28 39 ];
+        %tmp.31 = 999;
+        %tmp.32 = add %tmp.30 %tmp.31;
+        %tmp.33 = 1000;
+        %tmp.34 = div %tmp.32 %tmp.33;
+        symbol [ remainingSeconds ? 139 8 24 ];
+        putv self :remainingSeconds %tmp.34;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 142 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_120_30_194_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_120_30_194_4_stop" ]
+        %phaseRemainMs.2 = local;
+        symbol [ phaseRemainMs %phaseRemainMs.2 142 12 25 ];
+        symbol [ phaseDurationMs %tmp.36 142 28 43 ];
+        %tmp.36 = getv ? :phaseDurationMs;
+        symbol [ phaseElapsedMs %tmp.38 142 46 60 ];
+        %tmp.38 = getv ? :phaseElapsedMs;
+        %tmp.39 = sub %tmp.36 %tmp.38;
+        lputv %phaseRemainMs.2 %tmp.39;
+        symbol [ phaseRemainMs %phaseRemainMs.2 142 12 25 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 143 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_143_8_145_8_if_stmt:
+        %tmp.40 = lgetv %phaseRemainMs.2;
+        symbol [ phaseRemainMs %tmp.40 143 12 25 ];
+        %tmp.41 = 0;
+        %tmp.42 = lt %tmp.40 %tmp.41;
+        bf %tmp.42 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_143_8_145_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_143_8_145_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_143_31_145_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 144 12 ]
+        %tmp.43 = 0;
+        lputv %phaseRemainMs.2 %tmp.43;
+        symbol [ phaseRemainMs %phaseRemainMs.2 144 12 25 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_143_31_145_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_143_8_145_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_143_8_145_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 146 8 ]
+        %tmp.44 = lgetv %phaseRemainMs.2;
+        symbol [ phaseRemainMs %tmp.44 146 29 42 ];
+        %tmp.45 = 999;
+        %tmp.46 = add %tmp.44 %tmp.45;
+        %tmp.47 = 1000;
+        %tmp.48 = div %tmp.46 %tmp.47;
+        symbol [ phaseRemainingSec ? 146 8 25 ];
+        putv self :phaseRemainingSec %tmp.48;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 149 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_149_8_154_8_if_stmt:
+        %tmp.49 = lgetv %remainingMs.1;
+        symbol [ remainingMs %tmp.49 149 12 23 ];
+        %tmp.50 = 0;
+        %tmp.51 = eq %tmp.49 %tmp.50;
+        bf %tmp.51 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_149_8_154_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_149_8_154_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_149_30_154_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 150 12 ]
+        %tmp.52 = true;
+        symbol [ sessionDone ? 150 12 23 ];
+        putv self :sessionDone %tmp.52;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 151 12 ]
+        %tmp.53 = self;
+        symbol [ buzzLong %tmp.54 151 12 20 ];
+        %tmp.54 = getv function %tmp.53 :buzzLong;
+        invoke %tmp.53 %tmp.54();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 152 12 ]
+        symbol [ WatchUi %tmp.55 152 12 19 ];
+        %tmp.55 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.56 152 20 33 ];
+        %tmp.56 = getv function %tmp.55 :requestUpdate;
+        invoke %tmp.55 %tmp.56();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 153 12 ]
+        ret ?;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_149_30_154_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_149_8_154_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_149_8_154_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 157 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_157_8_186_8_if_stmt:
+        symbol [ phaseElapsedMs %tmp.58 157 12 26 ];
+        %tmp.58 = getv ? :phaseElapsedMs;
+        symbol [ phaseDurationMs %tmp.60 157 30 45 ];
+        %tmp.60 = getv ? :phaseDurationMs;
+        %tmp.61 = gte %tmp.58 %tmp.60;
+        bf %tmp.61 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_157_8_186_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_157_8_186_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_157_47_186_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 160 12 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_157_47_186_8_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_157_47_186_8_stop" ]
+        %atEndOfCycle.3 = local;
+        symbol [ atEndOfCycle %atEndOfCycle.3 160 16 28 ];
+        symbol [ currentPhaseIndex %tmp.63 160 32 49 ];
+        %tmp.63 = getv ? :currentPhaseIndex;
+        symbol [ phaseCount %tmp.65 160 53 63 ];
+        %tmp.65 = getv ? :phaseCount;
+        %tmp.66 = 1;
+        %tmp.67 = sub %tmp.65 %tmp.66;
+        %tmp.68 = eq %tmp.63 %tmp.67;
+        lputv %atEndOfCycle.3 %tmp.68;
+        symbol [ atEndOfCycle %atEndOfCycle.3 160 16 28 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 163 12 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_163_12_167_12_if_stmt:
+        %tmp.69 = lgetv %atEndOfCycle.3;
+        symbol [ atEndOfCycle %tmp.69 163 16 28 ];
+        bf %tmp.69 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_163_12_167_12_if_else_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_163_12_167_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_163_30_165_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 164 16 ]
+        %tmp.70 = self;
+        symbol [ buzzMedium %tmp.71 164 16 26 ];
+        %tmp.71 = getv function %tmp.70 :buzzMedium;
+        invoke %tmp.70 %tmp.71();
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_163_30_165_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_163_12_167_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_163_12_167_12_if_else_false:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_165_19_167_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 166 16 ]
+        %tmp.72 = self;
+        symbol [ buzzShort %tmp.73 166 16 25 ];
+        %tmp.73 = getv function %tmp.72 :buzzShort;
+        invoke %tmp.72 %tmp.73();
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_165_19_167_12_stop:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_163_12_167_12_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 170 12 ]
+        symbol [ currentPhaseIndex %tmp.74 170 12 29 ];
+        %tmp.74 = getv self :currentPhaseIndex;
+        %tmp.75 = 1;
+        %tmp.76 = add %tmp.74 %tmp.75;
+        symbol [ currentPhaseIndex ? 170 12 29 ];
+        putv self :currentPhaseIndex dup %tmp.76;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 172 12 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_172_12_180_12_if_stmt:
+        symbol [ currentPhaseIndex %tmp.78 172 16 33 ];
+        %tmp.78 = getv ? :currentPhaseIndex;
+        symbol [ phaseCount %tmp.80 172 37 47 ];
+        %tmp.80 = getv ? :phaseCount;
+        %tmp.81 = gte %tmp.78 %tmp.80;
+        bf %tmp.81 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_172_12_180_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_172_12_180_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_172_49_180_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 174 16 ]
+        %tmp.82 = 0;
+        symbol [ currentPhaseIndex ? 174 16 33 ];
+        putv self :currentPhaseIndex %tmp.82;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 175 16 ]
+        symbol [ currentCycle %tmp.83 175 16 28 ];
+        %tmp.83 = getv self :currentCycle;
+        %tmp.84 = 1;
+        %tmp.85 = add %tmp.83 %tmp.84;
+        symbol [ currentCycle ? 175 16 28 ];
+        putv self :currentCycle dup %tmp.85;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 177 16 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_177_16_179_16_if_stmt:
+        symbol [ currentCycle %tmp.87 177 20 32 ];
+        %tmp.87 = getv ? :currentCycle;
+        symbol [ numCycles %tmp.89 177 35 44 ];
+        %tmp.89 = getv ? :numCycles;
+        %tmp.90 = gt %tmp.87 %tmp.89;
+        bf %tmp.90 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_177_16_179_16_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_177_16_179_16_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_177_46_179_16_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 178 20 ]
+        symbol [ numCycles %tmp.92 178 35 44 ];
+        %tmp.92 = getv ? :numCycles;
+        symbol [ currentCycle ? 178 20 32 ];
+        putv self :currentCycle %tmp.92;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_177_46_179_16_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_177_16_179_16_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_177_16_179_16_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_172_49_180_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_172_12_180_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_172_12_180_12_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 183 12 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_157_47_186_8_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_157_47_186_8_stop" ]
+        %thisPhaseSec.4 = local;
+        symbol [ thisPhaseSec %thisPhaseSec.4 183 16 28 ];
+        symbol [ durations %tmp.94 183 31 40 ];
+        %tmp.94 = getv ? :durations;
+        symbol [ currentPhaseIndex %tmp.96 183 41 58 ];
+        %tmp.96 = getv ? :currentPhaseIndex;
+        %tmp.97 = agetv %tmp.94 %tmp.96;
+        lputv %thisPhaseSec.4 %tmp.97;
+        symbol [ thisPhaseSec %thisPhaseSec.4 183 16 28 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 184 12 ]
+        %tmp.98 = lgetv %thisPhaseSec.4;
+        symbol [ thisPhaseSec %tmp.98 184 31 43 ];
+        %tmp.99 = 1000;
+        %tmp.100 = mul %tmp.98 %tmp.99;
+        symbol [ phaseDurationMs ? 184 12 27 ];
+        putv self :phaseDurationMs %tmp.100;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 185 12 ]
+        %tmp.101 = 0;
+        symbol [ phaseElapsedMs ? 185 12 26 ];
+        putv self :phaseElapsedMs %tmp.101;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_157_47_186_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_157_8_186_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_157_8_186_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 189 9 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_189_9_191_10_if_stmt:
+        symbol [ sessionElapsedMs %tmp.103 189 13 29 ];
+        %tmp.103 = getv ? :sessionElapsedMs;
+        %tmp.104 = 1000;
+        %tmp.105 = mod %tmp.103 %tmp.104;
+        %tmp.106 = 0;
+        %tmp.107 = eq %tmp.105 %tmp.106;
+        bf %tmp.107 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_189_9_191_10_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_189_9_191_10_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_189_43_191_10_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 190 13 ]
+        %tmp.108 = self;
+        symbol [ updateStress %tmp.109 190 13 25 ];
+        %tmp.109 = getv function %tmp.108 :updateStress;
+        invoke %tmp.108 %tmp.109();
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_189_43_191_10_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_189_9_191_10_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_189_9_191_10_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 193 8 ]
+        symbol [ WatchUi %tmp.110 193 8 15 ];
+        %tmp.110 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.111 193 16 29 ];
+        %tmp.111 = getv function %tmp.110 :requestUpdate;
+        invoke %tmp.110 %tmp.111();
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_120_30_194_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 199; @symbol_functiondef = [getPhaseName,199,13,25]; ]
+    function getPhaseName() {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_199_28_234_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 200 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_199_28_234_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_199_28_234_4_stop" ]
+        %idx.1 = local;
+        symbol [ idx %idx.1 200 12 15 ];
+        symbol [ currentPhaseIndex %tmp.2 200 18 35 ];
+        %tmp.2 = getv ? :currentPhaseIndex;
+        lputv %idx.1 %tmp.2;
+        symbol [ idx %idx.1 200 12 15 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 201 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_199_28_234_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_199_28_234_4_stop" ]
+        %pc.2 = local;
+        symbol [ pc %pc.2 201 12 14 ];
+        symbol [ phaseCount %tmp.4 201 18 28 ];
+        %tmp.4 = getv ? :phaseCount;
+        lputv %pc.2 %tmp.4;
+        symbol [ pc %pc.2 201 12 14 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 203 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_203_8_230_8_if_stmt:
+        %tmp.5 = lgetv %pc.2;
+        symbol [ pc %tmp.5 203 12 14 ];
+        %tmp.6 = 2;
+        %tmp.7 = eq %tmp.5 %tmp.6;
+        bf %tmp.7 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_203_8_230_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_203_8_230_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_203_21_210_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 205 12 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_205_12_209_12_if_stmt:
+        %tmp.8 = lgetv %idx.1;
+        symbol [ idx %tmp.8 205 16 19 ];
+        %tmp.9 = 0;
+        %tmp.10 = eq %tmp.8 %tmp.9;
+        bf %tmp.10 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_205_12_209_12_if_else_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_205_12_209_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_205_26_207_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 206 16 ]
+        %tmp.11 = "Inhale";
+        ret %tmp.11;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_205_26_207_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_205_12_209_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_205_12_209_12_if_else_false:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_207_19_209_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 208 16 ]
+        %tmp.12 = "Exhale";
+        ret %tmp.12;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_207_19_209_12_stop:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_205_12_209_12_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_203_21_210_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_203_8_230_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_203_8_230_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 210 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_210_15_230_8_if_stmt:
+        %tmp.13 = lgetv %pc.2;
+        symbol [ pc %tmp.13 210 19 21 ];
+        %tmp.14 = 3;
+        %tmp.15 = eq %tmp.13 %tmp.14;
+        bf %tmp.15 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_210_15_230_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_210_15_230_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_210_28_219_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 212 12 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_212_12_218_12_if_stmt:
+        %tmp.16 = lgetv %idx.1;
+        symbol [ idx %tmp.16 212 16 19 ];
+        %tmp.17 = 0;
+        %tmp.18 = eq %tmp.16 %tmp.17;
+        bf %tmp.18 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_212_12_218_12_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_212_12_218_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_212_26_214_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 213 16 ]
+        %tmp.19 = "Inhale";
+        ret %tmp.19;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_212_26_214_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_212_12_218_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_212_12_218_12_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 214 19 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_214_19_218_12_if_stmt:
+        %tmp.20 = lgetv %idx.1;
+        symbol [ idx %tmp.20 214 23 26 ];
+        %tmp.21 = 1;
+        %tmp.22 = eq %tmp.20 %tmp.21;
+        bf %tmp.22 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_214_19_218_12_if_else_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_214_19_218_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_214_33_216_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 215 16 ]
+        %tmp.23 = "Hold";
+        ret %tmp.23;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_214_33_216_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_214_19_218_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_214_19_218_12_if_else_false:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_216_19_218_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 217 16 ]
+        %tmp.24 = "Exhale";
+        ret %tmp.24;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_216_19_218_12_stop:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_214_19_218_12_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_212_12_218_12_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_210_28_219_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_210_15_230_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_210_15_230_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 219 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_219_15_230_8_if_stmt:
+        %tmp.25 = lgetv %pc.2;
+        symbol [ pc %tmp.25 219 19 21 ];
+        %tmp.26 = 4;
+        %tmp.27 = eq %tmp.25 %tmp.26;
+        bf %tmp.27 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_219_15_230_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_219_15_230_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_219_28_230_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 221 12 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_221_12_229_12_if_stmt:
+        %tmp.28 = lgetv %idx.1;
+        symbol [ idx %tmp.28 221 16 19 ];
+        %tmp.29 = 0;
+        %tmp.30 = eq %tmp.28 %tmp.29;
+        bf %tmp.30 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_221_12_229_12_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_221_12_229_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_221_26_223_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 222 16 ]
+        %tmp.31 = "Inhale";
+        ret %tmp.31;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_221_26_223_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_221_12_229_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_221_12_229_12_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 223 19 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_223_19_229_12_if_stmt:
+        %tmp.32 = lgetv %idx.1;
+        symbol [ idx %tmp.32 223 23 26 ];
+        %tmp.33 = 1;
+        %tmp.34 = eq %tmp.32 %tmp.33;
+        bf %tmp.34 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_223_19_229_12_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_223_19_229_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_223_33_225_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 224 16 ]
+        %tmp.35 = "Hold";
+        ret %tmp.35;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_223_33_225_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_223_19_229_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_223_19_229_12_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 225 19 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_225_19_229_12_if_stmt:
+        %tmp.36 = lgetv %idx.1;
+        symbol [ idx %tmp.36 225 23 26 ];
+        %tmp.37 = 2;
+        %tmp.38 = eq %tmp.36 %tmp.37;
+        bf %tmp.38 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_225_19_229_12_if_else_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_225_19_229_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_225_33_227_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 226 16 ]
+        %tmp.39 = "Exhale";
+        ret %tmp.39;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_225_33_227_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_225_19_229_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_225_19_229_12_if_else_false:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_227_19_229_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 228 16 ]
+        %tmp.40 = "Hold 2";
+        ret %tmp.40;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_227_19_229_12_stop:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_225_19_229_12_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_223_19_229_12_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_221_12_229_12_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_219_28_230_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_219_15_230_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_219_15_230_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_210_15_230_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_203_8_230_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 233 8 ]
+        %tmp.41 = "Phase ";
+        %tmp.42 = lgetv %idx.1;
+        symbol [ idx %tmp.42 233 27 30 ];
+        %tmp.43 = 1;
+        %tmp.44 = add %tmp.42 %tmp.43;
+        symbol [ toString %tmp.45 233 36 44 ];
+        %tmp.45 = getv function %tmp.44 :toString;
+        %tmp.46 = invoke %tmp.44 %tmp.45();
+        %tmp.47 = add %tmp.41 %tmp.46;
+        ret %tmp.47;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_199_28_234_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 236; @symbol_functiondef = [onUpdate,236,13,21]; @symbol_param<0> = [dc,236,22,24]; ]
+    function onUpdate(dc) {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 237 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 237 8 10 ];
+        symbol [ clear %tmp.2 237 11 16 ];
+        %tmp.2 = getv function %tmp.1 :clear;
+        invoke %tmp.1 %tmp.2();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 238 8 ]
+        %tmp.3 = lgetv %dc;
+        symbol [ dc %tmp.3 238 8 10 ];
+        symbol [ setColor %tmp.4 238 11 19 ];
+        %tmp.4 = getv function %tmp.3 :setColor;
+        symbol [ G %tmp.5 238 20 21 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_LT_GRAY %tmp.6 238 22 35 ];
+        %tmp.6 = getv %tmp.5 :COLOR_LT_GRAY;
+        symbol [ G %tmp.7 238 37 38 ];
+        %tmp.7 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.8 238 39 50 ];
+        %tmp.8 = getv %tmp.7 :COLOR_BLACK;
+        invoke %tmp.3 %tmp.4(%tmp.6, %tmp.8);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 241 12 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_stop" ]
+        %phaseTotalMs.1 = local;
+        symbol [ phaseTotalMs %phaseTotalMs.1 241 16 28 ];
+        symbol [ phaseDurationMs %tmp.10 241 31 46 ];
+        %tmp.10 = getv ? :phaseDurationMs;
+        lputv %phaseTotalMs.1 %tmp.10;
+        symbol [ phaseTotalMs %phaseTotalMs.1 241 16 28 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 243 12 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_12_272_12_if_stmt:
+        %tmp.11 = lgetv %phaseTotalMs.1;
+        symbol [ phaseTotalMs %tmp.11 243 16 28 ];
+        %tmp.12 = 0;
+        %tmp.13 = gt %tmp.11 %tmp.12;
+        bf %tmp.13 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_12_272_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_12_272_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 245 16 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_stop" ]
+        %phaseElapsed.2 = local;
+        symbol [ phaseElapsed %phaseElapsed.2 245 20 32 ];
+        symbol [ phaseElapsedMs %tmp.15 245 35 49 ];
+        %tmp.15 = getv ? :phaseElapsedMs;
+        lputv %phaseElapsed.2 %tmp.15;
+        symbol [ phaseElapsed %phaseElapsed.2 245 20 32 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 246 16 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_246_16_250_16_if_stmt:
+        %tmp.16 = lgetv %phaseElapsed.2;
+        symbol [ phaseElapsed %tmp.16 246 20 32 ];
+        %tmp.17 = 0;
+        %tmp.18 = lt %tmp.16 %tmp.17;
+        bf %tmp.18 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_246_16_250_16_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_246_16_250_16_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_246_38_248_16_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 247 20 ]
+        %tmp.19 = 0;
+        lputv %phaseElapsed.2 %tmp.19;
+        symbol [ phaseElapsed %phaseElapsed.2 247 20 32 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_246_38_248_16_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_246_16_250_16_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_246_16_250_16_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 248 23 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_248_23_250_16_if_stmt:
+        %tmp.20 = lgetv %phaseElapsed.2;
+        symbol [ phaseElapsed %tmp.20 248 27 39 ];
+        %tmp.21 = lgetv %phaseTotalMs.1;
+        symbol [ phaseTotalMs %tmp.21 248 42 54 ];
+        %tmp.22 = gt %tmp.20 %tmp.21;
+        bf %tmp.22 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_248_23_250_16_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_248_23_250_16_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_248_56_250_16_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 249 20 ]
+        %tmp.23 = lgetv %phaseTotalMs.1;
+        symbol [ phaseTotalMs %tmp.23 249 35 47 ];
+        lputv %phaseElapsed.2 %tmp.23;
+        symbol [ phaseElapsed %phaseElapsed.2 249 20 32 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_248_56_250_16_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_248_23_250_16_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_248_23_250_16_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_246_16_250_16_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 252 16 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_stop" ]
+        %linearProgress.3 = local;
+        symbol [ linearProgress %linearProgress.3 252 20 34 ];
+        %tmp.24 = lgetv %phaseElapsed.2;
+        symbol [ phaseElapsed %tmp.24 252 37 49 ];
+        %tmp.25 = 1.0;
+        %tmp.26 = mul %tmp.24 %tmp.25;
+        %tmp.27 = lgetv %phaseTotalMs.1;
+        symbol [ phaseTotalMs %tmp.27 252 58 70 ];
+        %tmp.28 = div %tmp.26 %tmp.27;
+        lputv %linearProgress.3 %tmp.28;
+        symbol [ linearProgress %linearProgress.3 252 20 34 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 255 16 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_stop" ]
+        %barProgress.4 = local;
+        symbol [ barProgress %barProgress.4 255 20 31 ];
+        %tmp.29 = self;
+        symbol [ getBarProgress %tmp.30 255 34 48 ];
+        %tmp.30 = getv function %tmp.29 :getBarProgress;
+        symbol [ currentPhaseIndex %tmp.32 255 49 66 ];
+        %tmp.32 = getv ? :currentPhaseIndex;
+        symbol [ phaseCount %tmp.34 255 68 78 ];
+        %tmp.34 = getv ? :phaseCount;
+        %tmp.35 = lgetv %linearProgress.3;
+        symbol [ linearProgress %tmp.35 255 80 94 ];
+        %tmp.36 = invoke %tmp.29 %tmp.30(%tmp.32, %tmp.34, %tmp.35);
+        lputv %barProgress.4 %tmp.36;
+        symbol [ barProgress %barProgress.4 255 20 31 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 257 16 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_stop" ]
+        %centerX.5 = local;
+        symbol [ centerX %centerX.5 257 20 27 ];
+        symbol [ screenW %tmp.38 257 30 37 ];
+        %tmp.38 = getv ? :screenW;
+        %tmp.39 = 2;
+        %tmp.40 = div %tmp.38 %tmp.39;
+        lputv %centerX.5 %tmp.40;
+        symbol [ centerX %centerX.5 257 20 27 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 258 16 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_stop" ]
+        %centerY.6 = local;
+        symbol [ centerY %centerY.6 258 20 27 ];
+        symbol [ screenH %tmp.42 258 30 37 ];
+        %tmp.42 = getv ? :screenH;
+        %tmp.43 = 2;
+        %tmp.44 = div %tmp.42 %tmp.43;
+        lputv %centerY.6 %tmp.44;
+        symbol [ centerY %centerY.6 258 20 27 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 260 16 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_stop" ]
+        %radius.7 = local;
+        symbol [ radius %radius.7 260 20 26 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_260_30_260_62_begin:
+        symbol [ screenW %tmp.46 260 31 38 ];
+        %tmp.46 = getv ? :screenW;
+        symbol [ screenH %tmp.48 260 41 48 ];
+        %tmp.48 = getv ? :screenH;
+        %tmp.49 = lt %tmp.46 %tmp.48;
+        bf %tmp.49 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_260_30_260_62_else_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_260_30_260_62_true:
+        symbol [ screenW %tmp.51 260 52 59 ];
+        %tmp.51 = getv ? :screenW;
+        push %tmp.51;
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_260_30_260_62_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_260_30_260_62_else_false:
+        symbol [ screenH %tmp.53 260 62 69 ];
+        %tmp.53 = getv ? :screenH;
+        push %tmp.53;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_260_30_260_62_end:
+        %tmp.54 = phi [%tmp.49 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_260_30_260_62_begin] [%tmp.51 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_260_30_260_62_true] [%tmp.53 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_260_30_260_62_else_false] [%tmp.54 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_260_30_260_62_end];
+        %tmp.55 = 2;
+        %tmp.56 = div %tmp.54 %tmp.55;
+        %tmp.57 = 6;
+        %tmp.58 = sub %tmp.56 %tmp.57;
+        lputv %radius.7 %tmp.58;
+        symbol [ radius %radius.7 260 20 26 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 262 16 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_stop" ]
+        %startAngle.8 = local;
+        symbol [ startAngle %startAngle.8 262 20 30 ];
+        %tmp.59 = 270;
+        lputv %startAngle.8 %tmp.59;
+        symbol [ startAngle %startAngle.8 262 20 30 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 263 16 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_stop" ]
+        %endAngle.9 = local;
+        symbol [ endAngle %endAngle.9 263 20 28 ];
+        %tmp.60 = lgetv %startAngle.8;
+        symbol [ startAngle %tmp.60 263 33 43 ];
+        %tmp.61 = 360;
+        %tmp.62 = lgetv %barProgress.4;
+        symbol [ barProgress %tmp.62 263 52 63 ];
+        %tmp.63 = mul %tmp.61 %tmp.62;
+        %tmp.64 = sub %tmp.60 %tmp.63;
+        lputv %endAngle.9 %tmp.64;
+        symbol [ endAngle %endAngle.9 263 20 28 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 265 16 ]
+        %tmp.65 = lgetv %dc;
+        symbol [ dc %tmp.65 265 16 18 ];
+        symbol [ setColor %tmp.66 265 19 27 ];
+        %tmp.66 = getv function %tmp.65 :setColor;
+        symbol [ G %tmp.67 265 28 29 ];
+        %tmp.67 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLUE %tmp.68 265 30 40 ];
+        %tmp.68 = getv %tmp.67 :COLOR_BLUE;
+        symbol [ G %tmp.69 265 42 43 ];
+        %tmp.69 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.70 265 44 55 ];
+        %tmp.70 = getv %tmp.69 :COLOR_BLACK;
+        invoke %tmp.65 %tmp.66(%tmp.68, %tmp.70);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 266 16 ]
+        %tmp.71 = lgetv %dc;
+        symbol [ dc %tmp.71 266 16 18 ];
+        symbol [ setPenWidth %tmp.72 266 19 30 ];
+        %tmp.72 = getv function %tmp.71 :setPenWidth;
+        %tmp.73 = 10;
+        invoke %tmp.71 %tmp.72(%tmp.73);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 268 16 ]
+        %tmp.74 = lgetv %dc;
+        symbol [ dc %tmp.74 268 16 18 ];
+        symbol [ drawArc %tmp.75 268 19 26 ];
+        %tmp.75 = getv function %tmp.74 :drawArc;
+        %tmp.76 = lgetv %centerX.5;
+        symbol [ centerX %tmp.76 268 27 34 ];
+        %tmp.77 = lgetv %centerY.6;
+        symbol [ centerY %tmp.77 268 36 43 ];
+        %tmp.78 = lgetv %radius.7;
+        symbol [ radius %tmp.78 268 45 51 ];
+        symbol [ G %tmp.79 268 53 54 ];
+        %tmp.79 = getm $.Toybox.Graphics;
+        symbol [ ARC_CLOCKWISE %tmp.80 268 55 68 ];
+        %tmp.80 = getv %tmp.79 :ARC_CLOCKWISE;
+        %tmp.81 = lgetv %startAngle.8;
+        symbol [ startAngle %tmp.81 268 70 80 ];
+        %tmp.82 = lgetv %endAngle.9;
+        symbol [ endAngle %tmp.82 268 82 90 ];
+        invoke %tmp.74 %tmp.75(%tmp.76, %tmp.77, %tmp.78, %tmp.80, %tmp.81, %tmp.82);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 270 16 ]
+        %tmp.83 = lgetv %dc;
+        symbol [ dc %tmp.83 270 16 18 ];
+        symbol [ setPenWidth %tmp.84 270 19 30 ];
+        %tmp.84 = getv function %tmp.83 :setPenWidth;
+        %tmp.85 = 1;
+        invoke %tmp.83 %tmp.84(%tmp.85);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 271 16 ]
+        %tmp.86 = lgetv %dc;
+        symbol [ dc %tmp.86 271 16 18 ];
+        symbol [ setColor %tmp.87 271 19 27 ];
+        %tmp.87 = getv function %tmp.86 :setColor;
+        symbol [ G %tmp.88 271 28 29 ];
+        %tmp.88 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.89 271 30 41 ];
+        %tmp.89 = getv %tmp.88 :COLOR_WHITE;
+        symbol [ G %tmp.90 271 43 44 ];
+        %tmp.90 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.91 271 45 56 ];
+        %tmp.91 = getv %tmp.90 :COLOR_BLACK;
+        invoke %tmp.86 %tmp.87(%tmp.89, %tmp.91);
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_34_272_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_12_272_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_243_12_272_12_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 277 8 ]
+        %tmp.92 = lgetv %dc;
+        symbol [ dc %tmp.92 277 8 10 ];
+        symbol [ drawText %tmp.93 277 11 19 ];
+        %tmp.93 = getv function %tmp.92 :drawText;
+        symbol [ screenW %tmp.95 278 12 19 ];
+        %tmp.95 = getv ? :screenW;
+        %tmp.96 = 2;
+        %tmp.97 = div %tmp.95 %tmp.96;
+        %tmp.98 = 30;
+        symbol [ G %tmp.99 280 12 13 ];
+        %tmp.99 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.100 280 14 24 ];
+        %tmp.100 = getv %tmp.99 :FONT_XTINY;
+        %tmp.101 = "Breathing session";
+        symbol [ G %tmp.102 282 12 13 ];
+        %tmp.102 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.103 282 14 33 ];
+        %tmp.103 = getv %tmp.102 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.92 %tmp.93(%tmp.97, %tmp.98, %tmp.100, %tmp.101, %tmp.103);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 286 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_stop" ]
+        %mins.10 = local;
+        symbol [ mins %mins.10 286 12 16 ];
+        symbol [ remainingSeconds %tmp.105 286 19 35 ];
+        %tmp.105 = getv ? :remainingSeconds;
+        %tmp.106 = 60;
+        %tmp.107 = div %tmp.105 %tmp.106;
+        lputv %mins.10 %tmp.107;
+        symbol [ mins %mins.10 286 12 16 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 287 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_stop" ]
+        %secs.11 = local;
+        symbol [ secs %secs.11 287 12 16 ];
+        symbol [ remainingSeconds %tmp.109 287 19 35 ];
+        %tmp.109 = getv ? :remainingSeconds;
+        %tmp.110 = 60;
+        %tmp.111 = mod %tmp.109 %tmp.110;
+        lputv %secs.11 %tmp.111;
+        symbol [ secs %secs.11 287 12 16 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 289 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_stop" ]
+        %timeText.12 = local;
+        symbol [ timeText %timeText.12 289 12 20 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 290 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_290_8_294_8_if_stmt:
+        %tmp.112 = lgetv %secs.11;
+        symbol [ secs %tmp.112 290 12 16 ];
+        %tmp.113 = 10;
+        %tmp.114 = lt %tmp.112 %tmp.113;
+        bf %tmp.114 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_290_8_294_8_if_else_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_290_8_294_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_290_23_292_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 291 12 ]
+        %tmp.115 = lgetv %mins.10;
+        symbol [ mins %tmp.115 291 23 27 ];
+        symbol [ toString %tmp.116 291 28 36 ];
+        %tmp.116 = getv function %tmp.115 :toString;
+        %tmp.117 = invoke %tmp.115 %tmp.116();
+        %tmp.118 = ":0";
+        %tmp.119 = add %tmp.117 %tmp.118;
+        %tmp.120 = lgetv %secs.11;
+        symbol [ secs %tmp.120 291 48 52 ];
+        symbol [ toString %tmp.121 291 53 61 ];
+        %tmp.121 = getv function %tmp.120 :toString;
+        %tmp.122 = invoke %tmp.120 %tmp.121();
+        %tmp.123 = add %tmp.119 %tmp.122;
+        lputv %timeText.12 %tmp.123;
+        symbol [ timeText %timeText.12 291 12 20 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_290_23_292_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_290_8_294_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_290_8_294_8_if_else_false:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_292_15_294_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 293 12 ]
+        %tmp.124 = lgetv %mins.10;
+        symbol [ mins %tmp.124 293 23 27 ];
+        symbol [ toString %tmp.125 293 28 36 ];
+        %tmp.125 = getv function %tmp.124 :toString;
+        %tmp.126 = invoke %tmp.124 %tmp.125();
+        %tmp.127 = ":";
+        %tmp.128 = add %tmp.126 %tmp.127;
+        %tmp.129 = lgetv %secs.11;
+        symbol [ secs %tmp.129 293 47 51 ];
+        symbol [ toString %tmp.130 293 52 60 ];
+        %tmp.130 = getv function %tmp.129 :toString;
+        %tmp.131 = invoke %tmp.129 %tmp.130();
+        %tmp.132 = add %tmp.128 %tmp.131;
+        lputv %timeText.12 %tmp.132;
+        symbol [ timeText %timeText.12 293 12 20 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_292_15_294_8_stop:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_290_8_294_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 296 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_stop" ]
+        %centerY.13 = local;
+        symbol [ centerY %centerY.13 296 12 19 ];
+        symbol [ screenH %tmp.134 296 22 29 ];
+        %tmp.134 = getv ? :screenH;
+        %tmp.135 = 2;
+        %tmp.136 = div %tmp.134 %tmp.135;
+        lputv %centerY.13 %tmp.136;
+        symbol [ centerY %centerY.13 296 12 19 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 298 8 ]
+        %tmp.137 = lgetv %dc;
+        symbol [ dc %tmp.137 298 8 10 ];
+        symbol [ drawText %tmp.138 298 11 19 ];
+        %tmp.138 = getv function %tmp.137 :drawText;
+        symbol [ screenW %tmp.140 299 12 19 ];
+        %tmp.140 = getv ? :screenW;
+        %tmp.141 = 2;
+        %tmp.142 = div %tmp.140 %tmp.141;
+        %tmp.143 = lgetv %centerY.13;
+        symbol [ centerY %tmp.143 300 12 19 ];
+        %tmp.144 = 75;
+        %tmp.145 = sub %tmp.143 %tmp.144;
+        symbol [ G %tmp.146 301 12 13 ];
+        %tmp.146 = getm $.Toybox.Graphics;
+        symbol [ FONT_NUMBER_HOT %tmp.147 301 14 29 ];
+        %tmp.147 = getv %tmp.146 :FONT_NUMBER_HOT;
+        %tmp.148 = lgetv %timeText.12;
+        symbol [ timeText %tmp.148 302 12 20 ];
+        symbol [ G %tmp.149 303 12 13 ];
+        %tmp.149 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.150 303 14 33 ];
+        %tmp.150 = getv %tmp.149 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.137 %tmp.138(%tmp.142, %tmp.145, %tmp.147, %tmp.148, %tmp.150);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 307 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_stop" ]
+        %cycleText.14 = local;
+        symbol [ cycleText %cycleText.14 307 12 21 ];
+        %tmp.151 = "Cycle ";
+        symbol [ currentCycle %tmp.153 307 35 47 ];
+        %tmp.153 = getv ? :currentCycle;
+        symbol [ toString %tmp.154 307 48 56 ];
+        %tmp.154 = getv function %tmp.153 :toString;
+        %tmp.155 = invoke %tmp.153 %tmp.154();
+        %tmp.156 = add %tmp.151 %tmp.155;
+        %tmp.157 = " / ";
+        %tmp.158 = add %tmp.156 %tmp.157;
+        symbol [ numCycles %tmp.160 307 69 78 ];
+        %tmp.160 = getv ? :numCycles;
+        symbol [ toString %tmp.161 307 79 87 ];
+        %tmp.161 = getv function %tmp.160 :toString;
+        %tmp.162 = invoke %tmp.160 %tmp.161();
+        %tmp.163 = add %tmp.158 %tmp.162;
+        lputv %cycleText.14 %tmp.163;
+        symbol [ cycleText %cycleText.14 307 12 21 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 308 8 ]
+        %tmp.164 = lgetv %dc;
+        symbol [ dc %tmp.164 308 8 10 ];
+        symbol [ drawText %tmp.165 308 11 19 ];
+        %tmp.165 = getv function %tmp.164 :drawText;
+        symbol [ screenW %tmp.167 309 12 19 ];
+        %tmp.167 = getv ? :screenW;
+        %tmp.168 = 2;
+        %tmp.169 = div %tmp.167 %tmp.168;
+        %tmp.170 = lgetv %centerY.13;
+        symbol [ centerY %tmp.170 310 12 19 ];
+        %tmp.171 = 55;
+        %tmp.172 = add %tmp.170 %tmp.171;
+        symbol [ G %tmp.173 311 12 13 ];
+        %tmp.173 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.174 311 14 24 ];
+        %tmp.174 = getv %tmp.173 :FONT_XTINY;
+        %tmp.175 = lgetv %cycleText.14;
+        symbol [ cycleText %tmp.175 312 12 21 ];
+        symbol [ G %tmp.176 313 12 13 ];
+        %tmp.176 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.177 313 14 33 ];
+        %tmp.177 = getv %tmp.176 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.164 %tmp.165(%tmp.169, %tmp.172, %tmp.174, %tmp.175, %tmp.177);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 317 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_stop" ]
+        %phaseText.15 = local;
+        symbol [ phaseText %phaseText.15 317 12 21 ];
+        %tmp.178 = self;
+        symbol [ getPhaseName %tmp.179 317 24 36 ];
+        %tmp.179 = getv function %tmp.178 :getPhaseName;
+        %tmp.180 = invoke %tmp.178 %tmp.179();
+        lputv %phaseText.15 %tmp.180;
+        symbol [ phaseText %phaseText.15 317 12 21 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 318 8 ]
+        %tmp.181 = lgetv %dc;
+        symbol [ dc %tmp.181 318 8 10 ];
+        symbol [ drawText %tmp.182 318 11 19 ];
+        %tmp.182 = getv function %tmp.181 :drawText;
+        symbol [ screenW %tmp.184 319 12 19 ];
+        %tmp.184 = getv ? :screenW;
+        %tmp.185 = 2;
+        %tmp.186 = div %tmp.184 %tmp.185;
+        %tmp.187 = lgetv %centerY.13;
+        symbol [ centerY %tmp.187 320 12 19 ];
+        %tmp.188 = 10;
+        %tmp.189 = add %tmp.187 %tmp.188;
+        symbol [ G %tmp.190 321 12 13 ];
+        %tmp.190 = getm $.Toybox.Graphics;
+        symbol [ FONT_SYSTEM_MEDIUM %tmp.191 321 14 32 ];
+        %tmp.191 = getv %tmp.190 :FONT_SYSTEM_MEDIUM;
+        %tmp.192 = lgetv %phaseText.15;
+        symbol [ phaseText %tmp.192 322 12 21 ];
+        symbol [ G %tmp.193 323 12 13 ];
+        %tmp.193 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.194 323 14 33 ];
+        %tmp.194 = getv %tmp.193 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.181 %tmp.182(%tmp.186, %tmp.189, %tmp.191, %tmp.192, %tmp.194);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 327 8 ]
+        %tmp.195 = lgetv %dc;
+        symbol [ dc %tmp.195 327 8 10 ];
+        symbol [ drawText %tmp.196 327 11 19 ];
+        %tmp.196 = getv function %tmp.195 :drawText;
+        symbol [ screenW %tmp.198 328 12 19 ];
+        %tmp.198 = getv ? :screenW;
+        %tmp.199 = 2;
+        %tmp.200 = div %tmp.198 %tmp.199;
+        symbol [ screenH %tmp.202 329 12 19 ];
+        %tmp.202 = getv ? :screenH;
+        %tmp.203 = 48;
+        %tmp.204 = sub %tmp.202 %tmp.203;
+        symbol [ G %tmp.205 330 12 13 ];
+        %tmp.205 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.206 330 14 24 ];
+        %tmp.206 = getv %tmp.205 :FONT_XTINY;
+        %tmp.207 = "Back = Stop";
+        symbol [ G %tmp.208 332 12 13 ];
+        %tmp.208 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.209 332 14 33 ];
+        %tmp.209 = getv %tmp.208 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.195 %tmp.196(%tmp.200, %tmp.204, %tmp.206, %tmp.207, %tmp.209);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 336 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_336_8_357_8_if_stmt:
+        symbol [ deltaStress %tmp.211 336 12 23 ];
+        %tmp.211 = getv ? :deltaStress;
+        %tmp.212 = null;
+        %tmp.213 = ne %tmp.211 %tmp.212;
+        bf %tmp.213 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_336_8_357_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_336_8_357_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_336_33_357_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 337 12 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_336_33_357_8_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_336_33_357_8_stop" ]
+        %sign.16 = local;
+        symbol [ sign %sign.16 337 16 20 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_337_24_337_50_begin:
+        symbol [ deltaStress %tmp.215 337 25 36 ];
+        %tmp.215 = getv ? :deltaStress;
+        %tmp.216 = as %tmp.215 { (!Null) };
+        %tmp.217 = 0;
+        %tmp.218 = gt %tmp.216 %tmp.217;
+        bf %tmp.218 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_337_24_337_50_else_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_337_24_337_50_true:
+        %tmp.219 = "+";
+        push %tmp.219;
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_337_24_337_50_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_337_24_337_50_else_false:
+        %tmp.220 = "";
+        push %tmp.220;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_337_24_337_50_end:
+        %tmp.221 = phi [%tmp.218 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_337_24_337_50_begin] [%tmp.219 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_337_24_337_50_true] [%tmp.220 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_337_24_337_50_else_false] [%tmp.221 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_337_24_337_50_end];
+        lputv %sign.16 %tmp.221;
+        symbol [ sign %sign.16 337 16 20 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 338 12 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_336_33_357_8_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_336_33_357_8_stop" ]
+        %text.17 = local;
+        symbol [ text %text.17 338 16 20 ];
+        %tmp.222 = "ΔStress: ";
+        %tmp.223 = lgetv %sign.16;
+        symbol [ sign %tmp.223 338 38 42 ];
+        %tmp.224 = add %tmp.222 %tmp.223;
+        symbol [ deltaStress %tmp.226 338 45 56 ];
+        %tmp.226 = getv ? :deltaStress;
+        %tmp.227 = as %tmp.226 { (!Null) };
+        symbol [ toString %tmp.228 338 57 65 ];
+        %tmp.228 = getv function %tmp.227 :toString;
+        %tmp.229 = invoke %tmp.227 %tmp.228();
+        %tmp.230 = add %tmp.224 %tmp.229;
+        lputv %text.17 %tmp.230;
+        symbol [ text %text.17 338 16 20 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 341 12 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_341_12_345_12_if_stmt:
+        symbol [ deltaStress %tmp.232 341 16 27 ];
+        %tmp.232 = getv ? :deltaStress;
+        %tmp.233 = 0;
+        %tmp.234 = gt %tmp.232 %tmp.233;
+        bf %tmp.234 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_341_12_345_12_if_else_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_341_12_345_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_341_33_343_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 342 16 ]
+        %tmp.235 = lgetv %dc;
+        symbol [ dc %tmp.235 342 16 18 ];
+        symbol [ setColor %tmp.236 342 19 27 ];
+        %tmp.236 = getv function %tmp.235 :setColor;
+        symbol [ G %tmp.237 342 28 29 ];
+        %tmp.237 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.238 342 30 39 ];
+        %tmp.238 = getv %tmp.237 :COLOR_RED;
+        symbol [ G %tmp.239 342 41 42 ];
+        %tmp.239 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.240 342 43 54 ];
+        %tmp.240 = getv %tmp.239 :COLOR_BLACK;
+        invoke %tmp.235 %tmp.236(%tmp.238, %tmp.240);
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_341_33_343_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_341_12_345_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_341_12_345_12_if_else_false:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_343_19_345_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 344 16 ]
+        %tmp.241 = lgetv %dc;
+        symbol [ dc %tmp.241 344 16 18 ];
+        symbol [ setColor %tmp.242 344 19 27 ];
+        %tmp.242 = getv function %tmp.241 :setColor;
+        symbol [ G %tmp.243 344 28 29 ];
+        %tmp.243 = getm $.Toybox.Graphics;
+        symbol [ COLOR_GREEN %tmp.244 344 30 41 ];
+        %tmp.244 = getv %tmp.243 :COLOR_GREEN;
+        symbol [ G %tmp.245 344 43 44 ];
+        %tmp.245 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.246 344 45 56 ];
+        %tmp.246 = getv %tmp.245 :COLOR_BLACK;
+        invoke %tmp.241 %tmp.242(%tmp.244, %tmp.246);
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_343_19_345_12_stop:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_341_12_345_12_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 347 12 ]
+        %tmp.247 = lgetv %dc;
+        symbol [ dc %tmp.247 347 12 14 ];
+        symbol [ drawText %tmp.248 347 15 23 ];
+        %tmp.248 = getv function %tmp.247 :drawText;
+        symbol [ screenW %tmp.250 348 16 23 ];
+        %tmp.250 = getv ? :screenW;
+        %tmp.251 = 2;
+        %tmp.252 = div %tmp.250 %tmp.251;
+        %tmp.253 = lgetv %centerY.13;
+        symbol [ centerY %tmp.253 349 16 23 ];
+        %tmp.254 = 75;
+        %tmp.255 = sub %tmp.253 %tmp.254;
+        symbol [ G %tmp.256 350 16 17 ];
+        %tmp.256 = getm $.Toybox.Graphics;
+        symbol [ FONT_XTINY %tmp.257 350 18 28 ];
+        %tmp.257 = getv %tmp.256 :FONT_XTINY;
+        %tmp.258 = lgetv %text.17;
+        symbol [ text %tmp.258 351 16 20 ];
+        symbol [ G %tmp.259 352 16 17 ];
+        %tmp.259 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.260 352 18 37 ];
+        %tmp.260 = getv %tmp.259 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.247 %tmp.248(%tmp.252, %tmp.255, %tmp.257, %tmp.258, %tmp.260);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 356 12 ]
+        %tmp.261 = lgetv %dc;
+        symbol [ dc %tmp.261 356 12 14 ];
+        symbol [ setColor %tmp.262 356 15 23 ];
+        %tmp.262 = getv function %tmp.261 :setColor;
+        symbol [ G %tmp.263 356 24 25 ];
+        %tmp.263 = getm $.Toybox.Graphics;
+        symbol [ COLOR_DK_GRAY %tmp.264 356 26 39 ];
+        %tmp.264 = getv %tmp.263 :COLOR_DK_GRAY;
+        symbol [ G %tmp.265 356 41 42 ];
+        %tmp.265 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.266 356 43 54 ];
+        %tmp.266 = getv %tmp.265 :COLOR_BLACK;
+        invoke %tmp.261 %tmp.262(%tmp.264, %tmp.266);
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_336_33_357_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_336_8_357_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_336_8_357_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 359 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_359_8_367_8_if_stmt:
+        symbol [ paused %tmp.268 359 12 18 ];
+        %tmp.268 = getv ? :paused;
+        bf %tmp.268 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_359_8_367_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_359_8_367_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_359_20_367_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 360 12 ]
+        %tmp.269 = lgetv %dc;
+        symbol [ dc %tmp.269 360 12 14 ];
+        symbol [ drawText %tmp.270 360 15 23 ];
+        %tmp.270 = getv function %tmp.269 :drawText;
+        symbol [ screenW %tmp.272 361 16 23 ];
+        %tmp.272 = getv ? :screenW;
+        %tmp.273 = 2;
+        %tmp.274 = div %tmp.272 %tmp.273;
+        %tmp.275 = lgetv %centerY.13;
+        symbol [ centerY %tmp.275 362 16 23 ];
+        %tmp.276 = 30;
+        %tmp.277 = sub %tmp.275 %tmp.276;
+        symbol [ G %tmp.278 363 16 17 ];
+        %tmp.278 = getm $.Toybox.Graphics;
+        symbol [ FONT_SYSTEM_LARGE %tmp.279 363 18 35 ];
+        %tmp.279 = getv %tmp.278 :FONT_SYSTEM_LARGE;
+        %tmp.280 = "II";
+        symbol [ G %tmp.281 365 16 17 ];
+        %tmp.281 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.282 365 18 37 ];
+        %tmp.282 = getv %tmp.281 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.269 %tmp.270(%tmp.274, %tmp.277, %tmp.279, %tmp.280, %tmp.282);
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_359_20_367_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_359_8_367_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_359_8_367_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_236_26_369_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 372; @symbol_functiondef = [buzzShort,372,13,22]; ]
+    function buzzShort() {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_372_25_376_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 373 8 ]
+        symbol [ Attention %tmp.1 373 8 17 ];
+        %tmp.1 = getm $.Toybox.Attention;
+        symbol [ vibrate %tmp.2 373 18 25 ];
+        %tmp.2 = getv function %tmp.1 :vibrate;
+        %tmp.3 = newa 1;
+        symbol [ Attention %tmp.6 374 16 25 ];
+        %tmp.6 = getm $.Toybox.Attention;
+        symbol [ VibeProfile %tmp.7 374 26 37 ];
+        %tmp.7 = getv function ? %tmp.6 :VibeProfile;
+        %tmp.8 = 100;
+        %tmp.9 = 100;
+        %tmp.4 = newc %tmp.7 (%tmp.8, %tmp.9);
+        %tmp.10 = dup %tmp.3;
+        %tmp.11 = aputv %tmp.10 0 %tmp.4;
+        invoke %tmp.1 %tmp.2(%tmp.11);
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_372_25_376_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 379; @symbol_functiondef = [buzzLong,379,13,21]; ]
+    function buzzLong() {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_379_24_383_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 380 8 ]
+        symbol [ Attention %tmp.1 380 8 17 ];
+        %tmp.1 = getm $.Toybox.Attention;
+        symbol [ vibrate %tmp.2 380 18 25 ];
+        %tmp.2 = getv function %tmp.1 :vibrate;
+        %tmp.3 = newa 1;
+        symbol [ Attention %tmp.6 381 16 25 ];
+        %tmp.6 = getm $.Toybox.Attention;
+        symbol [ VibeProfile %tmp.7 381 26 37 ];
+        %tmp.7 = getv function ? %tmp.6 :VibeProfile;
+        %tmp.8 = 100;
+        %tmp.9 = 500;
+        %tmp.4 = newc %tmp.7 (%tmp.8, %tmp.9);
+        %tmp.10 = dup %tmp.3;
+        %tmp.11 = aputv %tmp.10 0 %tmp.4;
+        invoke %tmp.1 %tmp.2(%tmp.11);
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_379_24_383_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 386; @symbol_functiondef = [buzzMedium,386,13,23]; ]
+    function buzzMedium() {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_386_26_390_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 387 8 ]
+        symbol [ Attention %tmp.1 387 8 17 ];
+        %tmp.1 = getm $.Toybox.Attention;
+        symbol [ vibrate %tmp.2 387 18 25 ];
+        %tmp.2 = getv function %tmp.1 :vibrate;
+        %tmp.3 = newa 1;
+        symbol [ Attention %tmp.6 388 12 21 ];
+        %tmp.6 = getm $.Toybox.Attention;
+        symbol [ VibeProfile %tmp.7 388 22 33 ];
+        %tmp.7 = getv function ? %tmp.6 :VibeProfile;
+        %tmp.8 = 100;
+        %tmp.9 = 250;
+        %tmp.4 = newc %tmp.7 (%tmp.8, %tmp.9);
+        %tmp.10 = dup %tmp.3;
+        %tmp.11 = aputv %tmp.10 0 %tmp.4;
+        invoke %tmp.1 %tmp.2(%tmp.11);
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_386_26_390_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 392; @symbol_functiondef = [updateStress,392,13,25]; ]
+    function updateStress() {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_392_28_419_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 393 8 ]
+        try @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_beginTry @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_endTry @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_catch @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_finally;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_beginTry:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_12_416_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 394 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_12_416_8_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_12_416_8_stop" ]
+        %info.1 = local;
+        symbol [ info %info.1 394 12 16 ];
+        symbol [ ActivityMonitor %tmp.1 394 19 34 ];
+        %tmp.1 = getm $.Toybox.ActivityMonitor;
+        symbol [ getInfo %tmp.2 394 35 42 ];
+        %tmp.2 = getv function %tmp.1 :getInfo;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        lputv %info.1 %tmp.3;
+        symbol [ info %info.1 394 12 16 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 397 8 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_12_416_8_start" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_12_416_8_stop" ]
+        %s.2 = local;
+        symbol [ s %s.2 397 12 13 ];
+        %tmp.4 = null;
+        lputv %s.2 %tmp.4;
+        symbol [ s %s.2 397 12 13 ];
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 399 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_399_8_405_8_if_stmt:
+        %tmp.5 = lgetv %info.1;
+        symbol [ info %tmp.5 399 12 16 ];
+        %tmp.6 = null;
+        %tmp.7 = ne %tmp.5 %tmp.6;
+        bf %tmp.7 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_399_8_405_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_399_8_405_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_399_26_405_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 400 12 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_400_12_404_12_if_stmt:
+        %tmp.8 = lgetv %info.1;
+        symbol [ info %tmp.8 400 16 20 ];
+        %tmp.9 = as %tmp.8 { (!Null) };
+        %tmp.11 = const :stress;
+        symbol [ stress %tmp.11 400 26 32 const ];
+        %tmp.12 = canhazplz %tmp.9 %tmp.11;
+        bf %tmp.12 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_400_12_404_12_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_400_12_404_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_400_34_402_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 401 16 ]
+        %tmp.13 = lgetv %info.1;
+        symbol [ info %tmp.13 401 20 24 ];
+        %tmp.14 = as %tmp.13 { (interface { var stress; }) && (!Null) };
+        symbol [ stress %tmp.15 401 25 31 ];
+        %tmp.15 = getv %tmp.14 :stress;
+        lputv %s.2 %tmp.15;
+        symbol [ s %s.2 401 16 17 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_400_34_402_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_400_12_404_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_400_12_404_12_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 402 19 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_402_19_404_12_if_stmt:
+        %tmp.16 = lgetv %info.1;
+        symbol [ info %tmp.16 402 23 27 ];
+        %tmp.17 = as %tmp.16 { (!interface { var stress; }) && (!Null) };
+        %tmp.19 = const :stressScore;
+        symbol [ stressScore %tmp.19 402 33 44 const ];
+        %tmp.20 = canhazplz %tmp.17 %tmp.19;
+        bf %tmp.20 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_402_19_404_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_402_19_404_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_402_46_404_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 403 16 ]
+        %tmp.21 = lgetv %info.1;
+        symbol [ info %tmp.21 403 20 24 ];
+        %tmp.22 = as %tmp.21 { (!interface { var stress; }) && (interface { var stressScore; }) && (!Null) };
+        symbol [ stressScore %tmp.23 403 25 36 ];
+        %tmp.23 = getv %tmp.22 :stressScore;
+        lputv %s.2 %tmp.23;
+        symbol [ s %s.2 403 16 17 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_402_46_404_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_402_19_404_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_402_19_404_12_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_400_12_404_12_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_399_26_405_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_399_8_405_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_399_8_405_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 407 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_407_8_415_8_if_stmt:
+        %tmp.24 = lgetv %s.2;
+        symbol [ s %tmp.24 407 12 13 ];
+        %tmp.25 = null;
+        %tmp.26 = ne %tmp.24 %tmp.25;
+        bf %tmp.26 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_407_8_415_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_407_8_415_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_407_23_415_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 408 12 ]
+        %tmp.27 = lgetv %s.2;
+        symbol [ s %tmp.27 408 28 29 ];
+        %tmp.28 = as %tmp.27 { (!Null) };
+        symbol [ currentStress ? 408 12 25 ];
+        putv self :currentStress %tmp.28;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 410 12 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_410_12_412_12_if_stmt:
+        symbol [ baselineStress %tmp.30 410 16 30 ];
+        %tmp.30 = getv ? :baselineStress;
+        %tmp.31 = null;
+        %tmp.32 = eq %tmp.30 %tmp.31;
+        bf %tmp.32 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_410_12_412_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_410_12_412_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_410_40_412_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 411 16 ]
+        symbol [ currentStress %tmp.34 411 33 46 ];
+        %tmp.34 = getv ? :currentStress;
+        symbol [ baselineStress ? 411 16 30 ];
+        putv self :baselineStress %tmp.34;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_410_40_412_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_410_12_412_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_410_12_412_12_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 414 12 ]
+        symbol [ currentStress %tmp.36 414 26 39 ];
+        %tmp.36 = getv ? :currentStress;
+        symbol [ baselineStress %tmp.38 414 42 56 ];
+        %tmp.38 = getv ? :baselineStress;
+        %tmp.39 = sub %tmp.36 %tmp.38;
+        symbol [ deltaStress ? 414 12 23 ];
+        putv self :deltaStress %tmp.39;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_407_23_415_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_407_8_415_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_407_8_415_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_12_416_8_stop:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_endTry:
+        jsr @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_finally;
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_catch:
+        %tmp.40 = exception;
+        push %tmp.40;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 416 10 ]
+        [ "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_catch" "G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_416_10_418_8_end" ]
+        %e.3 = local;
+        symbol [ e %e.3 416 17 18 ];
+        %tmp.41 = dup %tmp.40;
+        lputv %e.3 %tmp.41;
+        symbol [ e %e.3 416 17 18 ];
+        jsr @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_finally;
+        pop;
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_416_10_418_8_end:
+        try @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_catch @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_416_10_418_8_end @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_416_10_418_8_end @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_finally;
+        jsr @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_finally;
+        throw %tmp.40;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_finally:
+        jsrret;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_393_8_418_8_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_392_28_419_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 420; @symbol_functiondef = [pause,420,13,18]; ]
+    function pause() {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_420_21_426_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 421 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_421_8_425_8_if_stmt:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_421_12_421_32_begin:
+        symbol [ paused %tmp.2 421 13 19 ];
+        %tmp.2 = getv ? :paused;
+        %tmp.3 = not %tmp.2;
+        bf %tmp.3 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_421_8_425_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_421_23_421_32_true:
+        symbol [ timer %tmp.5 421 23 28 ];
+        %tmp.5 = getv ? :timer;
+        %tmp.6 = null;
+        %tmp.7 = ne %tmp.5 %tmp.6;
+        push %tmp.7;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_421_23_421_32_end:
+        %tmp.8 = phi [%tmp.3 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_421_12_421_32_begin] [%tmp.7 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_421_23_421_32_true] [%tmp.8 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_421_23_421_32_end];
+        bf %tmp.8 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_421_8_425_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_421_8_425_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_421_38_425_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 422 12 ]
+        symbol [ timer %tmp.10 422 12 17 ];
+        %tmp.10 = getv ? :timer;
+        %tmp.11 = as %tmp.10 { (!Null) };
+        symbol [ stop %tmp.12 422 18 22 ];
+        %tmp.12 = getv function %tmp.11 :stop;
+        invoke %tmp.11 %tmp.12();
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 423 12 ]
+        %tmp.13 = true;
+        symbol [ paused ? 423 12 18 ];
+        putv self :paused %tmp.13;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 424 12 ]
+        symbol [ WatchUi %tmp.14 424 12 19 ];
+        %tmp.14 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.15 424 20 33 ];
+        %tmp.15 = getv function %tmp.14 :requestUpdate;
+        invoke %tmp.14 %tmp.15();
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_421_38_425_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_421_8_425_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_421_8_425_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_420_21_426_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 428; @symbol_functiondef = [resume,428,13,19]; ]
+    function resume() {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_428_22_434_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 429 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_429_8_433_8_if_stmt:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_429_12_429_31_begin:
+        symbol [ paused %tmp.2 429 12 18 ];
+        %tmp.2 = getv ? :paused;
+        bf %tmp.2 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_429_8_433_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_429_22_429_31_true:
+        symbol [ timer %tmp.4 429 22 27 ];
+        %tmp.4 = getv ? :timer;
+        %tmp.5 = null;
+        %tmp.6 = ne %tmp.4 %tmp.5;
+        push %tmp.6;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_429_22_429_31_end:
+        %tmp.7 = phi [%tmp.2 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_429_12_429_31_begin] [%tmp.6 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_429_22_429_31_true] [%tmp.7 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_429_22_429_31_end];
+        bf %tmp.7 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_429_8_433_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_429_8_433_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_429_37_433_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 430 12 ]
+        symbol [ timer %tmp.9 430 12 17 ];
+        %tmp.9 = getv ? :timer;
+        %tmp.10 = as %tmp.9 { (!Null) };
+        symbol [ start %tmp.11 430 18 23 ];
+        %tmp.11 = getv function %tmp.10 :start;
+        %tmp.12 = self;
+        symbol [ method %tmp.13 430 24 30 ];
+        %tmp.13 = getv function %tmp.12 :method;
+        %tmp.15 = const :onTick;
+        symbol [ onTick %tmp.15 430 32 38 const ];
+        %tmp.16 = invoke %tmp.12 %tmp.13(%tmp.15);
+        symbol [ TICK_MS %tmp.18 430 41 48 ];
+        %tmp.18 = getv ? :TICK_MS;
+        %tmp.19 = true;
+        invoke %tmp.10 %tmp.11(%tmp.16, %tmp.18, %tmp.19);
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 431 12 ]
+        %tmp.20 = false;
+        symbol [ paused ? 431 12 18 ];
+        putv self :paused %tmp.20;
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 432 12 ]
+        symbol [ WatchUi %tmp.21 432 12 19 ];
+        %tmp.21 = getm $.Toybox.WatchUi;
+        symbol [ requestUpdate %tmp.22 432 20 33 ];
+        %tmp.22 = getv function %tmp.21 :requestUpdate;
+        invoke %tmp.21 %tmp.22();
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_429_37_433_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_429_8_433_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_429_8_433_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_428_22_434_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 436; @symbol_functiondef = [isPaused,436,13,21]; ]
+    function isPaused() {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_436_24_438_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 437 4 ]
+        symbol [ paused %tmp.2 437 11 17 ];
+        %tmp.2 = getv ? :paused;
+        ret %tmp.2;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_436_24_438_4_stop:
+    }
+    [ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 440; @symbol_functiondef = [getBarProgress,440,13,27]; @symbol_param<0> = [phaseIndex,440,28,38]; @symbol_param<1> = [pc,440,40,42]; @symbol_param<2> = [linearProgress,440,44,58]; ]
+    function getBarProgress(phaseIndex, pc, linearProgress) {
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_440_60_490_4_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 442 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_442_8_446_8_if_stmt:
+        %tmp.1 = lgetv %linearProgress;
+        symbol [ linearProgress %tmp.1 442 12 26 ];
+        %tmp.2 = 0.0;
+        %tmp.3 = lt %tmp.1 %tmp.2;
+        bf %tmp.3 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_442_8_446_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_442_8_446_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_442_34_444_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 443 12 ]
+        %tmp.4 = 0.0;
+        lputv %linearProgress %tmp.4;
+        symbol [ linearProgress %linearProgress 443 12 26 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_442_34_444_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_442_8_446_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_442_8_446_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 444 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_444_15_446_8_if_stmt:
+        %tmp.5 = lgetv %linearProgress;
+        symbol [ linearProgress %tmp.5 444 19 33 ];
+        %tmp.6 = 1.0;
+        %tmp.7 = gt %tmp.5 %tmp.6;
+        bf %tmp.7 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_444_15_446_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_444_15_446_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_444_41_446_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 445 12 ]
+        %tmp.8 = 1.0;
+        lputv %linearProgress %tmp.8;
+        symbol [ linearProgress %linearProgress 445 12 26 ];
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_444_41_446_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_444_15_446_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_444_15_446_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_442_8_446_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 448 8 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_448_8_486_8_if_stmt:
+        %tmp.9 = lgetv %pc;
+        symbol [ pc %tmp.9 448 12 14 ];
+        %tmp.10 = 2;
+        %tmp.11 = eq %tmp.9 %tmp.10;
+        bf %tmp.11 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_448_8_486_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_448_8_486_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_448_21_458_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 450 12 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_450_12_456_12_if_stmt:
+        %tmp.12 = lgetv %phaseIndex;
+        symbol [ phaseIndex %tmp.12 450 16 26 ];
+        %tmp.13 = 0;
+        %tmp.14 = eq %tmp.12 %tmp.13;
+        bf %tmp.14 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_450_12_456_12_if_else_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_450_12_456_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_450_33_453_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 452 16 ]
+        %tmp.15 = lgetv %linearProgress;
+        symbol [ linearProgress %tmp.15 452 23 37 ];
+        ret %tmp.15;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_450_33_453_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_450_12_456_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_450_12_456_12_if_else_false:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_453_19_456_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 455 16 ]
+        %tmp.16 = 1.0;
+        %tmp.17 = lgetv %linearProgress;
+        symbol [ linearProgress %tmp.17 455 29 43 ];
+        %tmp.18 = sub %tmp.16 %tmp.17;
+        ret %tmp.18;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_453_19_456_12_stop:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_450_12_456_12_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_448_21_458_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_448_8_486_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_448_8_486_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 458 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_458_15_486_8_if_stmt:
+        %tmp.19 = lgetv %pc;
+        symbol [ pc %tmp.19 458 19 21 ];
+        %tmp.20 = 3;
+        %tmp.21 = eq %tmp.19 %tmp.20;
+        bf %tmp.21 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_458_15_486_8_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_458_15_486_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_458_28_471_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 460 12 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_460_12_469_12_if_stmt:
+        %tmp.22 = lgetv %phaseIndex;
+        symbol [ phaseIndex %tmp.22 460 16 26 ];
+        %tmp.23 = 0;
+        %tmp.24 = eq %tmp.22 %tmp.23;
+        bf %tmp.24 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_460_12_469_12_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_460_12_469_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_460_33_463_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 462 16 ]
+        %tmp.25 = lgetv %linearProgress;
+        symbol [ linearProgress %tmp.25 462 23 37 ];
+        ret %tmp.25;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_460_33_463_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_460_12_469_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_460_12_469_12_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 463 19 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_463_19_469_12_if_stmt:
+        %tmp.26 = lgetv %phaseIndex;
+        symbol [ phaseIndex %tmp.26 463 23 33 ];
+        %tmp.27 = 1;
+        %tmp.28 = eq %tmp.26 %tmp.27;
+        bf %tmp.28 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_463_19_469_12_if_else_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_463_19_469_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_463_40_466_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 465 16 ]
+        %tmp.29 = 1.0;
+        ret %tmp.29;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_463_40_466_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_463_19_469_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_463_19_469_12_if_else_false:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_466_19_469_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 468 16 ]
+        %tmp.30 = 1.0;
+        %tmp.31 = lgetv %linearProgress;
+        symbol [ linearProgress %tmp.31 468 29 43 ];
+        %tmp.32 = sub %tmp.30 %tmp.31;
+        ret %tmp.32;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_466_19_469_12_stop:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_463_19_469_12_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_460_12_469_12_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_458_28_471_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_458_15_486_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_458_15_486_8_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 471 15 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_471_15_486_8_if_stmt:
+        %tmp.33 = lgetv %pc;
+        symbol [ pc %tmp.33 471 19 21 ];
+        %tmp.34 = 4;
+        %tmp.35 = eq %tmp.33 %tmp.34;
+        bf %tmp.35 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_471_15_486_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_471_15_486_8_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_471_28_486_8_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 473 12 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_473_12_485_12_if_stmt:
+        %tmp.36 = lgetv %phaseIndex;
+        symbol [ phaseIndex %tmp.36 473 16 26 ];
+        %tmp.37 = 0;
+        %tmp.38 = eq %tmp.36 %tmp.37;
+        bf %tmp.38 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_473_12_485_12_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_473_12_485_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_473_33_476_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 475 16 ]
+        %tmp.39 = lgetv %linearProgress;
+        symbol [ linearProgress %tmp.39 475 23 37 ];
+        ret %tmp.39;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_473_33_476_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_473_12_485_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_473_12_485_12_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 476 19 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_476_19_485_12_if_stmt:
+        %tmp.40 = lgetv %phaseIndex;
+        symbol [ phaseIndex %tmp.40 476 23 33 ];
+        %tmp.41 = 1;
+        %tmp.42 = eq %tmp.40 %tmp.41;
+        bf %tmp.42 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_476_19_485_12_if_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_476_19_485_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_476_40_479_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 478 16 ]
+        %tmp.43 = 1.0;
+        ret %tmp.43;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_476_40_479_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_476_19_485_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_476_19_485_12_if_false:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 479 19 ]
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_479_19_485_12_if_stmt:
+        %tmp.44 = lgetv %phaseIndex;
+        symbol [ phaseIndex %tmp.44 479 23 33 ];
+        %tmp.45 = 2;
+        %tmp.46 = eq %tmp.44 %tmp.45;
+        bf %tmp.46 @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_479_19_485_12_if_else_false;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_479_19_485_12_if_true:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_479_40_482_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 481 16 ]
+        %tmp.47 = 1.0;
+        %tmp.48 = lgetv %linearProgress;
+        symbol [ linearProgress %tmp.48 481 29 43 ];
+        %tmp.49 = sub %tmp.47 %tmp.48;
+        ret %tmp.49;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_479_40_482_12_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_479_19_485_12_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_479_19_485_12_if_else_false:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_482_19_485_12_start:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 484 16 ]
+        %tmp.50 = 0.0;
+        ret %tmp.50;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_482_19_485_12_stop:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_479_19_485_12_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_476_19_485_12_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_473_12_485_12_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_471_28_486_8_stop:
+        goto @G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_471_15_486_8_if_end;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_471_15_486_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_458_15_486_8_if_end:
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_448_8_486_8_if_end:
+[ "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc" 489 8 ]
+        %tmp.51 = lgetv %linearProgress;
+        symbol [ linearProgress %tmp.51 489 15 29 ];
+        ret %tmp.51;
+G__Fenix_App_HelloWorld_Cycles_Cycles_source_BreathingRunView_mc_440_60_490_4_stop:
+    }
+}
+[ @file = "G:\Fenix App\HelloWorld\Cycles\Cycles\source\BreathingRunView.mc"; @line = 1; ]
+<init> {
+}
